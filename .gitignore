@@ -13,3 +13,4 @@ code/build/dataaxle/sql/
 output/build/geo/tract_drive_differences_*.csv
 output/validation/corelogic/grid_rate_differences_*.csv
 output/**/*_log.txt
+output/designs/acs_itemizer/03_cells.csv

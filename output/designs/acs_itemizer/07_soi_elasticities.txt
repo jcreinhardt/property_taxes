@@ -1,0 +1,103 @@
+== Cap-induced change in log(1 - ATR) by state, TY2017 (SOI excess SALT x 2018 MTR / (AGI x (1 - 0.147)); ACS = build 02 state mean ntr_d, 2015-17 non-movers) ==
+        st returns_k salt_agi dln_soi_pct dln_acs_pct
+    <char>     <num>    <num>       <num>       <num>
+ 1:     NY      9695   0.0678       -2.43       -0.26
+ 2:     CA     18099   0.0603       -2.08       -0.23
+ 3:     CT      1766   0.0533       -1.96       -0.33
+ 4:     NJ      4438   0.0468       -1.83       -0.33
+ 5:     MA      3457   0.0400       -1.27       -0.18
+ 6:     MD      2986   0.0566       -1.25       -0.12
+ 7:     MN      2772   0.0462       -1.15       -0.16
+ 8:     OR      1939   0.0519       -1.13       -0.16
+ 9:     IL      6129   0.0270       -0.89       -0.13
+10:     RI       537   0.0349       -0.89       -0.10
+11:     WA      3568   0.0035       -0.20       -0.01
+12:     ND       363   0.0086       -0.18       -0.01
+13:     SD       419   0.0035       -0.14        0.00
+14:     TN      3036   0.0039       -0.13        0.00
+15:     AK       349   0.0013       -0.03        0.00
+corr(SOI, ACS) 0.948; returns-weighted means -0.91% / -0.10%
+k = d dln / d(SALT/AGI): SOI -0.330 (se 0.020, R2 0.85); ACS -0.041 (se 0.003, R2 0.75). A dyad with dSALT = 0.04 (NY vs FL) has a net-of-tax differential change of -1.3 log points.
+
+== Flow elasticities: eps = b / (k x F), F = mean dyad out-flow 2011-17 (k households); b in k households per dyad per unit dSALT; White SE, k fixed ==
+   Negative = more out-migration (or net out-migration) when the origin's net-of-tax rate falls relative to the destination's.
+
+[all dyads]  F = 1.382 k households per dyad, dyad-years 22050
+  regressor dSALT fixed at TY2017 (the valid conversion)
+    2018 vs 2011                       out: b   +3.6 ( 4.8)  eps  -7.79 (10.43) [hh-weighted   -62.1] | net: b   +8.8 ( 2.2)  eps -19.36 ( 4.92) [hh-weighted  -154.3]
+    2019 vs 2011                       out: b   +7.2 ( 5.0)  eps -15.75 (11.01) [hh-weighted  -125.6] | net: b  +15.9 ( 2.9)  eps -34.89 ( 6.38) [hh-weighted  -278.1]
+    2018 vs 2017                       out: b   +0.7 ( 5.0)  eps  -1.61 (10.86) [hh-weighted   -12.8] | net: b   +1.3 ( 2.9)  eps  -2.84 ( 6.28) [hh-weighted   -22.7]
+    2019 vs 2017                       out: b   +4.4 ( 5.3)  eps  -9.56 (11.56) [hh-weighted   -76.2] | net: b   +8.4 ( 3.4)  eps -18.37 ( 7.56) [hh-weighted  -146.4]
+    Post x dSALT (2018-19 vs 2011-17)  out: b   +3.3 ( 2.8)  eps  -7.17 ( 6.24) [hh-weighted   -57.1] | net: b   +7.1 ( 1.8)  eps -15.54 ( 4.01) [hh-weighted  -123.9]
+  regressor dSALT time-varying (paper) (regressor halves from 2018: elasticity overstated about 2x)
+    2018 vs 2011                       out: b  +18.3 ( 7.5)  eps -40.21 (16.55) [hh-weighted  -320.5] | net: b  +21.3 ( 4.2)  eps -46.64 ( 9.13) [hh-weighted  -371.8]
+    2019 vs 2011                       out: b  +23.7 ( 8.1)  eps -51.86 (17.70) [hh-weighted  -413.4] | net: b  +35.3 ( 5.4)  eps -77.31 (11.84) [hh-weighted  -616.3]
+    2018 vs 2017                       out: b  +18.2 ( 7.7)  eps -39.94 (16.96) [hh-weighted  -318.4] | net: b  +14.6 ( 4.6)  eps -31.97 ( 9.98) [hh-weighted  -254.8]
+    2019 vs 2017                       out: b  +23.5 ( 8.3)  eps -51.59 (18.28) [hh-weighted  -411.2] | net: b  +28.6 ( 5.7)  eps -62.63 (12.58) [hh-weighted  -499.3]
+    Post x dSALT (2018-19 vs 2011-17)  out: b  +20.7 ( 5.3)  eps -45.38 (11.54) [hh-weighted  -361.8] | net: b  +23.4 ( 3.5)  eps -51.21 ( 7.58) [hh-weighted  -408.2]
+
+[excl. any dyad touching NY CA FL TX]  F = 0.815 k households per dyad, dyad-years 18630
+  regressor dSALT fixed at TY2017 (the valid conversion)
+    2018 vs 2011                       out: b   +1.0 ( 2.4)  eps  -3.90 ( 8.73) [hh-weighted   -31.1] | net: b   +2.1 ( 0.5)  eps  -7.96 ( 1.95) [hh-weighted   -63.5]
+    2019 vs 2011                       out: b   +1.3 ( 2.4)  eps  -4.67 ( 9.02) [hh-weighted   -37.2] | net: b   +2.5 ( 0.6)  eps  -9.24 ( 2.29) [hh-weighted   -73.7]
+    2018 vs 2017                       out: b   +0.3 ( 2.5)  eps  -1.06 ( 9.13) [hh-weighted    -8.4] | net: b   +0.3 ( 0.6)  eps  -1.14 ( 2.38) [hh-weighted    -9.1]
+    2019 vs 2017                       out: b   +0.5 ( 2.5)  eps  -1.83 ( 9.45) [hh-weighted   -14.6] | net: b   +0.6 ( 0.7)  eps  -2.41 ( 2.67) [hh-weighted   -19.2]
+    Post x dSALT (2018-19 vs 2011-17)  out: b   +0.6 ( 1.4)  eps  -2.32 ( 5.25) [hh-weighted   -18.5] | net: b   +1.2 ( 0.4)  eps  -4.46 ( 1.46) [hh-weighted   -35.5]
+  regressor dSALT time-varying (paper) (regressor halves from 2018: elasticity overstated about 2x)
+    2018 vs 2011                       out: b   +6.5 ( 3.9)  eps -24.14 (14.39) [hh-weighted  -192.4] | net: b   +4.6 ( 1.0)  eps -16.97 ( 3.61) [hh-weighted  -135.2]
+    2019 vs 2011                       out: b   +7.3 ( 4.1)  eps -26.99 (15.08) [hh-weighted  -215.2] | net: b   +6.5 ( 1.2)  eps -24.04 ( 4.30) [hh-weighted  -191.6]
+    2018 vs 2017                       out: b   +5.7 ( 3.9)  eps -21.02 (14.59) [hh-weighted  -167.5] | net: b   +3.0 ( 1.0)  eps -10.99 ( 3.88) [hh-weighted   -87.6]
+    2019 vs 2017                       out: b   +6.4 ( 4.1)  eps -23.87 (15.33) [hh-weighted  -190.3] | net: b   +4.9 ( 1.2)  eps -18.06 ( 4.53) [hh-weighted  -144.0]
+    Post x dSALT (2018-19 vs 2011-17)  out: b   +6.6 ( 2.7)  eps -24.49 (10.10) [hh-weighted  -195.2] | net: b   +4.6 ( 0.8)  eps -16.93 ( 2.85) [hh-weighted  -135.0]
+   eps uses the income-weighted k (ratio of state aggregates: lost federal tax / AGI); [hh-weighted] uses the ACS household-mean k (mean over households of each one's change, most of which are zero), 8x larger in absolute value.
+
+== Stock semi-elasticity per year, 49 b / (k N): extra out-migrants (net: net out-migrants) to all destinations in % of the origin's returns per 100 log points of its net-of-tax rate ==
+   N: mean state 2974k returns, NY 9695k, CA 18099k. Multiply by the state's cap-induced change (NY -2.43, CA -2.08 log points) for the 2018-19 annual effect; two years for the cumulative.
+                                 sample outcome
+                                 <char>  <char>
+ 1:                           all dyads    emig
+ 2:                           all dyads    emig
+ 3:                           all dyads    emig
+ 4:                           all dyads    emig
+ 5:                           all dyads    emig
+ 6:                           all dyads     net
+ 7:                           all dyads     net
+ 8:                           all dyads     net
+ 9:                           all dyads     net
+10:                           all dyads     net
+11: excl. any dyad touching NY CA FL TX    emig
+12: excl. any dyad touching NY CA FL TX    emig
+13: excl. any dyad touching NY CA FL TX    emig
+14: excl. any dyad touching NY CA FL TX    emig
+15: excl. any dyad touching NY CA FL TX    emig
+16: excl. any dyad touching NY CA FL TX     net
+17: excl. any dyad touching NY CA FL TX     net
+18: excl. any dyad touching NY CA FL TX     net
+19: excl. any dyad touching NY CA FL TX     net
+20: excl. any dyad touching NY CA FL TX     net
+                                 sample outcome
+                                 <char>  <char>
+                             estimate     b stock_mean stock_NY stock_CA
+                               <char> <num>      <num>    <num>    <num>
+ 1:                      2018 vs 2011   3.6     -0.177   -0.054   -0.029
+ 2:                      2019 vs 2011   7.2     -0.359   -0.110   -0.059
+ 3:                      2018 vs 2017   0.7     -0.037   -0.011   -0.006
+ 4:                      2019 vs 2017   4.4     -0.218   -0.067   -0.036
+ 5: Post x dSALT (2018-19 vs 2011-17)   3.3     -0.163   -0.050   -0.027
+ 6:                      2018 vs 2011   8.8     -0.441   -0.135   -0.072
+ 7:                      2019 vs 2011  15.9     -0.794   -0.244   -0.131
+ 8:                      2018 vs 2017   1.3     -0.065   -0.020   -0.011
+ 9:                      2019 vs 2017   8.4     -0.418   -0.128   -0.069
+10: Post x dSALT (2018-19 vs 2011-17)   7.1     -0.354   -0.109   -0.058
+11:                      2018 vs 2011   1.0     -0.052   -0.016   -0.009
+12:                      2019 vs 2011   1.3     -0.063   -0.019   -0.010
+13:                      2018 vs 2017   0.3     -0.014   -0.004   -0.002
+14:                      2019 vs 2017   0.5     -0.025   -0.008   -0.004
+15: Post x dSALT (2018-19 vs 2011-17)   0.6     -0.031   -0.010   -0.005
+16:                      2018 vs 2011   2.1     -0.107   -0.033   -0.018
+17:                      2019 vs 2011   2.5     -0.124   -0.038   -0.020
+18:                      2018 vs 2017   0.3     -0.015   -0.005   -0.003
+19:                      2019 vs 2017   0.6     -0.032   -0.010   -0.005
+20: Post x dSALT (2018-19 vs 2011-17)   1.2     -0.060   -0.018   -0.010
+                             estimate     b stock_mean stock_NY stock_CA
+                               <char> <num>      <num>    <num>    <num>

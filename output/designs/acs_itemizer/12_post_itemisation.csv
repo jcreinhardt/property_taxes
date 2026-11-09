@@ -1,0 +1,129 @@
+year,b,se,n,source,outcome,regressor
+2011,-0.0170011999285636,0.0499496773327398,22050,SOI returns,"Out-migration per 1,000 origin returns",top_level_o
+2012,-0.0298675775194787,0.0499907327498026,22050,SOI returns,"Out-migration per 1,000 origin returns",top_level_o
+2013,-0.0111676797294898,0.0488120393695102,22050,SOI returns,"Out-migration per 1,000 origin returns",top_level_o
+2014,-0.00898706045220027,0.0441359006573209,22050,SOI returns,"Out-migration per 1,000 origin returns",top_level_o
+2015,-0.00958786171672633,0.0487228147918549,22050,SOI returns,"Out-migration per 1,000 origin returns",top_level_o
+2016,-0.0131576006999068,0.0569373478293307,22050,SOI returns,"Out-migration per 1,000 origin returns",top_level_o
+2018,0.00700179752995569,0.0490382551489523,22050,SOI returns,"Out-migration per 1,000 origin returns",top_level_o
+2019,-0.00181912183945915,0.0492803883925793,22050,SOI returns,"Out-migration per 1,000 origin returns",top_level_o
+2011,-0.0444039813117516,0.0500479623870505,22050,SOI returns,"Out-migration per 1,000 origin returns",top_diff_o
+2012,-0.0453624211742778,0.050788466107072,22050,SOI returns,"Out-migration per 1,000 origin returns",top_diff_o
+2013,-0.0313197131142688,0.0491382925082127,22050,SOI returns,"Out-migration per 1,000 origin returns",top_diff_o
+2014,-0.0151394546894833,0.0448912903308927,22050,SOI returns,"Out-migration per 1,000 origin returns",top_diff_o
+2015,-0.00615711441884077,0.0493497225946937,22050,SOI returns,"Out-migration per 1,000 origin returns",top_diff_o
+2016,-0.0106177278172345,0.0569042026840098,22050,SOI returns,"Out-migration per 1,000 origin returns",top_diff_o
+2018,0.001659228120311,0.0492260870126852,22050,SOI returns,"Out-migration per 1,000 origin returns",top_diff_o
+2019,0.00872293166479438,0.0499698643499657,22050,SOI returns,"Out-migration per 1,000 origin returns",top_diff_o
+2011,0.00226482989609048,0.0150036824636175,22050,SOI returns,"Out-migration per 1,000 origin returns",level
+2012,-0.0041068552261784,0.01508930563009,22050,SOI returns,"Out-migration per 1,000 origin returns",level
+2013,-0.00199882577041416,0.014740186022807,22050,SOI returns,"Out-migration per 1,000 origin returns",level
+2014,-0.00767168955645203,0.0131683688465609,22050,SOI returns,"Out-migration per 1,000 origin returns",level
+2015,-0.00359032914827978,0.0147115869497409,22050,SOI returns,"Out-migration per 1,000 origin returns",level
+2016,0.00618537365379335,0.0170867422864897,22050,SOI returns,"Out-migration per 1,000 origin returns",level
+2018,0.00321905938304615,0.014440696447148,22050,SOI returns,"Out-migration per 1,000 origin returns",level
+2019,0.00382887141395466,0.0145531158437706,22050,SOI returns,"Out-migration per 1,000 origin returns",level
+2011,-0.0395245495306825,0.0478690048287643,22050,SOI returns,"Out-migration per 1,000 origin returns",diff
+2012,-0.0530392016730419,0.0482563075218317,22050,SOI returns,"Out-migration per 1,000 origin returns",diff
+2013,-0.0230133063441043,0.0458982533119605,22050,SOI returns,"Out-migration per 1,000 origin returns",diff
+2014,0.0060576417562743,0.0408589043864794,22050,SOI returns,"Out-migration per 1,000 origin returns",diff
+2015,-0.00587287555602739,0.0448895671225823,22050,SOI returns,"Out-migration per 1,000 origin returns",diff
+2016,-0.0212656256134661,0.051398689430857,22050,SOI returns,"Out-migration per 1,000 origin returns",diff
+2018,0.0099757024692089,0.0438023046717933,22050,SOI returns,"Out-migration per 1,000 origin returns",diff
+2019,0.0298417042090079,0.0442665094019717,22050,SOI returns,"Out-migration per 1,000 origin returns",diff
+2011,0.0131478735909385,0.0200613337453697,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_level_o
+2012,-0.0130491557880497,0.0204537791390049,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_level_o
+2013,0.000898850653405794,0.0211770907922035,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_level_o
+2014,0.00355930418682864,0.0197993521139571,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_level_o
+2015,-0.0100545927616354,0.0229963895243086,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_level_o
+2016,-0.02910968457066,0.0286107241496029,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_level_o
+2018,0.0104288579443251,0.0243634025595821,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_level_o
+2019,-0.0122690194843172,0.0285669274734032,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_level_o
+2011,-0.0160664009567365,0.0185459505732603,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_diff_o
+2012,-0.0249940033287238,0.0188425976249494,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_diff_o
+2013,-0.0275479325626372,0.0196162686172421,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_diff_o
+2014,-0.0405326161837107,0.018372200295709,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_diff_o
+2015,-0.007623467146174,0.0215313590981719,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_diff_o
+2016,0.0204964731069797,0.0263414933946688,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_diff_o
+2018,-0.0060300566571053,0.0220351193993109,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_diff_o
+2019,0.00253854648925565,0.0259955872756147,22050,SOI returns,"Net out-migration per 1,000 origin returns",top_diff_o
+2011,-0.00260177421215344,0.00589856543625605,22050,SOI returns,"Net out-migration per 1,000 origin returns",level
+2012,-0.00730566724241397,0.00620701778261663,22050,SOI returns,"Net out-migration per 1,000 origin returns",level
+2013,0.0026437415760166,0.00642265119046491,22050,SOI returns,"Net out-migration per 1,000 origin returns",level
+2014,-0.00500704155855913,0.00611761983293612,22050,SOI returns,"Net out-migration per 1,000 origin returns",level
+2015,-0.0026205877783758,0.00696733891437126,22050,SOI returns,"Net out-migration per 1,000 origin returns",level
+2016,0.003654226981915,0.00870947478815323,22050,SOI returns,"Net out-migration per 1,000 origin returns",level
+2018,0.00648552298869663,0.00737405070885803,22050,SOI returns,"Net out-migration per 1,000 origin returns",level
+2019,0.00589332410261335,0.00804255086868997,22050,SOI returns,"Net out-migration per 1,000 origin returns",level
+2011,-0.0903875801568598,0.0259112696151658,22050,SOI returns,"Net out-migration per 1,000 origin returns",diff
+2012,-0.0810512186988204,0.0275491322955956,22050,SOI returns,"Net out-migration per 1,000 origin returns",diff
+2013,-0.0523624032004819,0.0282421020453098,22050,SOI returns,"Net out-migration per 1,000 origin returns",diff
+2014,-0.08347487560247,0.0275289008523074,22050,SOI returns,"Net out-migration per 1,000 origin returns",diff
+2015,-0.0269977245437776,0.030452181139566,22050,SOI returns,"Net out-migration per 1,000 origin returns",diff
+2016,0.0468998572745533,0.0374570812477291,22050,SOI returns,"Net out-migration per 1,000 origin returns",diff
+2018,0.0131561211095327,0.0338210106740565,22050,SOI returns,"Net out-migration per 1,000 origin returns",diff
+2019,0.0779932122436052,0.0375148965075943,22050,SOI returns,"Net out-migration per 1,000 origin returns",diff
+2011,-0.0271946194038604,0.0393775647575902,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_level_o
+2012,-0.0461785619210589,0.0396397432929797,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_level_o
+2013,-0.0471572534423945,0.0392712846795697,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_level_o
+2014,-0.00158149022430334,0.0393183182206983,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_level_o
+2015,-0.00252687601912332,0.0396943805348787,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_level_o
+2016,-0.0310635203993117,0.0389560842719586,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_level_o
+2018,-0.0211686587072156,0.0387294959548349,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_level_o
+2020,-0.0146176051616993,0.0388620986857449,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_level_o
+2011,-0.024880735301129,0.0399609228839122,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_diff_o
+2012,-0.0406135920634684,0.0412258520817659,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_diff_o
+2013,-0.030590185327648,0.0402517895261333,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_diff_o
+2014,-0.0132918025447362,0.0389377065536947,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_diff_o
+2015,-0.0166275141510962,0.0391671152018913,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_diff_o
+2016,-0.0205740177613628,0.0388125032190946,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_diff_o
+2018,0.00199699285578996,0.0391542526443235,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_diff_o
+2020,0.023597052296988,0.03981632280221,22050,ACS household heads,"Out-migration per 1,000 origin returns",top_diff_o
+2011,-0.0109562233327091,0.0114931343549363,22050,ACS household heads,"Out-migration per 1,000 origin returns",level
+2012,-0.0266071751044907,0.0118800343835507,22050,ACS household heads,"Out-migration per 1,000 origin returns",level
+2013,-0.0264370032699665,0.0122147965597628,22050,ACS household heads,"Out-migration per 1,000 origin returns",level
+2014,-0.0107346892414624,0.0112593011382889,22050,ACS household heads,"Out-migration per 1,000 origin returns",level
+2015,-0.00473754264142121,0.0112220561449194,22050,ACS household heads,"Out-migration per 1,000 origin returns",level
+2016,-0.00756394349731072,0.0118036473702609,22050,ACS household heads,"Out-migration per 1,000 origin returns",level
+2018,-0.00400433206792472,0.0111935269754982,22050,ACS household heads,"Out-migration per 1,000 origin returns",level
+2020,-0.000180020739359618,0.0115285858478822,22050,ACS household heads,"Out-migration per 1,000 origin returns",level
+2011,-0.0596432530610429,0.0351717664982518,22050,ACS household heads,"Out-migration per 1,000 origin returns",diff
+2012,-0.110981679102047,0.0375030539911869,22050,ACS household heads,"Out-migration per 1,000 origin returns",diff
+2013,-0.0821901054513282,0.0373361201684303,22050,ACS household heads,"Out-migration per 1,000 origin returns",diff
+2014,-0.0331329362897113,0.0341643989033276,22050,ACS household heads,"Out-migration per 1,000 origin returns",diff
+2015,-0.0204504030524965,0.0333539338293513,22050,ACS household heads,"Out-migration per 1,000 origin returns",diff
+2016,-0.0171347714838444,0.033248957140065,22050,ACS household heads,"Out-migration per 1,000 origin returns",diff
+2018,-0.00737016436394175,0.0327331557714893,22050,ACS household heads,"Out-migration per 1,000 origin returns",diff
+2020,0.0292504798979696,0.0335372121719031,22050,ACS household heads,"Out-migration per 1,000 origin returns",diff
+2011,-0.0183502785300598,0.0317514272071118,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_level_o
+2012,-0.0733030009142934,0.0337174715155361,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_level_o
+2013,-0.0308296340870687,0.0318487815923579,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_level_o
+2014,-0.00344062856824204,0.033542340815829,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_level_o
+2015,0.00290832275750119,0.0332716630887161,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_level_o
+2016,-0.0375859883899289,0.0344202632237904,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_level_o
+2018,-0.00793287513525189,0.0337519069924972,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_level_o
+2020,-0.0111799338301613,0.0383652058712193,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_level_o
+2011,-0.0143810534538301,0.0304545520126306,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_diff_o
+2012,-0.0794761699108395,0.0326393121419417,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_diff_o
+2013,-0.032888253017047,0.0312718419385362,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_diff_o
+2014,-0.00601659987163082,0.0322854096266739,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_diff_o
+2015,-0.0143448229676257,0.0312817621308185,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_diff_o
+2016,-0.0299143687764525,0.0319727736630046,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_diff_o
+2018,-0.0155717669964908,0.0315570813458111,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_diff_o
+2020,0.0118175174999095,0.0368085689208875,22050,ACS household heads,"Net out-migration per 1,000 origin returns",top_diff_o
+2011,-0.0105406595404457,0.00953072411946583,22050,ACS household heads,"Net out-migration per 1,000 origin returns",level
+2012,-0.0360181062262149,0.0102883305924259,22050,ACS household heads,"Net out-migration per 1,000 origin returns",level
+2013,-0.0277411640515413,0.00998201556423189,22050,ACS household heads,"Net out-migration per 1,000 origin returns",level
+2014,-0.00646677607543834,0.0104106232076842,22050,ACS household heads,"Net out-migration per 1,000 origin returns",level
+2015,-0.00634527539311414,0.00941585683845007,22050,ACS household heads,"Net out-migration per 1,000 origin returns",level
+2016,-0.0111879054368676,0.01061042365874,22050,ACS household heads,"Net out-migration per 1,000 origin returns",level
+2018,-0.00784900152075514,0.00962974695959925,22050,ACS household heads,"Net out-migration per 1,000 origin returns",level
+2020,-0.00220387176744419,0.0110849306296745,22050,ACS household heads,"Net out-migration per 1,000 origin returns",level
+2011,-0.0890611622615378,0.0338638031529798,22050,ACS household heads,"Net out-migration per 1,000 origin returns",diff
+2012,-0.154942124553014,0.0382854743175327,22050,ACS household heads,"Net out-migration per 1,000 origin returns",diff
+2013,-0.105534295865663,0.0362457606435804,22050,ACS household heads,"Net out-migration per 1,000 origin returns",diff
+2014,-0.034401123812453,0.0400442350473628,22050,ACS household heads,"Net out-migration per 1,000 origin returns",diff
+2015,-0.0319571196625758,0.0344957216858034,22050,ACS household heads,"Net out-migration per 1,000 origin returns",diff
+2016,-0.0245180855255618,0.0384785714464931,22050,ACS household heads,"Net out-migration per 1,000 origin returns",diff
+2018,-0.0327654695427918,0.0367125597439021,22050,ACS household heads,"Net out-migration per 1,000 origin returns",diff
+2020,0.0806365717268834,0.0444242349284177,22050,ACS household heads,"Net out-migration per 1,000 origin returns",diff
