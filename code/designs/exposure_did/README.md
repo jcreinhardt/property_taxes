@@ -37,7 +37,8 @@ Units (county, ZIP, state, district, parcel) with higher pre-period SALT exposur
 | `21_soi_state_migration_taxes.R` | net migration rates (from `20`) on effective state income tax rates (`build/exposure/07`): state + year FE, lags, first and long differences, reform case studies |
 
 Numbers 17 and 18 were taken twice by sessions running in parallel: `17_housing_stock` / `18_rents_altos` (outputs `17_housing_stock*`, `d18_*`)
-and `17_state_did_big_four` / `18_state_did_big_four_dataaxle` (outputs `c17_*`, `c18_*`). File names are distinct.
+and `17_state_did_big_four` / `18_state_did_big_four_dataaxle` (outputs `c17_*`, `c18_*`); likewise 20 and 21: `20_soi_state_net_migration` /
+`21_soi_state_migration_taxes` (outputs `20_*`, `21_*`) and `20_diop_green_event_studies` / `21_soi_mover_trends` (outputs `c20_*`, `c21_*`). File names are distinct.
 
 `16_diop_green_table7.R` (Diop & Green Table 7 / Table 6 on state-to-state dyads without their controls) was removed on
 2026-10-28; results and figures in `notebook/2026-10-27-diop-green-table7-replication`, code in commit 73f3a8e
