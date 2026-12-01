@@ -1,0 +1,108 @@
+% ptaxslides.sty -- house Beamer style for the property_taxes / SALT-cap project (metropolis theme).
+% Copy this file next to the deck (e.g. text/) and load it with \usepackage{ptaxslides}.
+% Rules and rationale: .claude/skills/beamer-slides/SKILL.md. Compiles with pdfLaTeX, LuaLaTeX or XeLaTeX.
+% Class line to use:  \documentclass[11pt,aspectratio=169]{beamer}   (canvas 160 x 90 mm)
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{ptaxslides}[2026/11/09 house beamer style, metropolis]
+
+% --- Packages ----------------------------------------------------------------
+\RequirePackage{iftex}
+\ifPDFTeX \RequirePackage[T1]{fontenc} \fi
+\RequirePackage[sfdefault,book,semibold,lining]{FiraSans} % Book (not Light) for projectors; SemiBold for \textbf
+\usefonttheme{professionalfonts}                          % let the packages below set the maths fonts
+\RequirePackage{amsmath}
+\RequirePackage{dsfont}                                  % \mathds{1} for indicators
+\RequirePackage[italic,defaultmathsizes]{mathastext}     % maths letters, digits, minus in Fira: tables and equations match the text
+\RequirePackage{microtype}
+\RequirePackage{booktabs}
+\RequirePackage{dcolumn}
+\RequirePackage{graphicx}
+\RequirePackage{tikz}
+\usetikzlibrary{fit,calc,positioning,arrows.meta}
+\RequirePackage{appendixnumberbeamer}
+\RequirePackage{pgfpages} % speaker notes on a second screen
+
+\newcolumntype{d}{D{.}{.}{-1}} % align on the decimal point
+
+% --- Colours: the same red/blue as code/R/theme.R (COL_SIDE, COL_PERIOD) ------
+% Two accents only: blue = structure and the low-tax / control series, red = emphasis and the
+% high-tax / treated / post series, grey = context. Green is a reserve for a third series.
+\definecolor{ptaxblue}{HTML}{2166AC}
+\definecolor{ptaxred}{HTML}{B2182B}
+\definecolor{ptaxgrey}{HTML}{8C8C8C}  % ggplot grey55
+\definecolor{ptaxgreen}{HTML}{1B7837}
+\definecolor{ptaxtext}{HTML}{1F2328}
+\definecolor{ptaxlight}{HTML}{F2F5F9}
+
+\newcommand{\cblue}[1]{{\color{ptaxblue}#1}}
+\newcommand{\cred}[1]{{\color{ptaxred}#1}}
+\newcommand{\cgrey}[1]{{\color{ptaxgrey}#1}}
+\newcommand{\cgreen}[1]{{\color{ptaxgreen}#1}}
+
+% --- Theme: metropolis, with the project palette -------------------------------
+% Decision 2026-11-09: metropolis (progress bar in the frame title, filled blocks) over the
+% restyled default theme. Fira Book is loaded above, so body text is not metropolis's Light.
+\usetheme[progressbar=frametitle,block=fill,numbering=counter]{metropolis}
+\setbeamercolor{alerted text}{fg=ptaxred}             % \alert{} = the one number to remember, same red as the figures
+\setbeamercolor{progress bar}{fg=ptaxred,bg=ptaxgrey!30}
+\setbeamercolor{block title}{fg=ptaxblue}
+\setbeamercolor{button}{bg=ptaxlight,fg=ptaxblue}
+\setbeamercolor{itemize subitem}{fg=ptaxgrey}
+\setbeamerfont{frametitle}{series=\bfseries}           % SemiBold claim titles, two lines allowed
+\setbeamercovered{invisible}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=1.6em,text margin right=1.6em} % metropolis's 0.07\paperwidth margins waste a tenth of the width
+
+% Lists: wideitemize spaces items so less fits (Goldsmith-Pinkham).
+\newenvironment{wideitemize}{\itemize\addtolength{\itemsep}{10pt}}{\enditemize}
+
+% Numbered source marks:  ...\fn{1} in the text, then \source{\fn{1} JCT 2018 \quad \fn{2} CRS}
+\newcommand{\fn}[1]{\textsuperscript{\color{ptaxgrey}#1}}
+
+% Speaker notes page (pale background so notes are never mistaken for slides).
+\setbeamertemplate{note page}{\pagecolor{yellow!5}\vspace*{1em}\insertnote}
+% --- Frames -------------------------------------------------------------------
+% Section break: one phrase on the theme's standout page, unnumbered.  \begin{transitionframe}Results\end{transitionframe}
+\newenvironment{transitionframe}{%
+  \begin{frame}[standout,noframenumbering]}{%   metropolis standout frame: the theme's dark title colour
+  \end{frame}}
+
+% Figure under a (two-line) headline:  \slidefig{file}  or  \slidefig[0.8]{file}
+% Never wider than the text, never taller than what is left under a two-line title (0.70 under the metropolis title bar).
+\newcommand{\slidefig}[2][1]{%
+  \begin{center}\includegraphics[width=#1\linewidth,height=0.70\textheight,keepaspectratio]{#2}\end{center}}
+
+% --- Absolute-position helpers (need two compile passes; latexmk does that) ---
+% Source line at the bottom left:  \source{IRS SOI county data, 2012--2022.}
+\newcommand{\source}[1]{%
+  \par\nointerlineskip\vbox to 0pt{\vss\hbox{%   zero height: the overlay must not cost a text line
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=south west,inner sep=0pt,font=\scriptsize,text=ptaxgrey,text width=0.9\paperwidth,align=left]
+      at ([xshift=1.6em,yshift=0.7em]current page.south west) {#1};
+  \end{tikzpicture}}}}
+
+% Link to a backup slide, bottom right next to the frame number:  \appendixlink{robust}{Robustness}
+\newcommand{\appendixlink}[2]{%
+  \par\nointerlineskip\vbox to 0pt{\vss\hbox{%   zero height, like \source
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=south east,inner sep=0pt]
+      at ([xshift=-3.2em,yshift=0.55em]current page.south east) {\hyperlink{#1}{\beamergotobutton{#2}}};
+  \end{tikzpicture}}}}
+
+% Return button on the backup slide:  \backlink{main-result}
+\newcommand{\backlink}[1]{%
+  \par\nointerlineskip\vbox to 0pt{\vss\hbox{%   zero height, like \source
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=south east,inner sep=0pt]
+      at ([xshift=-3.2em,yshift=0.55em]current page.south east) {\hyperlink{#1}{\beamerreturnbutton{Back}}};
+  \end{tikzpicture}}}}
+
+% Highlight a block of table cells (after Goldsmith-Pinkham). Put \cellfrom{id} before the first
+% cell's number and \cellto{id} after the last one, then \highlightcells<2->{id} after the tabular.
+\newcommand{\cellfrom}[1]{\tikz[overlay,remember picture]\node (cell-#1-a) at (-0.3em,0.75em) {};}
+\newcommand{\cellto}[1]{\tikz[overlay,remember picture]\node (cell-#1-b) at (0.1em,-0.35em) {};}
+\newcommand<>{\highlightcells}[1]{%
+  \only#2{\tikz[overlay,remember picture]
+    \node[draw=ptaxred,very thick,rounded corners=2pt,inner sep=1pt,fit=(cell-#1-a)(cell-#1-b)] {};}}
+
+\endinput

@@ -1,0 +1,421 @@
+2SLS of 44 (GAP=xabs) on both sides: G x year instrumented by (Z, high, Z x high) x year; unit FE + pair x year FE, SE by county, 2017 = 0.
+ Z = signed distance / 10 mi (low side negative), high = high-tax side. First stage: tracts, pair FE, SE by county.
+
+                  sample tracts pairs mean_G              Z           high
+      rural pairs, 50 mi  17006    53  0.293 +0.307 (0.060) -0.391 (0.220)
+    density < 500, 50 mi   7460    68  0.116 +0.125 (0.014) -0.136 (0.044)
+  density < 1,000, 50 mi  10478    68  0.152 +0.157 (0.017) -0.159 (0.059)
+  density < 2,000, 50 mi  14830    69  0.208 +0.201 (0.024) -0.186 (0.084)
+  density < 5,000, 50 mi  23628    70  0.312 +0.272 (0.035) -0.253 (0.129)
+  density < 1,000, 25 mi   6628    68  0.240 +0.446 (0.041) -0.224 (0.083)
+ density < 1,000, 100 mi  14061    68  0.113 +0.066 (0.009) -0.124 (0.045)
+ density < 1,000, 200 mi  15462    68  0.102 +0.046 (0.007) -0.131 (0.040)
+  density < 5,000, 25 mi  15197    70  0.485 +0.703 (0.086) -0.322 (0.161)
+             Zh F_all F_slopes F_Zonly F_r16_Zonly
+ -0.497 (0.076)  19.2     22.3     3.6        29.6
+ -0.202 (0.016)  64.8     96.8     3.4       263.2
+ -0.258 (0.020)  59.6     89.3     2.8       213.8
+ -0.339 (0.028)  57.9     85.0     3.3       138.3
+ -0.469 (0.042)  49.2     68.2     3.6        77.9
+ -0.764 (0.054)  68.1    101.7     3.2       131.3
+ -0.103 (0.010)  43.1     61.6     1.4       306.1
+ -0.062 (0.007)  33.0     45.0     1.3       217.9
+ -1.245 (0.106)  51.7     76.7     3.9        87.8
+
+Post-2017 mean of beta_t per pp of G (pre = mean 2013-16), RMS SE over post years, significant pre / post years, median own-year first-stage F:
+
+== rural pairs, 50 mi 
+     unit                                                         outcome units
+    tract                               log median sale price (CoreLogic) 16337
+    tract                             log tax bill per parcel (CoreLogic) 16337
+    tract                       log assessed value per parcel (CoreLogic) 16327
+    tract                               effective tax rate, % (CoreLogic) 16337
+    tract                               sales per 100 parcels (CoreLogic) 16337
+    tract                                 log median HH income (ACS 5-yr) 16334
+    tract                                log median home value (ACS 5-yr) 16327
+    tract                                       log population (ACS 5-yr) 16337
+    tract                                          owner share (ACS 5-yr) 16336
+    tract                                 move-out rate, %/yr (Data Axle) 16038
+ district                      log property tax per pupil (F-33 district)  1942
+ district                     log local revenue per pupil (F-33 district)  2329
+ district                     log state revenue per pupil (F-33 district)  2328
+ district                  log current spending per pupil (F-33 district)  2329
+ district                                   log enrolment (F-33 district)  2329
+   county              log property tax, school districts in county (CoG)   657
+   county                 log total tax, school districts in county (CoG)   657
+   county log property tax, all local govts in county (CoG, census years)   812
+   county              log total tax, all local govts (CoG, census years)   812
+   county            log expenditure, all local govts (CoG, census years)   812
+    pre   post se_post sig_pre sig_post F_own_med
+ -0.021 -0.027   0.027       1        0      17.8
+ -0.016 -0.022   0.027       1        0      17.9
+  0.028 -0.007   0.026       0        0      17.9
+ -0.036  0.030   0.055       0        0      17.8
+ -0.076  0.197   0.126       0        1      17.8
+  0.004 -0.003   0.007       0        1      19.2
+  0.009 -0.024   0.012       0        6      19.2
+  0.006 -0.008   0.004       1        2      19.2
+  0.000  0.002   0.002       0        0      19.2
+  0.080  0.032   0.135       0        0      19.2
+  0.021 -0.011   0.021       0        0       8.2
+  0.013 -0.034   0.031       0        0      12.0
+  0.032  0.010   0.021       2        0      12.0
+  0.018 -0.009   0.012       1        0      12.0
+  0.007 -0.003   0.011       0        0      12.0
+  0.081 -0.048   0.061       1        1      23.7
+  0.072 -0.083   0.066       1        1      23.8
+    NaN -0.050   0.057       0        0      27.7
+    NaN -0.093   0.062       0        0      27.7
+    NaN -0.105   0.058       0        0      27.7
+
+== density < 500, 50 mi 
+     unit                                                         outcome units
+    tract                               log median sale price (CoreLogic)  7044
+    tract                             log tax bill per parcel (CoreLogic)  7044
+    tract                       log assessed value per parcel (CoreLogic)  7037
+    tract                               effective tax rate, % (CoreLogic)  7044
+    tract                               sales per 100 parcels (CoreLogic)  7044
+    tract                                 log median HH income (ACS 5-yr)  7041
+    tract                                log median home value (ACS 5-yr)  7041
+    tract                                       log population (ACS 5-yr)  7043
+    tract                                          owner share (ACS 5-yr)  7043
+    tract                                 move-out rate, %/yr (Data Axle)  6955
+ district                      log property tax per pupil (F-33 district)  1734
+ district                     log local revenue per pupil (F-33 district)  2086
+ district                     log state revenue per pupil (F-33 district)  2086
+ district                  log current spending per pupil (F-33 district)  2086
+ district                                   log enrolment (F-33 district)  2086
+   county              log property tax, school districts in county (CoG)   573
+   county                 log total tax, school districts in county (CoG)   573
+   county log property tax, all local govts in county (CoG, census years)   759
+   county              log total tax, all local govts (CoG, census years)   759
+   county            log expenditure, all local govts (CoG, census years)   759
+    pre   post se_post sig_pre sig_post F_own_med
+ -0.025 -0.010   0.027       0        0      58.8
+  0.025 -0.003   0.029       0        0      58.9
+  0.063  0.025   0.041       1        0      58.9
+  0.071  0.051   0.067       0        0      58.8
+ -0.002  0.194   0.181       0        2      58.8
+  0.000 -0.007   0.013       0        0      64.8
+  0.014 -0.008   0.014       0        0      64.7
+  0.011 -0.010   0.013       0        0      64.8
+ -0.002  0.003   0.005       0        0      64.8
+ -0.026  0.036   0.192       0        0      64.4
+ -0.006  0.003   0.038       0        0      35.7
+  0.009  0.032   0.044       0        0      41.2
+ -0.020  0.030   0.036       0        0      41.2
+ -0.004  0.010   0.020       0        0      41.2
+  0.017 -0.027   0.021       2        0      41.2
+  0.084 -0.050   0.138       0        0      20.4
+  0.097 -0.031   0.137       0        0      20.8
+    NaN  0.004   0.126       0        0      24.4
+    NaN -0.029   0.136       0        0      24.4
+    NaN -0.183   0.102       0        0      24.4
+
+== density < 1,000, 50 mi 
+     unit                                                         outcome units
+    tract                               log median sale price (CoreLogic)  9934
+    tract                             log tax bill per parcel (CoreLogic)  9934
+    tract                       log assessed value per parcel (CoreLogic)  9927
+    tract                               effective tax rate, % (CoreLogic)  9934
+    tract                               sales per 100 parcels (CoreLogic)  9934
+    tract                                 log median HH income (ACS 5-yr)  9931
+    tract                                log median home value (ACS 5-yr)  9931
+    tract                                       log population (ACS 5-yr)  9933
+    tract                                          owner share (ACS 5-yr)  9933
+    tract                                 move-out rate, %/yr (Data Axle)  9820
+ district                      log property tax per pupil (F-33 district)  2184
+ district                     log local revenue per pupil (F-33 district)  2680
+ district                     log state revenue per pupil (F-33 district)  2680
+ district                  log current spending per pupil (F-33 district)  2680
+ district                                   log enrolment (F-33 district)  2680
+   county              log property tax, school districts in county (CoG)   709
+   county                 log total tax, school districts in county (CoG)   709
+   county log property tax, all local govts in county (CoG, census years)   930
+   county              log total tax, all local govts (CoG, census years)   930
+   county            log expenditure, all local govts (CoG, census years)   930
+    pre   post se_post sig_pre sig_post F_own_med
+ -0.008 -0.012   0.019       0        0      56.7
+  0.019 -0.007   0.020       0        0      56.4
+  0.060  0.009   0.029       1        0      56.4
+  0.045  0.031   0.042       0        0      56.7
+ -0.059  0.166   0.154       0        1      56.7
+  0.006 -0.008   0.009       0        1      59.5
+  0.013 -0.016   0.010       1        2      59.4
+  0.010 -0.012   0.009       2        1      59.5
+  0.000  0.003   0.003       0        0      59.5
+ -0.035  0.002   0.142       1        0      59.6
+  0.004  0.004   0.028       0        0      31.1
+ -0.007 -0.011   0.037       0        0      38.5
+ -0.020  0.019   0.025       0        0      38.5
+ -0.002  0.001   0.014       0        0      38.5
+  0.014 -0.017   0.015       2        0      38.5
+  0.064 -0.057   0.103       0        0      29.3
+  0.056 -0.089   0.104       0        1      29.4
+    NaN -0.045   0.104       0        0      34.1
+    NaN -0.078   0.114       0        0      34.1
+    NaN -0.124   0.076       0        0      34.1
+
+== density < 2,000, 50 mi 
+     unit                                                         outcome units
+    tract                               log median sale price (CoreLogic) 14147
+    tract                             log tax bill per parcel (CoreLogic) 14147
+    tract                       log assessed value per parcel (CoreLogic) 14138
+    tract                               effective tax rate, % (CoreLogic) 14147
+    tract                               sales per 100 parcels (CoreLogic) 14147
+    tract                                 log median HH income (ACS 5-yr) 14144
+    tract                                log median home value (ACS 5-yr) 14144
+    tract                                       log population (ACS 5-yr) 14146
+    tract                                          owner share (ACS 5-yr) 14146
+    tract                                 move-out rate, %/yr (Data Axle) 13999
+ district                      log property tax per pupil (F-33 district)  2657
+ district                     log local revenue per pupil (F-33 district)  3267
+ district                     log state revenue per pupil (F-33 district)  3267
+ district                  log current spending per pupil (F-33 district)  3267
+ district                                   log enrolment (F-33 district)  3267
+   county              log property tax, school districts in county (CoG)   815
+   county                 log total tax, school districts in county (CoG)   815
+   county log property tax, all local govts in county (CoG, census years)  1062
+   county              log total tax, all local govts (CoG, census years)  1062
+   county            log expenditure, all local govts (CoG, census years)  1062
+    pre   post se_post sig_pre sig_post F_own_med
+ -0.018 -0.019   0.017       0        1      54.9
+  0.008 -0.007   0.015       0        0      54.2
+  0.033  0.008   0.020       0        1      54.3
+  0.028  0.031   0.031       0        0      55.0
+ -0.058  0.165   0.131       0        0      54.9
+  0.001 -0.008   0.006       0        1      57.9
+  0.010 -0.012   0.008       2        2      57.7
+  0.011 -0.015   0.006       4        5      57.9
+  0.000  0.002   0.002       0        0      57.9
+  0.028 -0.010   0.109       0        0      57.3
+  0.008  0.004   0.020       0        0      30.3
+  0.000 -0.002   0.025       0        0      38.6
+ -0.010  0.016   0.020       0        0      38.6
+  0.001 -0.001   0.010       0        0      38.6
+  0.011 -0.014   0.010       2        0      38.6
+  0.071 -0.014   0.073       0        0      42.5
+  0.062 -0.029   0.073       0        0      42.5
+    NaN -0.017   0.073       0        0      48.7
+    NaN -0.050   0.081       0        0      48.7
+    NaN -0.105   0.060       0        0      48.7
+
+== density < 5,000, 50 mi 
+     unit                                                         outcome units
+    tract                               log median sale price (CoreLogic) 22774
+    tract                             log tax bill per parcel (CoreLogic) 22774
+    tract                       log assessed value per parcel (CoreLogic) 22764
+    tract                               effective tax rate, % (CoreLogic) 22774
+    tract                               sales per 100 parcels (CoreLogic) 22774
+    tract                                 log median HH income (ACS 5-yr) 22771
+    tract                                log median home value (ACS 5-yr) 22771
+    tract                                       log population (ACS 5-yr) 22773
+    tract                                          owner share (ACS 5-yr) 22773
+    tract                                 move-out rate, %/yr (Data Axle) 22550
+ district                      log property tax per pupil (F-33 district)  3380
+ district                     log local revenue per pupil (F-33 district)  4107
+ district                     log state revenue per pupil (F-33 district)  4107
+ district                  log current spending per pupil (F-33 district)  4107
+ district                                   log enrolment (F-33 district)  4107
+   county              log property tax, school districts in county (CoG)   915
+   county                 log total tax, school districts in county (CoG)   915
+   county log property tax, all local govts in county (CoG, census years)  1196
+   county              log total tax, all local govts (CoG, census years)  1196
+   county            log expenditure, all local govts (CoG, census years)  1196
+    pre   post se_post sig_pre sig_post F_own_med
+ -0.018 -0.017   0.014       1        1      45.9
+  0.007 -0.008   0.016       0        0      46.1
+  0.011  0.007   0.017       0        2      46.0
+  0.032  0.038   0.030       0        0      45.9
+ -0.021  0.160   0.097       0        2      45.9
+  0.004 -0.006   0.004       0        1      49.2
+  0.009 -0.016   0.008       3        4      49.2
+  0.009 -0.008   0.004       4        5      49.2
+  0.000  0.002   0.001       0        1      49.2
+  0.062 -0.023   0.091       0        0      48.9
+  0.004 -0.001   0.011       0        0      30.2
+  0.003 -0.008   0.014       0        0      37.4
+  0.001  0.002   0.015       0        0      37.4
+  0.005 -0.003   0.007       0        0      37.4
+  0.005 -0.006   0.006       0        0      37.4
+  0.046 -0.013   0.046       0        0      51.0
+  0.045 -0.028   0.048       0        0      51.1
+    NaN  0.012   0.051       0        0      57.8
+    NaN -0.010   0.057       0        0      57.8
+    NaN -0.067   0.042       0        0      57.8
+
+== density < 1,000, 25 mi 
+     unit                                                         outcome units
+    tract                               log median sale price (CoreLogic)  6268
+    tract                             log tax bill per parcel (CoreLogic)  6268
+    tract                       log assessed value per parcel (CoreLogic)  6268
+    tract                               effective tax rate, % (CoreLogic)  6268
+    tract                               sales per 100 parcels (CoreLogic)  6268
+    tract                                 log median HH income (ACS 5-yr)  6266
+    tract                                log median home value (ACS 5-yr)  6266
+    tract                                       log population (ACS 5-yr)  6267
+    tract                                          owner share (ACS 5-yr)  6267
+    tract                                 move-out rate, %/yr (Data Axle)  6202
+ district                      log property tax per pupil (F-33 district)  1315
+ district                     log local revenue per pupil (F-33 district)  1662
+ district                     log state revenue per pupil (F-33 district)  1662
+ district                  log current spending per pupil (F-33 district)  1662
+ district                                   log enrolment (F-33 district)  1662
+   county              log property tax, school districts in county (CoG)   407
+   county                 log total tax, school districts in county (CoG)   407
+   county log property tax, all local govts in county (CoG, census years)   542
+   county              log total tax, all local govts (CoG, census years)   542
+   county            log expenditure, all local govts (CoG, census years)   542
+    pre   post se_post sig_pre sig_post F_own_med
+ -0.004 -0.010   0.014       0        1      66.6
+ -0.001 -0.010   0.011       0        0      66.5
+  0.032  0.011   0.014       1        0      66.5
+  0.020  0.002   0.021       0        0      66.6
+ -0.028  0.174   0.137       0        2      66.6
+  0.005  0.002   0.007       0        0      67.7
+  0.008 -0.008   0.007       0        1      67.6
+  0.003 -0.005   0.008       0        0      67.7
+  0.002  0.008   0.003       0        4      67.7
+  0.153  0.182   0.104       1        2      68.8
+ -0.008 -0.029   0.023       0        0      30.9
+  0.013  0.015   0.034       0        0      44.3
+  0.008  0.018   0.036       0        0      44.3
+ -0.007 -0.003   0.012       0        0      44.3
+  0.008  0.002   0.012       2        0      44.3
+ -0.009 -0.137   0.111       0        1      14.7
+ -0.022 -0.150   0.110       0        1      14.7
+    NaN -0.177   0.120       0        0      17.5
+    NaN -0.153   0.127       0        0      17.5
+    NaN -0.084   0.094       0        0      17.5
+
+== density < 1,000, 100 mi 
+     unit                                                         outcome units
+    tract                               log median sale price (CoreLogic) 13355
+    tract                             log tax bill per parcel (CoreLogic) 13355
+    tract                       log assessed value per parcel (CoreLogic) 13341
+    tract                               effective tax rate, % (CoreLogic) 13355
+    tract                               sales per 100 parcels (CoreLogic) 13355
+    tract                                 log median HH income (ACS 5-yr) 13352
+    tract                                log median home value (ACS 5-yr) 13352
+    tract                                       log population (ACS 5-yr) 13354
+    tract                                          owner share (ACS 5-yr) 13354
+    tract                                 move-out rate, %/yr (Data Axle) 13145
+ district                      log property tax per pupil (F-33 district)  3155
+ district                     log local revenue per pupil (F-33 district)  3701
+ district                     log state revenue per pupil (F-33 district)  3701
+ district                  log current spending per pupil (F-33 district)  3701
+ district                                   log enrolment (F-33 district)  3701
+   county              log property tax, school districts in county (CoG)  1019
+   county                 log total tax, school districts in county (CoG)  1019
+   county log property tax, all local govts in county (CoG, census years)  1273
+   county              log total tax, all local govts (CoG, census years)  1273
+   county            log expenditure, all local govts (CoG, census years)  1273
+    pre   post se_post sig_pre sig_post F_own_med
+  0.029 -0.008   0.026       0        0      39.7
+  0.066 -0.009   0.028       3        0      39.7
+  0.083 -0.016   0.048       1        0      39.6
+  0.081  0.091   0.060       1        0      39.7
+ -0.137  0.071   0.235       0        0      39.7
+  0.004 -0.006   0.011       0        1      43.0
+  0.012 -0.023   0.016       0        1      42.9
+  0.016 -0.022   0.013       3        1      43.0
+  0.000  0.004   0.005       0        0      43.0
+ -0.297 -0.154   0.209       2        0      42.4
+ -0.017  0.008   0.040       0        0      26.7
+ -0.050  0.009   0.070       1        0      30.9
+  0.005  0.014   0.030       0        0      30.9
+  0.013  0.009   0.020       0        0      30.9
+  0.002 -0.023   0.020       0        0      30.9
+ -0.039 -0.099   0.092       0        0      25.2
+ -0.062 -0.141   0.097       0        1      25.3
+    NaN -0.016   0.111       0        0      29.0
+    NaN -0.104   0.114       0        0      29.0
+    NaN -0.060   0.082       0        0      29.0
+
+== density < 1,000, 200 mi 
+     unit                                                         outcome units
+    tract                               log median sale price (CoreLogic) 14734
+    tract                             log tax bill per parcel (CoreLogic) 14734
+    tract                       log assessed value per parcel (CoreLogic) 14720
+    tract                               effective tax rate, % (CoreLogic) 14734
+    tract                               sales per 100 parcels (CoreLogic) 14734
+    tract                                 log median HH income (ACS 5-yr) 14731
+    tract                                log median home value (ACS 5-yr) 14730
+    tract                                       log population (ACS 5-yr) 14733
+    tract                                          owner share (ACS 5-yr) 14733
+    tract                                 move-out rate, %/yr (Data Axle) 14511
+ district                      log property tax per pupil (F-33 district)  3467
+ district                     log local revenue per pupil (F-33 district)  4024
+ district                     log state revenue per pupil (F-33 district)  4024
+ district                  log current spending per pupil (F-33 district)  4024
+ district                                   log enrolment (F-33 district)  4024
+   county              log property tax, school districts in county (CoG)  1092
+   county                 log total tax, school districts in county (CoG)  1092
+   county log property tax, all local govts in county (CoG, census years)  1349
+   county              log total tax, all local govts (CoG, census years)  1349
+   county            log expenditure, all local govts (CoG, census years)  1349
+    pre   post se_post sig_pre sig_post F_own_med
+  0.029 -0.015   0.032       0        0      30.2
+  0.074 -0.024   0.034       3        1      30.1
+  0.071 -0.044   0.051       1        0      30.1
+  0.107  0.120   0.060       2        4      30.1
+ -0.225 -0.034   0.282       0        0      30.2
+  0.004  0.003   0.014       0        0      33.0
+  0.028 -0.010   0.020       3        0      33.0
+  0.015 -0.006   0.016       0        0      32.9
+  0.000  0.006   0.006       0        0      33.0
+ -0.006  0.363   0.271       0        0      32.5
+ -0.035  0.058   0.060       0        0      22.0
+ -0.044  0.042   0.082       0        1      24.8
+  0.001 -0.016   0.044       0        0      24.8
+  0.014  0.002   0.030       0        0      24.8
+  0.002 -0.016   0.031       0        0      24.8
+ -0.053  0.003   0.111       0        0      18.6
+ -0.072 -0.049   0.119       0        0      18.7
+    NaN  0.114   0.118       0        0      21.6
+    NaN -0.022   0.116       0        0      21.6
+    NaN -0.166   0.094       0        0      21.6
+
+== density < 5,000, 25 mi 
+     unit                                                         outcome units
+    tract                               log median sale price (CoreLogic) 14617
+    tract                             log tax bill per parcel (CoreLogic) 14617
+    tract                       log assessed value per parcel (CoreLogic) 14617
+    tract                               effective tax rate, % (CoreLogic) 14617
+    tract                               sales per 100 parcels (CoreLogic) 14617
+    tract                                 log median HH income (ACS 5-yr) 14615
+    tract                                log median home value (ACS 5-yr) 14615
+    tract                                       log population (ACS 5-yr) 14616
+    tract                                          owner share (ACS 5-yr) 14616
+    tract                                 move-out rate, %/yr (Data Axle) 14494
+ district                      log property tax per pupil (F-33 district)  2127
+ district                     log local revenue per pupil (F-33 district)  2655
+ district                     log state revenue per pupil (F-33 district)  2655
+ district                  log current spending per pupil (F-33 district)  2655
+ district                                   log enrolment (F-33 district)  2655
+   county              log property tax, school districts in county (CoG)   557
+   county                 log total tax, school districts in county (CoG)   557
+   county log property tax, all local govts in county (CoG, census years)   729
+   county              log total tax, all local govts (CoG, census years)   729
+   county            log expenditure, all local govts (CoG, census years)   729
+    pre   post se_post sig_pre sig_post F_own_med
+ -0.009  0.003   0.009       0        1      48.4
+ -0.004 -0.013   0.009       0        2      48.6
+  0.000  0.012   0.011       0        1      48.5
+  0.010 -0.023   0.019       0        0      48.4
+ -0.036  0.200   0.085       0        5      48.4
+  0.002  0.000   0.003       0        0      51.6
+  0.007 -0.010   0.004       2        5      51.6
+  0.007 -0.006   0.003       4        4      51.6
+  0.000  0.003   0.001       0        2      51.6
+  0.108  0.046   0.064       2        1      51.0
+  0.002 -0.013   0.009       0        1      31.5
+  0.009  0.000   0.014       2        0      43.7
+  0.028  0.008   0.019       4        0      43.7
+  0.005 -0.003   0.006       0        1      43.7
+  0.007 -0.003   0.005       3        0      43.7
+  0.033 -0.061   0.057       0        0      34.8
+  0.028 -0.074   0.058       0        0      34.9
+    NaN -0.084   0.052       0        0      41.3
+    NaN -0.096   0.055       0        0      41.3
+    NaN -0.019   0.048       0        0      41.3
