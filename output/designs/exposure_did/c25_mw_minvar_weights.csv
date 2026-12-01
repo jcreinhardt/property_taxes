@@ -1,0 +1,45 @@
+y,b,se,spec
+2012,2.00358487749839,3.88286688597518,unweighted (Moretti & Wilson; minimum variance if homoskedastic)
+2013,2.00821573902884,3.41950368158667,unweighted (Moretti & Wilson; minimum variance if homoskedastic)
+2014,4.1341559095497,3.03021335886185,unweighted (Moretti & Wilson; minimum variance if homoskedastic)
+2015,4.24762174381336,4.20830111958486,unweighted (Moretti & Wilson; minimum variance if homoskedastic)
+2016,1.56574260968306,1.92633642833636,unweighted (Moretti & Wilson; minimum variance if homoskedastic)
+2017,0,0,unweighted (Moretti & Wilson; minimum variance if homoskedastic)
+2018,0.759895739398585,1.24849965207833,unweighted (Moretti & Wilson; minimum variance if homoskedastic)
+2019,2.24102392185156,1.50676090848743,unweighted (Moretti & Wilson; minimum variance if homoskedastic)
+2020,3.61802569885297,1.82247754026104,unweighted (Moretti & Wilson; minimum variance if homoskedastic)
+2021,7.06424765919574,2.53729808579423,unweighted (Moretti & Wilson; minimum variance if homoskedastic)
+2022,5.73548981952722,2.64514336865583,unweighted (Moretti & Wilson; minimum variance if homoskedastic)
+2012,-0.731234706417257,2.47048312122634,"FGLS: w = 1 / sigma_p^2, pair residual variance shrunk (k = 5)"
+2013,-0.314778130370831,2.05003585921865,"FGLS: w = 1 / sigma_p^2, pair residual variance shrunk (k = 5)"
+2014,1.77306400454608,1.93649163996144,"FGLS: w = 1 / sigma_p^2, pair residual variance shrunk (k = 5)"
+2015,1.40762202825368,2.4964603217399,"FGLS: w = 1 / sigma_p^2, pair residual variance shrunk (k = 5)"
+2016,0.901680267847409,1.22859177276656,"FGLS: w = 1 / sigma_p^2, pair residual variance shrunk (k = 5)"
+2017,0,0,"FGLS: w = 1 / sigma_p^2, pair residual variance shrunk (k = 5)"
+2018,-0.42965301941858,0.887261188157563,"FGLS: w = 1 / sigma_p^2, pair residual variance shrunk (k = 5)"
+2019,1.06707879049079,1.11716075853714,"FGLS: w = 1 / sigma_p^2, pair residual variance shrunk (k = 5)"
+2020,3.15766894045054,1.41885922623591,"FGLS: w = 1 / sigma_p^2, pair residual variance shrunk (k = 5)"
+2021,6.78089926097234,1.84210395859292,"FGLS: w = 1 / sigma_p^2, pair residual variance shrunk (k = 5)"
+2022,5.34177765068969,1.8671812264533,"FGLS: w = 1 / sigma_p^2, pair residual variance shrunk (k = 5)"
+2012,-0.857665284695927,1.74370235750205,"FGLS: w = 1 / sigma_p^2, unshrunk"
+2013,-0.76555071956503,1.33753555566944,"FGLS: w = 1 / sigma_p^2, unshrunk"
+2014,1.1148162426717,1.36904359695673,"FGLS: w = 1 / sigma_p^2, unshrunk"
+2015,1.07937996748351,1.83968084562667,"FGLS: w = 1 / sigma_p^2, unshrunk"
+2016,0.903822060671894,1.02002576535983,"FGLS: w = 1 / sigma_p^2, unshrunk"
+2017,0,0,"FGLS: w = 1 / sigma_p^2, unshrunk"
+2018,-0.695045338181761,0.68671904730383,"FGLS: w = 1 / sigma_p^2, unshrunk"
+2019,0.598833984849064,0.923572107743429,"FGLS: w = 1 / sigma_p^2, unshrunk"
+2020,2.95655488848704,1.06411822284016,"FGLS: w = 1 / sigma_p^2, unshrunk"
+2021,6.53956804134402,1.37621505282168,"FGLS: w = 1 / sigma_p^2, unshrunk"
+2022,4.75228681384762,1.47519455792895,"FGLS: w = 1 / sigma_p^2, unshrunk"
+2012,-1.407931551215,2.44842321640337,"FGLS, second iteration (shrunk)"
+2013,-0.935822491339851,2.01539830568494,"FGLS, second iteration (shrunk)"
+2014,1.20287294464428,1.87472651600089,"FGLS, second iteration (shrunk)"
+2015,0.733547204720343,2.45261954052721,"FGLS, second iteration (shrunk)"
+2016,0.693578112928083,1.22087073848383,"FGLS, second iteration (shrunk)"
+2017,0,0,"FGLS, second iteration (shrunk)"
+2018,-0.524831749085041,0.885946536576183,"FGLS, second iteration (shrunk)"
+2019,0.964020115840351,1.11133806020733,"FGLS, second iteration (shrunk)"
+2020,3.19353902843573,1.41725041139172,"FGLS, second iteration (shrunk)"
+2021,6.89285629444697,1.84607735544234,"FGLS, second iteration (shrunk)"
+2022,5.42408012325151,1.86752484274031,"FGLS, second iteration (shrunk)"
