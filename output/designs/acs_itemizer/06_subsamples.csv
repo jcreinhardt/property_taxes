@@ -1,0 +1,205 @@
+year,b,se,outcome,source,sub,n
+2012,0.854747764499207,4.75985381038542,Out-migration,"SOI 2011-19, their specification",all dyads,22050
+2013,0.937147413678366,4.6469488016969,Out-migration,"SOI 2011-19, their specification",all dyads,22050
+2014,-0.519517853462695,4.25573223285427,Out-migration,"SOI 2011-19, their specification",all dyads,22050
+2015,0.488402846610224,4.68666654262832,Out-migration,"SOI 2011-19, their specification",all dyads,22050
+2016,3.29194776475609,5.58072351221746,Out-migration,"SOI 2011-19, their specification",all dyads,22050
+2017,0.123863845045747,4.82721534855694,Out-migration,"SOI 2011-19, their specification",all dyads,22050
+2018,18.338248880819,7.54633364469281,Out-migration,"SOI 2011-19, their specification",all dyads,22050
+2019,23.6504642492751,8.07282451982303,Out-migration,"SOI 2011-19, their specification",all dyads,22050
+2012,1.29883665474921,1.54004127880997,Net out-migration,"SOI 2011-19, their specification",all dyads,22050
+2013,5.12514198450962,1.84603362723463,Net out-migration,"SOI 2011-19, their specification",all dyads,22050
+2014,0.767644818756608,1.52426153214712,Net out-migration,"SOI 2011-19, their specification",all dyads,22050
+2015,5.70034184676818,2.11446501508973,Net out-migration,"SOI 2011-19, their specification",all dyads,22050
+2016,11.8171944757895,2.76282328905502,Net out-migration,"SOI 2011-19, their specification",all dyads,22050
+2017,6.69276331702834,2.18976031903421,Net out-migration,"SOI 2011-19, their specification",all dyads,22050
+2018,21.2717931454639,4.16280667136226,Net out-migration,"SOI 2011-19, their specification",all dyads,22050
+2019,35.2567446781622,5.39807844828871,Net out-migration,"SOI 2011-19, their specification",all dyads,22050
+2012,0.901225940762737,4.74994511733901,Out-migration,"SOI 2011-21, their specification",all dyads,26950
+2013,0.944195231684631,4.63363737998519,Out-migration,"SOI 2011-21, their specification",all dyads,26950
+2014,-0.566513044580725,4.23896431624915,Out-migration,"SOI 2011-21, their specification",all dyads,26950
+2015,0.408337026467496,4.67387823517483,Out-migration,"SOI 2011-21, their specification",all dyads,26950
+2016,3.14969063393779,5.57292490501927,Out-migration,"SOI 2011-21, their specification",all dyads,26950
+2017,0.0148710380407184,4.8454718563198,Out-migration,"SOI 2011-21, their specification",all dyads,26950
+2018,17.6154199906582,7.59036446671429,Out-migration,"SOI 2011-21, their specification",all dyads,26950
+2019,22.895952054881,8.18756297969116,Out-migration,"SOI 2011-21, their specification",all dyads,26950
+2020,29.687495793997,9.42305820227966,Out-migration,"SOI 2011-21, their specification",all dyads,26950
+2021,27.4804680610748,10.0157383404214,Out-migration,"SOI 2011-21, their specification",all dyads,26950
+2012,1.34754573471773,1.53565273017236,Net out-migration,"SOI 2011-21, their specification",all dyads,26950
+2013,4.79455735122994,1.83725343395894,Net out-migration,"SOI 2011-21, their specification",all dyads,26950
+2014,0.565652346694058,1.51644371594074,Net out-migration,"SOI 2011-21, their specification",all dyads,26950
+2015,5.1988389382154,2.10799884824476,Net out-migration,"SOI 2011-21, their specification",all dyads,26950
+2016,10.9941326245999,2.75571521354239,Net out-migration,"SOI 2011-21, their specification",all dyads,26950
+2017,5.98462150250375,2.20057585496534,Net out-migration,"SOI 2011-21, their specification",all dyads,26950
+2018,20.7402497032652,4.18069692403232,Net out-migration,"SOI 2011-21, their specification",all dyads,26950
+2019,34.8408627161301,5.45816139579015,Net out-migration,"SOI 2011-21, their specification",all dyads,26950
+2020,46.4298231222307,7.30064611369456,Net out-migration,"SOI 2011-21, their specification",all dyads,26950
+2021,42.7177790685891,7.57705845043212,Net out-migration,"SOI 2011-21, their specification",all dyads,26950
+2012,0.442538866259314,4.70252397486902,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2013,2.73806683625259,4.61579626354894,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2014,0.377319889327113,4.1945082502494,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2015,2.59293819392057,4.66789947006807,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2016,5.68341150396277,5.59083556616013,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2017,2.82180264072291,4.81062126448092,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2018,3.55385657502377,4.75681092463323,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2019,7.18306017944453,5.02212998507594,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2012,1.45149131158644,1.51681026707254,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2013,5.7241599441694,1.82654258487393,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2014,1.18463638758168,1.49196179219505,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2015,6.39555531104388,2.10513779521656,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2016,12.8388521951335,2.7716620605247,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2017,7.53337640164481,2.18763754581636,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2018,8.82921549962462,2.24299468885664,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2019,15.9113262186103,2.91138133489961,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",all dyads,22050
+2012,-0.185906670766919,3.02532437825099,Out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2013,-0.0791293453285009,3.00487530372248,Out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2014,1.63900329480084,3.14965990336068,Out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2015,0.932802111819936,3.11326243883845,Out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2016,0.670261657720811,3.1295074827932,Out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2017,1.16529184105059,3.20656966129303,Out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2018,12.9254582707038,5.22829338066704,Out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2020,23.6809398936334,7.03836650548465,Out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2012,-0.464677138510787,2.0166227766981,Net out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2013,1.99464778064168,2.12303401225793,Net out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2014,4.44376832102318,2.36214534557551,Net out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2015,4.31038618646132,2.29343309685333,Net out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2016,3.56916933194978,2.25071506429869,Net out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2017,5.26102293458887,2.56443519962987,Net out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2018,14.905310459002,4.14551281007934,Net out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2020,37.9803056081408,7.09590153021021,Net out-migration,"ACS flows 2011-20, their specification",all dyads,22050
+2012,-0.202701472248378,2.25614492656094,Out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2013,0.374956070928327,2.25080998780861,Out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2014,0.758912457831235,2.05068954832018,Out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2015,1.17796634502836,2.30232903382009,Out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2016,1.58190845374507,2.74389803928531,Out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2017,0.840047802760866,2.38548881183414,Out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2018,6.4965816169008,3.87262648351898,Out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2019,7.26458907222633,4.057400267224,Out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2012,-0.332581230891567,0.412966324839586,Net out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2013,0.199357434347387,0.43850246425379,Net out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2014,0.23748318382748,0.396126272829144,Net out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2015,1.44730881887717,0.50616359608244,Net out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2016,2.51525758898768,0.731190613236412,Net out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2017,1.60822368378521,0.532914604349517,Net out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2018,4.56646297389367,0.971964031233053,Net out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2019,6.4701653716211,1.15606521414699,Net out-migration,"SOI 2011-19, their specification",excl. any flow into or out of NY CA FL TX,18630
+2012,-0.142459420681188,2.25736573239758,Out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2013,0.283720653598024,2.24007786512529,Out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2014,0.753959437459049,2.04275531490397,Out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2015,1.16776529237483,2.2917307150241,Out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2016,1.56941452036994,2.72647526719005,Out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2017,0.90224671290056,2.37353894408332,Out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2018,6.55525778292576,3.83906275652719,Out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2019,7.38485593854373,4.02946512926907,Out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2020,7.94779557078826,4.25651794852863,Out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2021,10.7124925809555,4.64397521367185,Out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2012,-0.237679786968537,0.420896854591098,Net out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2013,0.134670140691028,0.444427909121278,Net out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2014,0.293761595439089,0.402326946278014,Net out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2015,1.47672257487683,0.510797248572125,Net out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2016,2.49982771162051,0.730370370958704,Net out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2017,1.62846511619039,0.535323395268393,Net out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2018,4.34452648917869,0.976084316054863,Net out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2019,6.328243243453,1.15756288148255,Net out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2020,7.02707726114928,1.3967657385407,Net out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2021,7.55341497021497,1.45607751366158,Net out-migration,"SOI 2011-21, their specification",excl. any flow into or out of NY CA FL TX,22770
+2012,-0.173267318779255,2.26760639000345,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2013,0.538836709927729,2.27326737366109,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2014,0.496660629572135,2.03875325471513,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2015,1.06474671579057,2.31485327321994,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2016,1.6358899296353,2.76899396293518,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2017,0.763883865074632,2.39293022045505,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2018,1.04846801433937,2.35076851871103,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2019,1.25632424600856,2.42784917900073,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2012,-0.209933938454639,0.415475461461488,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2013,0.427643857212485,0.439092614791362,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2014,0.412034028438722,0.39255682315258,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2015,1.66953640173684,0.510992763929816,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2016,3.02958531545422,0.738805610851729,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2017,1.83765480971215,0.535144444081016,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2018,2.14324339437731,0.523530424402049,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2019,2.48699507299737,0.616112301604796,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. any flow into or out of NY CA FL TX,18630
+2012,-1.0135718599133,1.72212393040996,Out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2013,-0.482367674205101,1.69469859971389,Out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2014,1.04128647942547,1.8233168841287,Out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2015,0.90563247070542,1.78875321183729,Out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2016,1.01969664908771,1.75174463497406,Out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2017,1.29202536174717,1.80753152386648,Out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2018,6.27500513884018,2.94726010725256,Out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2020,5.42121020362726,3.17036661867503,Out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2012,-1.8845055700415,0.894215048323346,Net out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2013,-1.13341653047793,0.915320561654432,Net out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2014,1.27509055368118,0.926185458804667,Net out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2015,0.966214837778198,0.921661944061071,Net out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2016,0.998896447125799,0.91714534411545,Net out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2017,1.84340532150751,0.965313296488486,Net out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2018,4.21407274266632,1.62961649492426,Net out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2020,3.18096188339468,1.81800050321218,Net out-migration,"ACS flows 2011-20, their specification",excl. any flow into or out of NY CA FL TX,18630
+2012,0.512053435343402,3.61513425917482,Out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2013,0.693316918604328,3.49698707457779,Out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2014,-0.358572412671331,3.21904346511455,Out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2015,0.47161999361163,3.5623695298795,Out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2016,2.60825348844645,4.28195542084182,Out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2017,0.0929027043897488,3.73217121123765,Out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2018,14.9264654781736,5.94216860081558,Out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2019,18.9614401995068,6.22078487584744,Out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2012,0.727516936752032,1.01635305428398,Net out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2013,3.64845916458637,1.18247463017969,Net out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2014,0.387041495767026,1.04375557326226,Net out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2015,4.4193629362985,1.44124307636598,Net out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2016,9.23720930601867,2.01734605655803,Net out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2017,5.22071111141707,1.66027819515611,Net out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2018,16.7705933353011,3.20787858695523,Net out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2019,27.4258033585551,3.84132836460166,Net out-migration,"SOI 2011-19, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2012,0.537742216147343,3.61348485071711,Out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2013,0.672144670824048,3.49437406187069,Out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2014,-0.394658268979871,3.21224710786526,Out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2015,0.449001357344876,3.55835242663914,Out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2016,2.57039248245863,4.279672021497,Out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2017,0.108466447173765,3.74770579142232,Out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2018,14.5219390146425,5.97707992146858,Out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2019,18.5664980615319,6.30670420315286,Out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2020,23.2910940991914,6.90706471267252,Out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2021,21.6392205545479,7.24782222004109,Out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2012,0.772066294608301,1.02017550718702,Net out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2013,3.38517625487914,1.18550169152693,Net out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2014,0.251985339220919,1.04495348848878,Net out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2015,4.10374924027367,1.44345573887949,Net out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2016,8.70842049228105,2.01779836503517,Net out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2017,4.80726418852236,1.67243257631994,Net out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2018,16.3894987523867,3.23287729553338,Net out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2019,27.1796122601021,3.89512044316887,Net out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2020,34.1857048284823,4.57557507162744,Net out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2021,29.9433523849426,4.57066685923389,Net out-migration,"SOI 2011-21, their specification",excl. only the 12 flows among NY CA FL TX,26818
+2012,0.274766756064569,3.55708476696312,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2013,2.12233015568024,3.46847794407212,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2014,0.304188335535059,3.16840351882673,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2015,2.07538213566861,3.5447084539536,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2016,4.47366231400674,4.2906942755397,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2017,2.14490604103309,3.72213971253312,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2018,2.68225192586601,3.66323609010261,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2019,5.31909178154421,3.81908198387997,Out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2012,0.930155728998244,0.996887377787398,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2013,4.20499127041291,1.16268261587948,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2014,0.828333376783554,1.02013164458599,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2015,5.098572344299,1.43843037534883,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2016,10.2380297191711,2.02811460063005,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2017,6.01771915615012,1.66006030614833,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2018,6.92025751067656,1.63500886424519,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2019,12.0202472494,1.96981907196728,Net out-migration,"SOI 2011-19, dSALT fixed at TY2017",excl. only the 12 flows among NY CA FL TX,21942
+2012,-0.466738619764471,2.51667821042726,Out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2013,-0.291812723534633,2.46150218797334,Out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2014,1.36180727304745,2.61362040866981,Out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2015,0.654111660091354,2.56807481967707,Out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2016,0.663196787709921,2.57346038449333,Out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2017,0.934326682750869,2.67593892607061,Out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2018,11.15567963821,4.38070996347461,Out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2020,18.7007373680296,5.17753450088266,Out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2012,-0.974994655131468,1.46298205013542,Net out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2013,1.04519955426433,1.44089865685788,Net out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2014,3.48474194511881,1.72469751351332,Net out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2015,3.11242518276914,1.62939658920997,Net out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2016,2.97809542010412,1.79824911671091,Net out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2017,4.11189923013749,1.91118132638234,Net out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2018,12.0506963064433,3.33687266339487,Net out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942
+2020,28.0231345358157,4.73152659133611,Net out-migration,"ACS flows 2011-20, their specification",excl. only the 12 flows among NY CA FL TX,21942

@@ -1,0 +1,12 @@
+(A) SOI log odds, 2015-19, Post x dtau:
+  origin + year FE: b +0.0228; SE white 0.0253 | pair 0.0046 | origin-year 0.0325 | destination-year 0.0451 | three-way 0.0686; residual SD 0.844, R2 0.566
+  pair + year FE:   b +0.0321; SE white 0.0029 | pair 0.0031 | origin-year 0.0060 | destination-year 0.0056 | three-way 0.0071; residual SD 0.083, R2 0.996
+  long difference across 2435 dyads (mean log odds 2018-19 minus 2015-17 on dtau, differenced controls, origin FE, two-way o + d SE): b +0.0333 (0.0084)
+  Reading: with origin + year FE the permanent dyad component stays in the residual (residual SD ten times larger) and is fully serially correlated, so the pair cluster carries it into the SE; the pair FE remove it. The long difference, which is the pair-FE estimand estimated cross-sectionally, matches the pair-FE panel.
+
+(B) ACS heads, logit 1[interstate move] ~ T + Post x T | origin x year, hhwt, two-way cluster origin-year + destination-year; log odds per pp of AGI lost; move rate 2.12 %
+  2018-19 vs 2015-17           T main -0.207; Post x T +0.0094 (0.0636) | flow elasticity +0.74 (4.98) | stock per year +0.016 [-0.191, +0.222]
+  2021 vs 2015-17              T main -0.207; Post x T +0.0487 (0.0745) | flow elasticity +3.81 (5.83) | stock per year +0.081 [-0.161, +0.323]
+  placebo 2016-17 vs 2013-15   T main -0.243; Post x T +0.0460 (0.0646) | flow elasticity +3.61 (5.06) | stock per year +0.076 [-0.134, +0.286]
+  Event study (T x year, ref 2017): 2012 -0.0605 (0.1007); 2013 -0.0541 (0.1034); 2014 -0.0463 (0.1011); 2015 -0.0262 (0.0995); 2016 +0.0088 (0.0990); 2018 -0.0010 (0.0989); 2019 +0.0094 (0.1003); 2021 +0.0435 (0.0949) 
+  Linear-probability version (21): Post x T +0.000 (0.088) pp per pp; the logit coefficient x move rate (2.1) x 100 gives the comparable pp effect: +0.020 

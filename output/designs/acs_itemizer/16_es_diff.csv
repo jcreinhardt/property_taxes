@@ -1,0 +1,129 @@
+year,b,se,main,n,source,sample,outcome,outcome_lab,form
+2011,-0.191820460475875,0.321931080597479,3.31328159801691,3420,SOI returns,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2012,-0.0316767064360431,0.322927352958972,3.31328159801691,3420,SOI returns,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2013,0.130373168504324,0.315595189551209,3.31328159801691,3420,SOI returns,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2014,-0.127584716673489,0.289949758641676,3.31328159801691,3420,SOI returns,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2015,-0.0794193948113567,0.311107487411975,3.31328159801691,3420,SOI returns,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2016,0.162958501244873,0.36874070009268,3.31328159801691,3420,SOI returns,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2018,0.0329122617734915,0.324295299245731,3.31328159801691,3420,SOI returns,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2019,0.334543738882605,0.34918990116003,3.31328159801691,3420,SOI returns,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2011,-0.658706349229728,0.185975587433804,1.35053681164217,3420,SOI returns,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2012,-0.43612394407797,0.19519954322551,1.35053681164217,3420,SOI returns,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2013,-0.142486531678874,0.209616511981392,1.35053681164217,3420,SOI returns,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2014,-0.53445124335123,0.191045289940721,1.35053681164217,3420,SOI returns,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2015,-0.207918677553255,0.215644193808833,1.35053681164217,3420,SOI returns,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2016,0.368041805011741,0.254544812537892,1.35053681164217,3420,SOI returns,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2018,0.0364963547298056,0.228688981347358,1.35053681164217,3420,SOI returns,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2019,0.652903751203507,0.277044375718111,1.35053681164217,3420,SOI returns,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2011,-0.0414855852032046,0.080741180389718,0.455033540924253,3420,SOI returns,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2012,-0.00392383919993777,0.0812278396974934,0.455033540924253,3420,SOI returns,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2013,0.0305011861895771,0.075894001473217,0.455033540924253,3420,SOI returns,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2014,0.0307917423847844,0.0680724839061415,0.455033540924253,3420,SOI returns,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2015,-0.00530355981642761,0.0690372092128337,0.455033540924253,3420,SOI returns,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2016,-0.0186375901917127,0.0765614849897497,0.455033540924253,3420,SOI returns,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2018,0.00580149098494953,0.0678953239977874,0.455033540924253,3420,SOI returns,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2019,0.0531096551354919,0.0694239406661084,0.455033540924253,3420,SOI returns,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2011,-0.206098167683276,0.0502825114367262,0.481603516925362,3420,SOI returns,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2012,-0.163233874691509,0.0535417027551348,0.481603516925362,3420,SOI returns,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2013,-0.0970175546310882,0.0553880746996997,0.481603516925362,3420,SOI returns,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2014,-0.174731828642322,0.0528432108955697,0.481603516925362,3420,SOI returns,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2015,-0.076334875146686,0.0551197248269354,0.481603516925362,3420,SOI returns,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2016,0.0708670170486954,0.0676160890184126,0.481603516925362,3420,SOI returns,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2018,0.00986293934207016,0.0631737128195646,0.481603516925362,3420,SOI returns,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2019,0.136658691852721,0.0694722730692659,0.481603516925362,3420,SOI returns,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2011,-0.0463842672399183,0.0909942389328798,0.35720748286703,18630,SOI returns,all other dyads,emig,Out-migration (k households),levels
+2012,-0.044180985290137,0.0923500894910991,0.35720748286703,18630,SOI returns,all other dyads,emig,Out-migration (k households),levels
+2013,-0.0286665147095589,0.0912803034890066,0.35720748286703,18630,SOI returns,all other dyads,emig,Out-migration (k households),levels
+2014,-0.0377563425230973,0.0834457978817469,0.35720748286703,18630,SOI returns,all other dyads,emig,Out-migration (k households),levels
+2015,0.00953084444337338,0.0924692729607712,0.35720748286703,18630,SOI returns,all other dyads,emig,Out-migration (k households),levels
+2016,0.0583961872635966,0.108168275286077,0.35720748286703,18630,SOI returns,all other dyads,emig,Out-migration (k households),levels
+2018,0.00303940732001362,0.0937492527494177,0.35720748286703,18630,SOI returns,all other dyads,emig,Out-migration (k households),levels
+2019,0.0210275245904153,0.0973739382498057,0.35720748286703,18630,SOI returns,all other dyads,emig,Out-migration (k households),levels
+2011,-0.107776731807017,0.0242411975054554,0.195387559732516,18630,SOI returns,all other dyads,net,Net out-migration (k households),levels
+2012,-0.101015461652295,0.0257973904981215,0.195387559732516,18630,SOI returns,all other dyads,net,Net out-migration (k households),levels
+2013,-0.0834954064210659,0.0264126905938183,0.195387559732516,18630,SOI returns,all other dyads,net,Net out-migration (k households),levels
+2014,-0.105660671469495,0.024785996639513,0.195387559732516,18630,SOI returns,all other dyads,net,Net out-migration (k households),levels
+2015,-0.0091118903464778,0.0289508554024496,0.195387559732516,18630,SOI returns,all other dyads,net,Net out-migration (k households),levels
+2016,0.0995381442844597,0.0377569513424638,0.195387559732516,18630,SOI returns,all other dyads,net,Net out-migration (k households),levels
+2018,0.00245784493754647,0.0295701699314449,0.195387559732516,18630,SOI returns,all other dyads,net,Net out-migration (k households),levels
+2019,0.0395500022273956,0.0331202528775671,0.195387559732516,18630,SOI returns,all other dyads,net,Net out-migration (k households),levels
+2011,-0.0142384531083836,0.0514465872702946,0.244045888129996,18630,SOI returns,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2012,-0.04018350241615,0.0521917165222241,0.244045888129996,18630,SOI returns,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2013,-0.0262871920920771,0.0514818655363188,0.244045888129996,18630,SOI returns,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2014,0.0129746540658355,0.0463695944162707,0.244045888129996,18630,SOI returns,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2015,0.00150139838520341,0.0527284729279977,0.244045888129996,18630,SOI returns,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2016,-0.0233293785910931,0.0612829107782663,0.244045888129996,18630,SOI returns,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2018,0.00733979192579143,0.0516709198986303,0.244045888129996,18630,SOI returns,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2019,0.00514103874186578,0.0520843498582522,0.244045888129996,18630,SOI returns,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2011,-0.0266846071721906,0.0147334554920597,0.0781009476770685,18630,SOI returns,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates
+2012,-0.0391416027693432,0.0158110218593463,0.0781009476770685,18630,SOI returns,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates
+2013,-0.0317866682703496,0.0156100596288322,0.0781009476770685,18630,SOI returns,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates
+2014,-0.0349221197613633,0.0148473422925993,0.0781009476770685,18630,SOI returns,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates
+2015,-0.00822108633220547,0.0177670395601669,0.0781009476770685,18630,SOI returns,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates
+2016,0.0236926182540121,0.0236392611173996,0.0781009476770685,18630,SOI returns,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates
+2018,0.00832685938320416,0.0177699557199637,0.0781009476770685,18630,SOI returns,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates
+2019,0.0197962159611947,0.0209838760635259,0.0781009476770685,18630,SOI returns,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates
+2011,-0.204290120786575,0.224448776676154,2.16189071589329,3420,ACS household heads,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2012,-0.135833832738451,0.228699892637067,2.16189071589329,3420,ACS household heads,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2013,0.0169700319526825,0.228678808795441,2.16189071589329,3420,ACS household heads,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2014,-0.00118137232793769,0.232909895265791,2.16189071589329,3420,ACS household heads,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2015,-0.0617618963624876,0.230756423700261,2.16189071589329,3420,ACS household heads,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2016,-0.0789561504397746,0.229649202521143,2.16189071589329,3420,ACS household heads,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2018,-0.0426076737294928,0.23536336056427,2.16189071589329,3420,ACS household heads,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2020,0.678065201672437,0.304341566212053,2.16189071589329,3420,ACS household heads,dyads with NY CA FL TX,emig,Out-migration (k households),levels
+2011,-0.419809586494054,0.21297542893189,1.22460518035423,3420,ACS household heads,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2012,-0.329712211407797,0.227271440373475,1.22460518035423,3420,ACS household heads,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2013,-0.0759073838036115,0.235536621419446,1.22460518035423,3420,ACS household heads,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2014,-0.0382392968735714,0.24543131392351,1.22460518035423,3420,ACS household heads,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2015,-0.0714805994579288,0.234880744525832,1.22460518035423,3420,ACS household heads,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2016,-0.113191907077943,0.228268938037527,1.22460518035423,3420,ACS household heads,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2018,-0.104216942353753,0.238176585429336,1.22460518035423,3420,ACS household heads,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2020,1.00617407668288,0.35466922536239,1.22460518035423,3420,ACS household heads,dyads with NY CA FL TX,net,Net out-migration (k households),levels
+2011,-0.0907419103289638,0.0584335326746409,0.333785051067152,3420,ACS household heads,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2012,-0.0875613769379381,0.0605184487908138,0.333785051067152,3420,ACS household heads,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2013,-0.0407655693430553,0.0596310350561116,0.333785051067152,3420,ACS household heads,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2014,-0.0258856949681025,0.0534108799770458,0.333785051067152,3420,ACS household heads,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2015,-0.0340530694070738,0.0516767296033676,0.333785051067152,3420,ACS household heads,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2016,-0.0240917283962592,0.0482509012819793,0.333785051067152,3420,ACS household heads,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2018,-0.00546227448783387,0.0497835524255907,0.333785051067152,3420,ACS household heads,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2020,0.139772842334561,0.0592168981554192,0.333785051067152,3420,ACS household heads,dyads with NY CA FL TX,emig_r,"Out-migration per 1,000 origin returns",rates
+2011,-0.168461501961049,0.062660751851741,0.468915269271806,3420,ACS household heads,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2012,-0.184568167192657,0.0705962821541124,0.468915269271806,3420,ACS household heads,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2013,-0.10067288800862,0.0684044073826855,0.468915269271806,3420,ACS household heads,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2014,-0.0614479420572729,0.074878024887215,0.468915269271806,3420,ACS household heads,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2015,-0.0506817757495726,0.0623510629112344,0.468915269271806,3420,ACS household heads,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2016,-0.00950650264725061,0.0696282930979031,0.468915269271806,3420,ACS household heads,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2018,-0.0408195835776937,0.0659861729305025,0.468915269271806,3420,ACS household heads,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2020,0.252004302967284,0.0989800126885784,0.468915269271806,3420,ACS household heads,dyads with NY CA FL TX,net_r,"Net out-migration per 1,000 origin returns",rates
+2011,-0.0405088550349863,0.0680417778740344,0.295103835240848,18630,ACS household heads,all other dyads,emig,Out-migration (k households),levels
+2012,-0.0913323434556743,0.069742873145336,0.295103835240848,18630,ACS household heads,all other dyads,emig,Out-migration (k households),levels
+2013,-0.0607268499068665,0.0698449754841601,0.295103835240848,18630,ACS household heads,all other dyads,emig,Out-migration (k households),levels
+2014,-0.016692813408238,0.0720899978569996,0.295103835240848,18630,ACS household heads,all other dyads,emig,Out-migration (k households),levels
+2015,-0.00717618032082157,0.0724960058143747,0.295103835240848,18630,ACS household heads,all other dyads,emig,Out-migration (k households),levels
+2016,0.00389105014553043,0.070666495219074,0.295103835240848,18630,ACS household heads,all other dyads,emig,Out-migration (k households),levels
+2018,-0.00889493336153996,0.0712950355406489,0.295103835240848,18630,ACS household heads,all other dyads,emig,Out-migration (k households),levels
+2020,-0.00861720567559921,0.0739894412419365,0.295103835240848,18630,ACS household heads,all other dyads,emig,Out-migration (k households),levels
+2011,-0.0774734542078991,0.0381341854195046,0.177172183931278,18630,ACS household heads,all other dyads,net,Net out-migration (k households),levels
+2012,-0.170488387583652,0.0381182027410513,0.177172183931278,18630,ACS household heads,all other dyads,net,Net out-migration (k households),levels
+2013,-0.116900326662354,0.0407194062742571,0.177172183931278,18630,ACS household heads,all other dyads,net,Net out-migration (k households),levels
+2014,-0.0313081519550567,0.0400084141309579,0.177172183931278,18630,ACS household heads,all other dyads,net,Net out-migration (k households),levels
+2015,-0.019454862259686,0.040375520770221,0.177172183931278,18630,ACS household heads,all other dyads,net,Net out-migration (k households),levels
+2016,-0.00166858865495245,0.0392630450750781,0.177172183931278,18630,ACS household heads,all other dyads,net,Net out-migration (k households),levels
+2018,-0.0188513561298075,0.0406855523136604,0.177172183931278,18630,ACS household heads,all other dyads,net,Net out-migration (k households),levels
+2020,-0.00426434066769266,0.0436588101604909,0.177172183931278,18630,ACS household heads,all other dyads,net,Net out-migration (k households),levels
+2011,-0.0313694374266118,0.0410173898714186,0.205495025298033,18630,ACS household heads,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2012,-0.105890347976292,0.0435985152748906,0.205495025298033,18630,ACS household heads,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2013,-0.0954998530181108,0.0446945697301706,0.205495025298033,18630,ACS household heads,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2014,-0.0253076684532246,0.0412110212110852,0.205495025298033,18630,ACS household heads,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2015,-0.0112679617463854,0.0415644674584861,0.205495025298033,18630,ACS household heads,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2016,-0.0163660546216743,0.0439880607936262,0.205495025298033,18630,ACS household heads,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2018,-0.00677348770007869,0.0410349604922949,0.205495025298033,18630,ACS household heads,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2020,-0.0132217034710022,0.043259413685504,0.205495025298033,18630,ACS household heads,all other dyads,emig_r,"Out-migration per 1,000 origin returns",rates
+2011,-0.0383482995747016,0.0305258771628368,0.0925452428638248,18630,ACS household heads,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates
+2012,-0.145036678784318,0.0325261584342363,0.0925452428638248,18630,ACS household heads,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates
+2013,-0.116314219251382,0.033061305716276,0.0925452428638248,18630,ACS household heads,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates
+2014,-0.0165051471556878,0.0309737208130165,0.0925452428638248,18630,ACS household heads,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates
+2015,-0.0209300834765989,0.0294413140701693,0.0925452428638248,18630,ACS household heads,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates
+2016,-0.0422769391734214,0.0325258445881655,0.0925452428638248,18630,ACS household heads,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates
+2018,-0.0146598545095454,0.0305363521086826,0.0925452428638248,18630,ACS household heads,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates
+2020,-0.0137987744680536,0.0320292927604961,0.0925452428638248,18630,ACS household heads,all other dyads,net_r,"Net out-migration per 1,000 origin returns",rates

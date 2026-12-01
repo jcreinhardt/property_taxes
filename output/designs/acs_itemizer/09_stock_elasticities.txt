@@ -1,0 +1,16 @@
+Stock elasticity eps_t = n_d b_t / (k N): d ln(stock of returns in the origin) per d ln(1 - ATR), per year; SOI 2011-19, dSALT fixed at TY2017, their controls, White SE.
+k = -0.330 log points per unit SALT/AGI. N = mean returns of the sample's origins (thousands); m = annual out-migration rate to the sample's destinations; dln_o = the origins' returns-weighted cap-induced change in ln(1 - ATR).
+
+[dyads with NY CA FL TX]  n_d = 49, F = 4.467k per dyad, N = 12624k, m = 1.73%, dln_o = -1.35 log points; origins' exposed share (claimants with SALT > $10k) 12.9%
+  emig base 2011: b 2018  +5.7 ( 9.9), 2019 +15.1 (10.6) | flow eps 2018  -3.87 ( 6.75), 2019 -10.23 ( 7.20) | stock eps/yr 2018 -0.067 (0.117), 2019 -0.177 (0.125) | cumulative 2018-19 -0.244 (0.171) -> stock +0.33%
+  emig base 2017: b 2018  +1.8 (10.0), 2019 +11.2 (10.7) | flow eps 2018  -1.22 ( 6.78), 2019  -7.58 ( 7.28) | stock eps/yr 2018 -0.021 (0.118), 2019 -0.131 (0.126) | cumulative 2018-19 -0.153 (0.172) -> stock +0.21%
+  net  base 2011: b 2018 +17.8 ( 5.9), 2019 +35.8 ( 7.6) | flow eps 2018 -12.06 ( 4.00), 2019 -24.29 ( 5.13) | stock eps/yr 2018 -0.209 (0.069), 2019 -0.421 (0.089) | cumulative 2018-19 -0.630 (0.113) -> stock +0.85%
+  net  base 2017: b 2018  +1.4 ( 7.1), 2019 +19.5 ( 8.5) | flow eps 2018  -0.97 ( 4.80), 2019 -13.21 ( 5.79) | stock eps/yr 2018 -0.017 (0.083), 2019 -0.229 (0.100) | cumulative 2018-19 -0.246 (0.130) -> stock +0.33%
+[all other dyads]  n_d = 45, F = 0.815k per dyad, N = 2192k, m = 1.67%, dln_o = -0.69 log points; origins' exposed share (claimants with SALT > $10k) 11.7%
+  emig base 2011: b 2018  +1.0 ( 2.4), 2019  +1.3 ( 2.4) | flow eps 2018  -3.90 ( 8.73), 2019  -4.67 ( 9.02) | stock eps/yr 2018 -0.065 (0.146), 2019 -0.078 (0.151) | cumulative 2018-19 -0.143 (0.210) -> stock +0.10%
+  emig base 2017: b 2018  +0.3 ( 2.5), 2019  +0.5 ( 2.5) | flow eps 2018  -1.06 ( 9.13), 2019  -1.83 ( 9.45) | stock eps/yr 2018 -0.018 (0.153), 2019 -0.031 (0.158) | cumulative 2018-19 -0.048 (0.220) -> stock +0.03%
+  net  base 2011: b 2018  +2.1 ( 0.5), 2019  +2.5 ( 0.6) | flow eps 2018  -7.96 ( 1.95), 2019  -9.24 ( 2.29) | stock eps/yr 2018 -0.133 (0.033), 2019 -0.155 (0.038) | cumulative 2018-19 -0.288 (0.050) -> stock +0.20%
+  net  base 2017: b 2018  +0.3 ( 0.6), 2019  +0.6 ( 0.7) | flow eps 2018  -1.14 ( 2.38), 2019  -2.41 ( 2.67) | stock eps/yr 2018 -0.019 (0.040), 2019 -0.040 (0.045) | cumulative 2018-19 -0.059 (0.060) -> stock +0.04%
+
+State detail: eps for a given origin scales with 1/N; NY (9,695k returns), CA (18,099k), NJ (4,438k), CT (1,766k), mean of the other 46 = 2192 k.
+Exposed-group version: if all extra movers are exposed households (share s_exp of returns) whose own change in ln(1 - ATR) is lost / (AGI_exp (1 - ATR)), eps_exp = eps x (mean AGI of exposed / mean AGI of all returns); SOI TY2017 nationally returns >= $100k are 17.5% of returns and 61% of AGI (ratio 3.5).
