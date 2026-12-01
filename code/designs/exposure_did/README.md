@@ -33,6 +33,8 @@ Units (county, ZIP, state, district, parcel) with higher pre-period SALT exposur
 | `24_mw_target_weights.R` | script 23's event study with weights that make the Yitzhaki average of pair-specific slopes target (a) the uniform average over state pairs (w = 1/dx²) and (b) the average over recorded 2012–16 moves (w = n/dx², directed with the fixed-point mean and undirected); outputs `c24_mw_target_weights.{csv,txt}`, `figures/c24_mw_target_weights.png` |
 | `25_mw_minvar_weights.R` | script 23's event study with the minimum-variance (GLS) weighting of pair-specific slopes: w = 1/σ_p², σ_p² the pair's residual variance from the unweighted regression (shrunk towards the pooled variance, k = 5; unshrunk and second-iteration variants); outputs `c25_mw_minvar_weights.{csv,txt}`, `figures/c25_mw_minvar_weights.png` |
 | `19_net_rate_change_dyads.R` | treatment = 2016→18 change in the net-of-federal-deduction state income tax rate (STC collections / AGI minus m × deducted income taxes / AGI; also TAXSIM cap burden): state-to-state dyads with dyad + year FE and the state event studies, all / big four / mixed / other 46 |
+| `20_soi_state_net_migration.R` | SOI state files: states ranked by net interstate migration as a share of the filing population, 2012–22, by period (pre-cap, 2018–19, COVID); descriptive, no regression |
+| `21_soi_state_migration_taxes.R` | net migration rates (from `20`) on effective state income tax rates (`build/exposure/07`): state + year FE, lags, first and long differences, reform case studies |
 
 Numbers 17 and 18 were taken twice by sessions running in parallel: `17_housing_stock` / `18_rents_altos` (outputs `17_housing_stock*`, `d18_*`)
 and `17_state_did_big_four` / `18_state_did_big_four_dataaxle` (outputs `c17_*`, `c18_*`). File names are distinct.
@@ -42,5 +44,6 @@ and `17_state_did_big_four` / `18_state_did_big_four_dataaxle` (outputs `c17_*`,
 (`build/soi/10-11`, removed with it, are back because `17-19` read their panels).
 Notebook: `notebook/2026-10-21-capitalisation-by-component`, `notebook/2026-10-21-migration-nulls`,
 `notebook/2026-10-27-diop-green-reconciliation`, `notebook/2026-10-27-diop-green-table7-replication`, `notebook/2026-10-29-state-did-big-four`, `notebook/2026-10-29-net-rate-change-treatment`,
-`notebook/2026-10-27-simulated-instrument-outcomes`, `notebook/2026-10-28-housing-stock`, `notebook/2026-11-06-soi-state-migration-elasticities`. Superseded versions
+`notebook/2026-10-27-simulated-instrument-outcomes`, `notebook/2026-10-28-housing-stock`, `notebook/2026-10-27-soi-state-net-migration-ranking`,
+`notebook/2026-10-27-state-tax-changes-and-migration`, `notebook/2026-11-06-soi-state-migration-elasticities`. Superseded versions
 (`c25`, `c27`, `b5`, `a6`) are in `code/archive/2026-10-superseded/`.
