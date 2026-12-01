@@ -1,0 +1,48 @@
+Same regression without year FE: lodds ~ i(y, dx, ref 2017) | o + d + dyad, weights 2016 origin returns, cluster o + d + dyad
+
+OLS estimation, Dep. Var.: lodds
+Observations: 26,881
+Weights: w_o
+Fixed-effects: o: 50,  d: 50,  dyad: 2,450
+Standard-errors: Clustered (o & d & dyad) 
+            Estimate Std. Error   t value Pr(>|t|) 
+y::2012:dx -5.409989    8.42397 -0.642214  0.52373 
+y::2013:dx -3.227976    7.23321 -0.446272  0.65737 
+y::2014:dx -0.130440   11.35624 -0.011486  0.99088 
+y::2015:dx -3.478260   21.57986 -0.161181  0.87261 
+y::2016:dx -1.279955   11.49921 -0.111308  0.91183 
+y::2018:dx -1.964674    8.90477 -0.220632  0.82630 
+y::2019:dx  0.253549   10.59368  0.023934  0.98100 
+y::2020:dx  4.697406    6.91123  0.679677  0.49991 
+y::2021:dx  8.329796    6.04098  1.378881  0.17419 
+y::2022:dx  5.984639    6.46541  0.925639  0.35917 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.184958     Adj. R2: 0.975962
+                 Within R2: 0.019307
+        y          b        se                                          treat
+    <int>      <num>     <num>                                         <char>
+ 1:  2012 -5.4099889  8.423971 D_d - D_o, D = log(1 - ATR18) - log(1 - ATR17)
+ 2:  2013 -3.2279755  7.233207 D_d - D_o, D = log(1 - ATR18) - log(1 - ATR17)
+ 3:  2014 -0.1304397 11.356243 D_d - D_o, D = log(1 - ATR18) - log(1 - ATR17)
+ 4:  2015 -3.4782601 21.579858 D_d - D_o, D = log(1 - ATR18) - log(1 - ATR17)
+ 5:  2016 -1.2799554 11.499205 D_d - D_o, D = log(1 - ATR18) - log(1 - ATR17)
+ 6:  2017  0.0000000  0.000000 D_d - D_o, D = log(1 - ATR18) - log(1 - ATR17)
+ 7:  2018 -1.9646743  8.904768 D_d - D_o, D = log(1 - ATR18) - log(1 - ATR17)
+ 8:  2019  0.2535495 10.593680 D_d - D_o, D = log(1 - ATR18) - log(1 - ATR17)
+ 9:  2020  4.6974062  6.911233 D_d - D_o, D = log(1 - ATR18) - log(1 - ATR17)
+10:  2021  8.3297960  6.040982 D_d - D_o, D = log(1 - ATR18) - log(1 - ATR17)
+11:  2022  5.9846394  6.465412 D_d - D_o, D = log(1 - ATR18) - log(1 - ATR17)
+                           fe     n
+                       <char> <int>
+ 1: o + d + dyad (no year FE) 26881
+ 2: o + d + dyad (no year FE) 26881
+ 3: o + d + dyad (no year FE) 26881
+ 4: o + d + dyad (no year FE) 26881
+ 5: o + d + dyad (no year FE) 26881
+ 6: o + d + dyad (no year FE) 26881
+ 7: o + d + dyad (no year FE) 26881
+ 8: o + d + dyad (no year FE) 26881
+ 9: o + d + dyad (no year FE) 26881
+10: o + d + dyad (no year FE) 26881
+11: o + d + dyad (no year FE) 26881

@@ -1,0 +1,99 @@
+Yitzhaki weights omega_p ∝ w_p dx_p (dx_p - mean_w dx) implied by each weighting (over directed pairs):
+                                                                       spec
+                                                                     <char>
+1:                                       (a) uniform over pairs: w = 1/dx^2
+2:                (b-sym) moves on undirected pairs: w = (n_od + n_do)/dx^2
+3: (b) moves on directed pairs: w = n_od / (dx (dx - c)), 1 pair(s) dropped
+4:                                            unweighted (Moretti & Wilson)
+5:                                          2016 origin returns (script 23)
+       mean_w_dx     min_omega share_top1pct share_top10pct n_pairs
+           <num>         <num>         <num>          <num>   <int>
+1: -6.832586e-23  4.081633e-04    0.01020408      0.1000000    2450
+2: -1.299939e-21  2.217479e-06    0.14891175      0.5765676    2450
+3:  2.073551e-06  1.425734e-06    0.15087678      0.5798269    2449
+4:  2.492337e-19  4.763451e-11    0.08909602      0.4582262    2450
+5:  3.045721e-04 -7.195286e-07    0.23603226      0.7469999    2450
+
+|dx| across directed pairs: min 1.87e-06  median 0.00343  max 0.0184 
+(b) directed: fixed point c = 1.875e-06 ; pairs needing negative weight: 1 of 2450 -> run without them
+
+Key: <y>
+        y (a) uniform over pairs: w = 1/dx^2
+    <int>                              <num>
+ 1:  2012                          -6.147714
+ 2:  2013                         -12.778251
+ 3:  2014                          40.283540
+ 4:  2015                          32.167724
+ 5:  2016                          16.601378
+ 6:  2017                           0.000000
+ 7:  2018                         -26.265856
+ 8:  2019                          20.783237
+ 9:  2020                         -38.374847
+10:  2021                          20.643990
+11:  2022                           8.672278
+    (b) moves on directed pairs: w = n_od / (dx (dx - c)), 1 pair(s) dropped
+                                                                       <num>
+ 1:                                                              -22.4418208
+ 2:                                                              -22.6047832
+ 3:                                                              -14.8015201
+ 4:                                                              -14.5248518
+ 5:                                                               -6.4513852
+ 6:                                                                0.0000000
+ 7:                                                              -10.5814621
+ 8:                                                               -0.3515925
+ 9:                                                                8.0065196
+10:                                                               28.6758521
+11:                                                               12.9539586
+    (b-sym) moves on undirected pairs: w = (n_od + n_do)/dx^2
+                                                        <num>
+ 1:                                                -20.291740
+ 2:                                                -16.262391
+ 3:                                                 -3.319449
+ 4:                                                 -2.257566
+ 5:                                                  3.461642
+ 6:                                                  0.000000
+ 7:                                                 -7.401254
+ 8:                                                  6.539380
+ 9:                                                  9.393916
+10:                                                 22.692067
+11:                                                 17.510955
+Key: <y>
+        y (a) uniform over pairs: w = 1/dx^2
+    <int>                              <num>
+ 1:  2012                           37.00859
+ 2:  2013                           37.49995
+ 3:  2014                           49.47840
+ 4:  2015                           57.68213
+ 5:  2016                           35.60598
+ 6:  2017                            0.00000
+ 7:  2018                           22.23453
+ 8:  2019                           25.40160
+ 9:  2020                           28.24316
+10:  2021                           33.16563
+11:  2022                           33.45639
+    (b) moves on directed pairs: w = n_od / (dx (dx - c)), 1 pair(s) dropped
+                                                                       <num>
+ 1:                                                                 16.31423
+ 2:                                                                 15.80922
+ 3:                                                                 11.26644
+ 4:                                                                 17.17855
+ 5:                                                                 10.88518
+ 6:                                                                  0.00000
+ 7:                                                                 12.50965
+ 8:                                                                 12.34858
+ 9:                                                                 16.03813
+10:                                                                 27.39470
+11:                                                                 18.35512
+    (b-sym) moves on undirected pairs: w = (n_od + n_do)/dx^2
+                                                        <num>
+ 1:                                                  16.71035
+ 2:                                                  18.65212
+ 3:                                                  16.48880
+ 4:                                                  23.71462
+ 5:                                                  18.87696
+ 6:                                                   0.00000
+ 7:                                                  15.66204
+ 8:                                                  16.12290
+ 9:                                                  16.90960
+10:                                                  28.28866
+11:                                                  21.64209

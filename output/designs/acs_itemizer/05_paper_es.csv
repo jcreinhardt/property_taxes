@@ -1,0 +1,121 @@
+year,b,se,panel,design,source,main,outcome,x,grp
+2012,-0.203603620296935,0.920998653922051,top 1% stock,A Drukker,ACS,,,,
+2013,0.27429635551053,0.98319291063334,top 1% stock,A Drukker,ACS,,,,
+2014,-0.625151538505657,0.623198562464277,top 1% stock,A Drukker,ACS,,,,
+2015,-0.321340615330894,0.919629104878387,top 1% stock,A Drukker,ACS,,,,
+2016,0.512566601323104,0.927638922964971,top 1% stock,A Drukker,ACS,,,,
+2018,-1.29918618335862,0.790159460156581,top 1% stock,A Drukker,ACS,,,,
+2019,-0.130788038699879,0.860168043178261,top 1% stock,A Drukker,ACS,,,,
+2021,-0.825506185729774,0.831705499251542,top 1% stock,A Drukker,ACS,,,,
+2012,-0.280673264087697,0.953818144680356,top 1% minus 65-75th pct stock,A Drukker,ACS,,,,
+2013,0.279705530463095,0.930906894150742,top 1% minus 65-75th pct stock,A Drukker,ACS,,,,
+2014,-0.5986380240951,0.617912222648529,top 1% minus 65-75th pct stock,A Drukker,ACS,,,,
+2015,-0.221580916608652,0.914229974600529,top 1% minus 65-75th pct stock,A Drukker,ACS,,,,
+2016,0.582266171458221,0.900886898011802,top 1% minus 65-75th pct stock,A Drukker,ACS,,,,
+2018,-1.39285270833067,0.840998074476918,top 1% minus 65-75th pct stock,A Drukker,ACS,,,,
+2019,-0.151118130267031,0.859141088720949,top 1% minus 65-75th pct stock,A Drukker,ACS,,,,
+2021,-0.811705004606679,0.825059158931508,top 1% minus 65-75th pct stock,A Drukker,ACS,,,,
+2013,-0.258546437086434,3.37442265139009,out-migration | ACS,B Diop-Green,ACS,-1.66684934019676,out-migration,dSALT time-varying (paper),
+2014,0.612667479838326,3.37411088386021,out-migration | ACS,B Diop-Green,ACS,-1.66684934019676,out-migration,dSALT time-varying (paper),
+2015,1.5461506923081,3.52878632712694,out-migration | ACS,B Diop-Green,ACS,-1.66684934019676,out-migration,dSALT time-varying (paper),
+2016,1.8288906412049,3.48222510217171,out-migration | ACS,B Diop-Green,ACS,-1.66684934019676,out-migration,dSALT time-varying (paper),
+2017,1.39122393572146,3.47773548978368,out-migration | ACS,B Diop-Green,ACS,-1.66684934019676,out-migration,dSALT time-varying (paper),
+2018,2.17067449637381,3.59659404476863,out-migration | ACS,B Diop-Green,ACS,-1.66684934019676,out-migration,dSALT time-varying (paper),
+2019,-5.19067135517751,5.82640332666292,out-migration | ACS,B Diop-Green,ACS,-1.66684934019676,out-migration,dSALT time-varying (paper),
+2021,6.98556303514031,7.92584991835979,out-migration | ACS,B Diop-Green,ACS,-1.66684934019676,out-migration,dSALT time-varying (paper),
+2013,-0.0504732798055203,3.34001845735604,out-migration | ACS,B Diop-Green,ACS,-2.45715378028408,out-migration,dSALT fixed at TY2017,
+2014,1.43838941615885,3.34951504566479,out-migration | ACS,B Diop-Green,ACS,-2.45715378028408,out-migration,dSALT fixed at TY2017,
+2015,2.37381022272357,3.46497504547497,out-migration | ACS,B Diop-Green,ACS,-2.45715378028408,out-migration,dSALT fixed at TY2017,
+2016,2.6383433355418,3.47774306305682,out-migration | ACS,B Diop-Green,ACS,-2.45715378028408,out-migration,dSALT fixed at TY2017,
+2017,2.3407735631585,3.48254735433659,out-migration | ACS,B Diop-Green,ACS,-2.45715378028408,out-migration,dSALT fixed at TY2017,
+2018,3.30270194819355,3.60099140975796,out-migration | ACS,B Diop-Green,ACS,-2.45715378028408,out-migration,dSALT fixed at TY2017,
+2019,2.63931758281448,3.59024611421092,out-migration | ACS,B Diop-Green,ACS,-2.45715378028408,out-migration,dSALT fixed at TY2017,
+2021,8.41996540683141,4.4765699091611,out-migration | ACS,B Diop-Green,ACS,-2.45715378028408,out-migration,dSALT fixed at TY2017,
+2013,0.262416377746099,2.00374809188669,net out-migration | ACS,B Diop-Green,ACS,10.2585836484374,net out-migration,dSALT time-varying (paper),
+2014,2.76829099769951,2.12146666690271,net out-migration | ACS,B Diop-Green,ACS,10.2585836484374,net out-migration,dSALT time-varying (paper),
+2015,4.98616357585544,2.35706888154283,net out-migration | ACS,B Diop-Green,ACS,10.2585836484374,net out-migration,dSALT time-varying (paper),
+2016,4.87921606445196,2.28890298697083,net out-migration | ACS,B Diop-Green,ACS,10.2585836484374,net out-migration,dSALT time-varying (paper),
+2017,4.00302859689817,2.21782178606791,net out-migration | ACS,B Diop-Green,ACS,10.2585836484374,net out-migration,dSALT time-varying (paper),
+2018,5.99521556380013,2.5607495424922,net out-migration | ACS,B Diop-Green,ACS,10.2585836484374,net out-migration,dSALT time-varying (paper),
+2019,18.0913796108425,4.16633672006223,net out-migration | ACS,B Diop-Green,ACS,10.2585836484374,net out-migration,dSALT time-varying (paper),
+2021,43.4791380586961,7.38478416469755,net out-migration | ACS,B Diop-Green,ACS,10.2585836484374,net out-migration,dSALT time-varying (paper),
+2013,-0.100946559610982,1.972378115872,net out-migration | ACS,B Diop-Green,ACS,9.72280240840439,net out-migration,dSALT fixed at TY2017,
+2014,2.87677883231779,2.09407732268914,net out-migration | ACS,B Diop-Green,ACS,9.72280240840439,net out-migration,dSALT fixed at TY2017,
+2015,4.74762044544714,2.2946363244675,net out-migration | ACS,B Diop-Green,ACS,9.72280240840439,net out-migration,dSALT fixed at TY2017,
+2016,5.27668667108365,2.27843487333548,net out-migration | ACS,B Diop-Green,ACS,9.72280240840439,net out-migration,dSALT fixed at TY2017,
+2017,4.68154712631708,2.21146812021756,net out-migration | ACS,B Diop-Green,ACS,9.72280240840439,net out-migration,dSALT fixed at TY2017,
+2018,6.60540389638708,2.55543208229177,net out-migration | ACS,B Diop-Green,ACS,9.72280240840439,net out-migration,dSALT fixed at TY2017,
+2019,5.27863516562897,2.33596188957808,net out-migration | ACS,B Diop-Green,ACS,9.72280240840439,net out-migration,dSALT fixed at TY2017,
+2021,16.8399308136628,3.80814846563217,net out-migration | ACS,B Diop-Green,ACS,9.72280240840439,net out-migration,dSALT fixed at TY2017,
+2013,0.712395224240003,5.33944574068773,out-migration | SOI,B Diop-Green,SOI,-6.84611587901122,out-migration,dSALT time-varying (paper),
+2014,1.68945121276644,5.21129894442494,out-migration | SOI,B Diop-Green,SOI,-6.84611587901122,out-migration,dSALT time-varying (paper),
+2015,-1.01148603310614,4.78678638524366,out-migration | SOI,B Diop-Green,SOI,-6.84611587901122,out-migration,dSALT time-varying (paper),
+2016,1.71965548679236,5.25595618360297,out-migration | SOI,B Diop-Green,SOI,-6.84611587901122,out-migration,dSALT time-varying (paper),
+2017,4.37775516738401,6.15894962180013,out-migration | SOI,B Diop-Green,SOI,-6.84611587901122,out-migration,dSALT time-varying (paper),
+2018,1.82073051145435,5.44672321774575,out-migration | SOI,B Diop-Green,SOI,-6.84611587901122,out-migration,dSALT time-varying (paper),
+2019,-11.9127522188334,8.45710075819488,out-migration | SOI,B Diop-Green,SOI,-6.84611587901122,out-migration,dSALT time-varying (paper),
+2020,-3.1407201740367,9.07806605141225,out-migration | SOI,B Diop-Green,SOI,-6.84611587901122,out-migration,dSALT time-varying (paper),
+2021,1.23002175842286,10.4620662990336,out-migration | SOI,B Diop-Green,SOI,-6.84611587901122,out-migration,dSALT time-varying (paper),
+2022,-2.91698681611778,11.2654638760572,out-migration | SOI,B Diop-Green,SOI,-6.84611587901122,out-migration,dSALT time-varying (paper),
+2013,1.11600681214087,5.24215339524626,out-migration | SOI,B Diop-Green,SOI,-7.35828043918231,out-migration,dSALT fixed at TY2017,
+2014,2.96239165395879,5.15165021679787,out-migration | SOI,B Diop-Green,SOI,-7.35828043918231,out-migration,dSALT fixed at TY2017,
+2015,0.642220538915513,4.69255563776868,out-migration | SOI,B Diop-Green,SOI,-7.35828043918231,out-migration,dSALT fixed at TY2017,
+2016,3.12957398731657,5.21665555220812,out-migration | SOI,B Diop-Green,SOI,-7.35828043918231,out-migration,dSALT fixed at TY2017,
+2017,5.99654381031221,6.14935125275918,out-migration | SOI,B Diop-Green,SOI,-7.35828043918231,out-migration,dSALT fixed at TY2017,
+2018,3.72273236369975,5.42207029599125,out-migration | SOI,B Diop-Green,SOI,-7.35828043918231,out-migration,dSALT fixed at TY2017,
+2019,4.49418295350942,5.40380654520068,out-migration | SOI,B Diop-Green,SOI,-7.35828043918231,out-migration,dSALT fixed at TY2017,
+2020,8.18276987402582,5.7574002825187,out-migration | SOI,B Diop-Green,SOI,-7.35828043918231,out-migration,dSALT fixed at TY2017,
+2021,11.1631648904999,6.20319054813938,out-migration | SOI,B Diop-Green,SOI,-7.35828043918231,out-migration,dSALT fixed at TY2017,
+2022,9.99070183762227,6.33397659367849,out-migration | SOI,B Diop-Green,SOI,-7.35828043918231,out-migration,dSALT fixed at TY2017,
+2013,2.57798618919361,1.52099494663955,net out-migration | SOI,B Diop-Green,SOI,8.55343725096924,net out-migration,dSALT time-varying (paper),
+2014,5.86356594182065,1.82026800698848,net out-migration | SOI,B Diop-Green,SOI,8.55343725096924,net out-migration,dSALT time-varying (paper),
+2015,1.24979160631189,1.51656027604833,net out-migration | SOI,B Diop-Green,SOI,8.55343725096924,net out-migration,dSALT time-varying (paper),
+2016,5.82611087589697,2.11066742263496,net out-migration | SOI,B Diop-Green,SOI,8.55343725096924,net out-migration,dSALT time-varying (paper),
+2017,11.1769185894429,2.72956464855705,net out-migration | SOI,B Diop-Green,SOI,8.55343725096924,net out-migration,dSALT time-varying (paper),
+2018,6.74197632777334,2.19134604170798,net out-migration | SOI,B Diop-Green,SOI,8.55343725096924,net out-migration,dSALT time-varying (paper),
+2019,22.8978722070361,4.19784562669418,net out-migration | SOI,B Diop-Green,SOI,8.55343725096924,net out-migration,dSALT time-varying (paper),
+2020,37.489594913774,5.49038686064101,net out-migration | SOI,B Diop-Green,SOI,8.55343725096924,net out-migration,dSALT time-varying (paper),
+2021,51.6652909761183,7.46312471793535,net out-migration | SOI,B Diop-Green,SOI,8.55343725096924,net out-migration,dSALT time-varying (paper),
+2022,48.3234896525335,7.72321074779299,net out-migration | SOI,B Diop-Green,SOI,8.55343725096924,net out-migration,dSALT time-varying (paper),
+2013,2.23201362428423,1.50428609038757,net out-migration | SOI,B Diop-Green,SOI,7.93512503663393,net out-migration,dSALT fixed at TY2017,
+2014,5.9247833079199,1.80771418282031,net out-migration | SOI,B Diop-Green,SOI,7.93512503663393,net out-migration,dSALT fixed at TY2017,
+2015,1.28444107783344,1.48646603549363,net out-migration | SOI,B Diop-Green,SOI,7.93512503663393,net out-migration,dSALT fixed at TY2017,
+2016,6.2591479746355,2.10036621141897,net out-migration | SOI,B Diop-Green,SOI,7.93512503663393,net out-migration,dSALT fixed at TY2017,
+2017,11.9930876206268,2.73260891455967,net out-migration | SOI,B Diop-Green,SOI,7.93512503663393,net out-migration,dSALT fixed at TY2017,
+2018,7.44546472740186,2.19150065461197,net out-migration | SOI,B Diop-Green,SOI,7.93512503663393,net out-migration,dSALT fixed at TY2017,
+2019,8.98836590702115,2.27524824610203,net out-migration | SOI,B Diop-Green,SOI,7.93512503663393,net out-migration,dSALT fixed at TY2017,
+2020,16.3655397480541,3.00274901946236,net out-migration | SOI,B Diop-Green,SOI,7.93512503663393,net out-migration,dSALT fixed at TY2017,
+2021,22.3263297810021,3.87408895096118,net out-migration | SOI,B Diop-Green,SOI,7.93512503663393,net out-migration,dSALT fixed at TY2017,
+2022,19.981403675247,3.8072270361503,net out-migration | SOI,B Diop-Green,SOI,7.93512503663393,net out-migration,dSALT fixed at TY2017,
+2012,-0.237831941373107,0.267959815455295,,C Figure 2,ACS,,any move,,MFJ
+2013,0.107544915381484,0.261663319371513,,C Figure 2,ACS,,any move,,MFJ
+2014,-0.309375688589091,0.253241674194475,,C Figure 2,ACS,,any move,,MFJ
+2015,-0.0687759410960869,0.256222932089318,,C Figure 2,ACS,,any move,,MFJ
+2016,0.0489514090752308,0.226164588454068,,C Figure 2,ACS,,any move,,MFJ
+2018,0.610124196166547,0.259101140040232,,C Figure 2,ACS,,any move,,MFJ
+2019,0.0922725330829385,0.273959239346799,,C Figure 2,ACS,,any move,,MFJ
+2021,0.157308925615592,0.234582347346,,C Figure 2,ACS,,any move,,MFJ
+2012,-0.0156845550671861,0.0908723691125262,,C Figure 2,ACS,,interstate move,,MFJ
+2013,0.0465139034741997,0.0887225096717108,,C Figure 2,ACS,,interstate move,,MFJ
+2014,-0.0460742116632769,0.0943585129024598,,C Figure 2,ACS,,interstate move,,MFJ
+2015,0.0235347244324013,0.1038900335776,,C Figure 2,ACS,,interstate move,,MFJ
+2016,-0.0336813840750334,0.0850887141100264,,C Figure 2,ACS,,interstate move,,MFJ
+2018,-0.00756741992366161,0.0983560217326417,,C Figure 2,ACS,,interstate move,,MFJ
+2019,-0.0200203938791641,0.103820300489214,,C Figure 2,ACS,,interstate move,,MFJ
+2021,0.0163968037324397,0.0998160610674665,,C Figure 2,ACS,,interstate move,,MFJ
+2012,-0.45171895223483,0.37120281774414,,C Figure 2,ACS,,any move,,"singles, no children"
+2013,-0.719354952279442,0.440344700040787,,C Figure 2,ACS,,any move,,"singles, no children"
+2014,-0.515355964170847,0.507014420612763,,C Figure 2,ACS,,any move,,"singles, no children"
+2015,-0.178069411125999,0.390271896499413,,C Figure 2,ACS,,any move,,"singles, no children"
+2016,-0.933469263532468,0.440324637732667,,C Figure 2,ACS,,any move,,"singles, no children"
+2018,-0.185537383964513,0.390811894401496,,C Figure 2,ACS,,any move,,"singles, no children"
+2019,-0.61476277829716,0.437655644528751,,C Figure 2,ACS,,any move,,"singles, no children"
+2021,-0.217909155367437,0.445613200585917,,C Figure 2,ACS,,any move,,"singles, no children"
+2012,-0.00567874456873061,0.16346013828515,,C Figure 2,ACS,,interstate move,,"singles, no children"
+2013,-0.181197641340383,0.202237405683352,,C Figure 2,ACS,,interstate move,,"singles, no children"
+2014,-0.190639225449599,0.169831240625975,,C Figure 2,ACS,,interstate move,,"singles, no children"
+2015,0.365901317278754,0.176928007136789,,C Figure 2,ACS,,interstate move,,"singles, no children"
+2016,0.119662805197864,0.176552426366902,,C Figure 2,ACS,,interstate move,,"singles, no children"
+2018,-0.14026588154063,0.246549491643978,,C Figure 2,ACS,,interstate move,,"singles, no children"
+2019,-0.213156816417216,0.167765195291478,,C Figure 2,ACS,,interstate move,,"singles, no children"
+2021,0.105375162194842,0.193474033745172,,C Figure 2,ACS,,interstate move,,"singles, no children"

@@ -1,0 +1,8 @@
+Diop & Green specification (time-varying dSALT, their controls, origin + year FE) with the out-migration log odds as outcome; all dyads; coefficient per unit dSALT (log points of the odds), base 2017; White | three-way SE.
+  SOI returns         dSALT main +10.7 | 2011 +1.4 (1.2 | 2.4); 2012 +0.5 (1.2 | 2.2); 2013 +0.3 (1.1 | 1.9); 2014 +1.1 (1.2 | 1.9); 2015 +0.3 (1.1 | 1.9); 2016 +0.3 (1.1 | 1.9); 2018 +7.5 (1.6 | 3.4); 2019 +8.6 (1.6 | 3.3)
+  ACS household heads dSALT main +10.2 | 2011 -0.0 (1.6 | 2.4); 2012 -1.6 (1.6 | 2.4); 2013 -0.2 (1.5 | 2.0); 2014 +0.0 (1.5 | 1.8); 2015 -0.1 (1.5 | 2.0); 2016 -0.2 (1.5 | 2.0); 2018 +8.0 (2.2 | 3.4); 2020 +7.7 (2.3 | 3.4)
+Post x dSALT, pre 2015-17:
+  SOI, post 2018-19:  +6.12 (White 1.20 | 3-way 2.57), n = 12227 
+  ACS, post 2018:     +7.63 (White 2.19 | 3-way 3.11), n = 7688 
+  ACS, post 2018+2020: +6.97 (White 1.68 | 3-way 2.67), n = 9629 
+Note: dSALT halves in 2018 (SD 0.022 -> 0.012), so a coefficient per unit dSALT in 2018-19 is on a regressor half as dispersed as before (scripts 27-30).
