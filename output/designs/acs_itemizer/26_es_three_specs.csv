@@ -1,0 +1,49 @@
+year,b,se_w,se_3,spec,outcome
+2011,-0.123863845045307,4.82721534855691,5.17245858547877,"(1) their spec: levels, time-varying dSALT",Out-migration
+2012,0.7308839194543,4.89095235302906,5.04440890248649,"(1) their spec: levels, time-varying dSALT",Out-migration
+2013,0.813283568633537,4.75911825240384,4.2601484051667,"(1) their spec: levels, time-varying dSALT",Out-migration
+2014,-0.643381698507501,4.37306521559358,3.9282930659194,"(1) their spec: levels, time-varying dSALT",Out-migration
+2015,0.364539001565573,4.7967110903016,3.59904475396592,"(1) their spec: levels, time-varying dSALT",Out-migration
+2016,3.16808391971112,5.68111186779685,6.14674000285022,"(1) their spec: levels, time-varying dSALT",Out-migration
+2018,18.2143850357727,7.73308513596824,7.78930833699175,"(1) their spec: levels, time-varying dSALT",Out-migration
+2019,23.5266004042316,8.33516150196734,8.79242164106842,"(1) their spec: levels, time-varying dSALT",Out-migration
+2011,-6.69276331702673,2.18976031903366,3.18522055970739,"(1) their spec: levels, time-varying dSALT",Net out-migration
+2012,-5.39392666227786,2.34391145415307,3.19463321978513,"(1) their spec: levels, time-varying dSALT",Net out-migration
+2013,-1.56762133251765,2.55182395772876,3.75253275367273,"(1) their spec: levels, time-varying dSALT",Net out-migration
+2014,-5.9251184982713,2.33977124987218,2.89768905089243,"(1) their spec: levels, time-varying dSALT",Net out-migration
+2015,-0.992421470259092,2.74430028019506,3.31644107948708,"(1) their spec: levels, time-varying dSALT",Net out-migration
+2016,5.12443115876216,3.25206311922963,3.84680684163968,"(1) their spec: levels, time-varying dSALT",Net out-migration
+2018,14.5790298284355,4.5519855699631,5.64196588769181,"(1) their spec: levels, time-varying dSALT",Net out-migration
+2019,28.5639813611369,5.73778567167248,8.93135209742439,"(1) their spec: levels, time-varying dSALT",Net out-migration
+2011,0.0808026951658851,1.35289235544451,2.24196444804839,"(2) rates per 1,000 origin returns, time-varying dSALT",Out-migration
+2012,-0.202895608686879,1.39286393483603,2.21912960054999,"(2) rates per 1,000 origin returns, time-varying dSALT",Out-migration
+2013,-0.214494791635599,1.31419757615069,1.86971108779673,"(2) rates per 1,000 origin returns, time-varying dSALT",Out-migration
+2014,0.679414580425837,1.19745747675462,1.54141998363817,"(2) rates per 1,000 origin returns, time-varying dSALT",Out-migration
+2015,-0.0972222059669706,1.31269380096627,1.75837138087626,"(2) rates per 1,000 origin returns, time-varying dSALT",Out-migration
+2016,-0.289232052763308,1.51955302774133,2.32404225374166,"(2) rates per 1,000 origin returns, time-varying dSALT",Out-migration
+2018,8.4488335549553,1.91574475623904,3.4411896646166,"(2) rates per 1,000 origin returns, time-varying dSALT",Out-migration
+2019,8.61816714479984,1.90373471554224,3.4607033961625,"(2) rates per 1,000 origin returns, time-varying dSALT",Out-migration
+2011,-1.63010476575017,0.65418902895594,1.19026439743842,"(2) rates per 1,000 origin returns, time-varying dSALT",Net out-migration
+2012,-1.67186693307084,0.70177759247356,1.16823027963289,"(2) rates per 1,000 origin returns, time-varying dSALT",Net out-migration
+2013,-0.81126318007445,0.718937820964968,1.31267850323501,"(2) rates per 1,000 origin returns, time-varying dSALT",Net out-migration
+2014,-1.4910299307028,0.700975174958234,1.15345071911511,"(2) rates per 1,000 origin returns, time-varying dSALT",Net out-migration
+2015,-0.580948036283539,0.769844110589236,1.2479955399357,"(2) rates per 1,000 origin returns, time-varying dSALT",Net out-migration
+2016,0.841208957561689,0.947376790687518,1.49519812958955,"(2) rates per 1,000 origin returns, time-varying dSALT",Net out-migration
+2018,5.36982545448714,1.40985277855455,2.53444023487727,"(2) rates per 1,000 origin returns, time-varying dSALT",Net out-migration
+2019,8.4667923381887,1.58500451153998,3.45265269399407,"(2) rates per 1,000 origin returns, time-varying dSALT",Net out-migration
+2011,-2.82180264072487,4.8106212644807,5.028179854846,"(3) levels, dSALT fixed at TY2017",Out-migration
+2012,-2.37926377446463,4.83876025247495,4.72707680855339,"(3) levels, dSALT fixed at TY2017",Out-migration
+2013,-0.0837358044713419,4.73300681609105,4.061129108277,"(3) levels, dSALT fixed at TY2017",Out-migration
+2014,-2.44448275139674,4.32885093282775,3.79019120056292,"(3) levels, dSALT fixed at TY2017",Out-migration
+2015,-0.22886444680339,4.78820608590749,3.47057192576545,"(3) levels, dSALT fixed at TY2017",Out-migration
+2016,2.86160886323892,5.68698302839909,5.97595787567727,"(3) levels, dSALT fixed at TY2017",Out-migration
+2018,0.73205393429984,4.9536644587033,3.3283218067545,"(3) levels, dSALT fixed at TY2017",Out-migration
+2019,4.36125753872081,5.27406748613587,4.09690222906353,"(3) levels, dSALT fixed at TY2017",Out-migration
+2011,-7.53337640164299,2.18763754581554,3.13097056282148,"(3) levels, dSALT fixed at TY2017",Net out-migration
+2012,-6.08188509005626,2.32926770230578,3.00177246364622,"(3) levels, dSALT fixed at TY2017",Net out-migration
+2013,-1.80921645747348,2.5352199384172,3.5709454276986,"(3) levels, dSALT fixed at TY2017",Net out-migration
+2014,-6.34874001406104,2.31650600563109,2.75896201890721,"(3) levels, dSALT fixed at TY2017",Net out-migration
+2015,-1.1378210905991,2.73383078006352,3.163733584872,"(3) levels, dSALT fixed at TY2017",Net out-migration
+2016,5.30547579349029,3.25259932835174,3.66914822542269,"(3) levels, dSALT fixed at TY2017",Net out-migration
+2018,1.2958390979814,2.86181963471817,3.25391998000649,"(3) levels, dSALT fixed at TY2017",Net out-migration
+2019,8.37794981696751,3.44694814907947,5.06865137364807,"(3) levels, dSALT fixed at TY2017",Net out-migration

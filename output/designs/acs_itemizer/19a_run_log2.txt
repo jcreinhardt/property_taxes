@@ -1,0 +1,179 @@
+heads: 1207400 
+TAXSIM chunk 1 of 13 12:51 
+TAXSIM chunk 2 of 13 12:51 
+TAXSIM chunk 3 of 13 12:51 
+TAXSIM chunk 4 of 13 12:51 
+TAXSIM chunk 5 of 13 12:51 
+TAXSIM chunk 6 of 13 12:51 
+TAXSIM chunk 7 of 13 12:51 
+TAXSIM chunk 8 of 13 12:52 
+TAXSIM chunk 9 of 13 12:52 
+TAXSIM chunk 10 of 13 12:52 
+TAXSIM chunk 11 of 13 12:52 
+TAXSIM chunk 12 of 13 12:52 
+TAXSIM chunk 13 of 13 12:52 
+written /Users/jr2728/PhD/projects/property_taxes/.claude/worktrees/altos-data-hpc-location-77c629/data/built/acs_itemizer/taxsim_mtr_2012_2012.parquet 1207400 rows
+    year    frate    srate sh_srate0
+   <num>    <num>    <num>     <num>
+1:  2012 13.93261 3.573731 0.3209607
+heads: 1210932 
+TAXSIM chunk 1 of 13 12:52 
+TAXSIM chunk 2 of 13 12:52 
+TAXSIM chunk 3 of 13 12:52 
+TAXSIM chunk 4 of 13 12:52 
+TAXSIM chunk 5 of 13 12:53 
+TAXSIM chunk 6 of 13 12:53 
+TAXSIM chunk 7 of 13 12:53 
+TAXSIM chunk 8 of 13 12:53 
+TAXSIM chunk 9 of 13 12:53 
+TAXSIM chunk 10 of 13 12:53 
+TAXSIM chunk 11 of 13 12:53 
+TAXSIM chunk 12 of 13 12:53 
+TAXSIM chunk 13 of 13 12:53 
+written /Users/jr2728/PhD/projects/property_taxes/.claude/worktrees/altos-data-hpc-location-77c629/data/built/acs_itemizer/taxsim_mtr_2013_2013.parquet 1210932 rows
+    year    frate    srate sh_srate0
+   <num>    <num>    <num>     <num>
+1:  2013 14.23007 3.540686 0.3243939
+heads: 1217869 
+TAXSIM chunk 1 of 13 12:53 
+TAXSIM chunk 2 of 13 12:54 
+TAXSIM chunk 3 of 13 12:54 
+TAXSIM chunk 4 of 13 12:54 
+TAXSIM chunk 5 of 13 12:54 
+TAXSIM chunk 6 of 13 12:54 
+TAXSIM chunk 7 of 13 12:54 
+TAXSIM chunk 8 of 13 12:54 
+TAXSIM chunk 9 of 13 12:54 
+TAXSIM chunk 10 of 13 12:54 
+TAXSIM chunk 11 of 13 12:55 
+TAXSIM chunk 12 of 13 12:55 
+TAXSIM chunk 13 of 13 12:55 
+written /Users/jr2728/PhD/projects/property_taxes/.claude/worktrees/altos-data-hpc-location-77c629/data/built/acs_itemizer/taxsim_mtr_2014_2014.parquet 1217869 rows
+    year    frate    srate sh_srate0
+   <num>    <num>    <num>     <num>
+1:  2014 14.33115 3.506529 0.3274047
+heads: 1226378 
+TAXSIM chunk 1 of 13 12:55 
+TAXSIM chunk 2 of 13 12:55 
+TAXSIM chunk 3 of 13 12:55 
+TAXSIM chunk 4 of 13 12:55 
+TAXSIM chunk 5 of 13 12:55 
+TAXSIM chunk 6 of 13 12:55 
+TAXSIM chunk 7 of 13 12:55 
+TAXSIM chunk 8 of 13 12:56 
+TAXSIM chunk 9 of 13 12:56 
+TAXSIM chunk 10 of 13 12:56 
+TAXSIM chunk 11 of 13 12:56 
+TAXSIM chunk 12 of 13 12:56 
+TAXSIM chunk 13 of 13 12:56 
+written /Users/jr2728/PhD/projects/property_taxes/.claude/worktrees/altos-data-hpc-location-77c629/data/built/acs_itemizer/taxsim_mtr_2015_2015.parquet 1226378 rows
+    year    frate    srate sh_srate0
+   <num>    <num>    <num>     <num>
+1:  2015 14.75513 3.474314 0.3183961
+heads: 1231837 
+TAXSIM chunk 1 of 13 12:56 
+TAXSIM chunk 2 of 13 12:56 
+TAXSIM chunk 3 of 13 12:56 
+TAXSIM chunk 4 of 13 12:56 
+TAXSIM chunk 5 of 13 12:57 
+TAXSIM chunk 6 of 13 12:57 
+TAXSIM chunk 7 of 13 12:57 
+TAXSIM chunk 8 of 13 12:57 
+TAXSIM chunk 9 of 13 12:57 
+TAXSIM chunk 10 of 13 12:57 
+TAXSIM chunk 11 of 13 12:57 
+TAXSIM chunk 12 of 13 12:57 
+TAXSIM chunk 13 of 13 12:57 
+written /Users/jr2728/PhD/projects/property_taxes/.claude/worktrees/altos-data-hpc-location-77c629/data/built/acs_itemizer/taxsim_mtr_2016_2016.parquet 1231837 rows
+    year    frate    srate sh_srate0
+   <num>    <num>    <num>     <num>
+1:  2016 15.03256 3.486683 0.3185657
+heads: 1243493 
+TAXSIM chunk 1 of 13 12:57 
+TAXSIM chunk 2 of 13 12:58 
+TAXSIM chunk 3 of 13 12:58 
+TAXSIM chunk 4 of 13 12:58 
+TAXSIM chunk 5 of 13 12:58 
+TAXSIM chunk 6 of 13 12:58 
+TAXSIM chunk 7 of 13 12:58 
+TAXSIM chunk 8 of 13 12:58 
+TAXSIM chunk 9 of 13 12:58 
+TAXSIM chunk 10 of 13 12:58 
+TAXSIM chunk 11 of 13 12:59 
+TAXSIM chunk 12 of 13 12:59 
+TAXSIM chunk 13 of 13 12:59 
+written /Users/jr2728/PhD/projects/property_taxes/.claude/worktrees/altos-data-hpc-location-77c629/data/built/acs_itemizer/taxsim_mtr_2017_2017.parquet 1243493 rows
+    year    frate    srate sh_srate0
+   <num>    <num>    <num>     <num>
+1:  2017 15.32601 3.530412 0.3126057
+heads: 1257197 
+TAXSIM chunk 1 of 13 12:59 
+TAXSIM chunk 2 of 13 12:59 
+TAXSIM chunk 3 of 13 12:59 
+TAXSIM chunk 4 of 13 12:59 
+TAXSIM chunk 5 of 13 12:59 
+TAXSIM chunk 6 of 13 12:59 
+TAXSIM chunk 7 of 13 12:59 
+TAXSIM chunk 8 of 13 13:00 
+TAXSIM chunk 9 of 13 13:00 
+TAXSIM chunk 10 of 13 13:00 
+TAXSIM chunk 11 of 13 13:00 
+TAXSIM chunk 12 of 13 13:00 
+TAXSIM chunk 13 of 13 13:00 
+written /Users/jr2728/PhD/projects/property_taxes/.claude/worktrees/altos-data-hpc-location-77c629/data/built/acs_itemizer/taxsim_mtr_2018_2018.parquet 1257197 rows
+    year    frate    srate sh_srate0
+   <num>    <num>    <num>     <num>
+1:  2018 13.01224 3.566951 0.3138331
+heads: 1276435 
+TAXSIM chunk 1 of 13 13:00 
+TAXSIM chunk 2 of 13 13:00 
+TAXSIM chunk 3 of 13 13:00 
+TAXSIM chunk 4 of 13 13:00 
+TAXSIM chunk 5 of 13 13:01 
+TAXSIM chunk 6 of 13 13:01 
+TAXSIM chunk 7 of 13 13:01 
+TAXSIM chunk 8 of 13 13:01 
+TAXSIM chunk 9 of 13 13:01 
+TAXSIM chunk 10 of 13 13:01 
+TAXSIM chunk 11 of 13 13:01 
+TAXSIM chunk 12 of 13 13:01 
+TAXSIM chunk 13 of 13 13:01 
+written /Users/jr2728/PhD/projects/property_taxes/.claude/worktrees/altos-data-hpc-location-77c629/data/built/acs_itemizer/taxsim_mtr_2019_2019.parquet 1276435 rows
+    year    frate    srate sh_srate0
+   <num>    <num>    <num>     <num>
+1:  2019 13.50426 3.567246 0.3133634
+heads: 1007231 
+TAXSIM chunk 1 of 11 13:02 
+TAXSIM chunk 2 of 11 13:02 
+TAXSIM chunk 3 of 11 13:02 
+TAXSIM chunk 4 of 11 13:02 
+TAXSIM chunk 5 of 11 13:02 
+TAXSIM chunk 6 of 11 13:02 
+TAXSIM chunk 7 of 11 13:02 
+TAXSIM chunk 8 of 11 13:02 
+TAXSIM chunk 9 of 11 13:02 
+TAXSIM chunk 10 of 11 13:02 
+TAXSIM chunk 11 of 11 13:03 
+written /Users/jr2728/PhD/projects/property_taxes/.claude/worktrees/altos-data-hpc-location-77c629/data/built/acs_itemizer/taxsim_mtr_2020_2020.parquet 1007231 rows
+    year    frate    srate sh_srate0
+   <num>    <num>    <num>     <num>
+1:  2020 14.31936 3.721365 0.2830652
+heads: 1280764 
+TAXSIM chunk 1 of 13 13:03 
+TAXSIM chunk 2 of 13 13:03 
+TAXSIM chunk 3 of 13 13:03 
+TAXSIM chunk 4 of 13 13:03 
+TAXSIM chunk 5 of 13 13:03 
+TAXSIM chunk 6 of 13 13:03 
+TAXSIM chunk 7 of 13 13:03 
+TAXSIM chunk 8 of 13 13:03 
+TAXSIM chunk 9 of 13 13:03 
+TAXSIM chunk 10 of 13 13:04 
+TAXSIM chunk 11 of 13 13:04 
+TAXSIM chunk 12 of 13 13:04 
+TAXSIM chunk 13 of 13 13:04 
+written /Users/jr2728/PhD/projects/property_taxes/.claude/worktrees/altos-data-hpc-location-77c629/data/built/acs_itemizer/taxsim_mtr_2021_2021.parquet 1280764 rows
+    year    frate    srate sh_srate0
+   <num>    <num>    <num>     <num>
+1:  2021 14.21948 3.459194 0.3112603
+ALLDONE
