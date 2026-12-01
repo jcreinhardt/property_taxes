@@ -1,0 +1,13 @@
+Log odds of out-migration on (DR_o - DR_d) x year, DR = 2018-17 change in the post-itemisation state income tax rate (pp of AGI); Diop & Green controls; three-way SE; base 2017; all dyads. Coefficients = log points of the odds per pp of the differential.
+  SOI returns         origin + year FE (Diop & Green)    2011 +0.004 (0.087); 2012 -0.023 (0.070); 2013 -0.003 (0.067); 2014 +0.006 (0.069); 2015 +0.007 (0.070); 2016 +0.011 (0.064); 2018 +0.013 (0.064); 2019 +0.051 (0.067)
+  SOI returns         pair + year FE (Moretti & Wilson)  2011 -0.023 (0.015); 2012 -0.036 (0.012); 2013 -0.015 (0.012); 2014 -0.018 (0.016); 2015 -0.012 (0.012); 2016 -0.005 (0.012); 2018 +0.011 (0.010); 2019 +0.043 (0.013)
+  ACS household heads origin + year FE (Diop & Green)    2011 -0.025 (0.084); 2012 -0.092 (0.085); 2013 -0.017 (0.069); 2014 -0.008 (0.059); 2015 +0.002 (0.068); 2016 +0.010 (0.065); 2018 +0.021 (0.067); 2020 +0.043 (0.081)
+  ACS household heads pair + year FE (Moretti & Wilson)  2011 -0.040 (0.034); 2012 -0.093 (0.040); 2013 -0.019 (0.039); 2014 -0.017 (0.031); 2015 -0.009 (0.037); 2016 -0.001 (0.030); 2018 +0.015 (0.030); 2020 +0.037 (0.041)
+
+Post x (DR_o - DR_d), pre 2015-17; stock elasticity per year = b x (1 - P) x out-rate / 0.0125 (one pp of post-itemisation rate = 1.25 log points of the net-of-tax rate), out-migration only:
+  SOI returns         origin + year FE (Diop & Green)    post 2018+2019 b +0.023 (0.069) n=12227 | stock/yr +0.052 [-0.253, +0.357]
+  SOI returns         pair + year FE (Moretti & Wilson)  post 2018+2019 b +0.032 (0.007) n=12225 | stock/yr +0.073 [+0.041, +0.104]
+  ACS household heads origin + year FE (Diop & Green)    post 2018      b +0.032 (0.066) n= 7688 | stock/yr +0.061 [-0.191, +0.314]
+  ACS household heads origin + year FE (Diop & Green)    post 2018+2020 b +0.016 (0.047) n= 9629 | stock/yr +0.032 [-0.147, +0.210]
+  ACS household heads pair + year FE (Moretti & Wilson)  post 2018      b +0.044 (0.031) n= 7467 | stock/yr +0.086 [-0.030, +0.203]
+  ACS household heads pair + year FE (Moretti & Wilson)  post 2018+2020 b +0.031 (0.027) n= 9452 | stock/yr +0.061 [-0.043, +0.165]

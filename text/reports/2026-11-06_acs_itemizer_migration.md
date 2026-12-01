@@ -429,6 +429,97 @@ the paper's own units and nothing once the regressor is held fixed.
 
 ![Figure 10 without the big four](../../output/designs/acs_itemizer/figures/06_fig10_subsamples.png)
 
+### 4.6 Hypothetical itemisers from the rank of itemisable expenses (`19_hypothetical_itemizers.R`, `20_itemizer_did.R`, 2026-11-09)
+
+A second household-level design, as specified on 2026-11-09: assign every head a hypothetical itemiser status from its
+position in the distribution of the three itemisable expenses, with two multipliers for under-reporting, then compare the
+interstate moves of itemisers and non-itemisers before and after 2018.
+
+**Construction.** Index = m_sit × state income tax (TAXSIM) + m_pt × property tax + mortgage interest; itemiser if the
+index exceeds the 2017 standard deduction of the filing status. On the 2017 cross-section the multipliers are fitted by
+least squares in logs to three SOI TY2017 moments: the itemiser share (47.0m itemisers over 120.0m ACS households, 39.2%),
+deducted state income tax ($368bn) and deducted real-estate tax ($219bn). Result m_sit = 1.70, m_pt = 1.15: share 33.5%,
+state income tax $379bn, real-estate tax $221bn; mortgage interest $389bn against the SOI's $287bn (untargeted); implied
+itemised deductions of the imputed itemisers $990bn plus SOI charity per itemiser = $1,208bn against $1,400bn total. The
+share and the two aggregates cannot be matched together: along the share-only curve (39%) real-estate tax runs to $480bn,
+so the fit settles at a third of households, which is also what the returns-share target (31%) gives (1.65, 1.15, 33.2%).
+Itemisers by AGI bin track the SOI (29 vs 38% at 50–75k, 49 vs 53% at 75–100k, 73 vs 76% at 100–200k, 92 vs 94% above
+200k); by state the correlation is 0.91 with a 6 pp mean gap, the high-SALT states too high (NJ 53 vs 42%). The same rule
+in every year, expenses in 2017 dollars, gives 32–34% itemisers 2012–21 (the cutoff is about the 52nd percentile of the
+index). Marginal rates (TAXSIM, year's law, `19a_taxsim_mtr.R`) in 2017: federal 21.8% for itemisers vs 11.7% for
+non-itemisers, state 4.9% vs 2.8%; both are in `heads_hyp.parquet` for every head and year.
+
+**Result.** Out-of-state move rate, itemisers vs non-itemisers (pp, origin × year FE, hhwt, SE by origin state):
+
+| | 2012 | 2014 | 2016 | 2018 | 2019 | 2021 | DiD 2018–19 vs 2015–17 | placebo 2016–17 vs 2013–15 |
+|---|---|---|---|---|---|---|---|---|
+| all origins | −0.39 (0.07) | −0.26 (0.07) | −0.03 (0.04) | +0.02 (0.05) | +0.10 (0.04) | +0.25 (0.07) | +0.13 (0.03) | +0.24 (0.05) |
+| high-SALT origins | −0.21 (0.03) | −0.14 (0.11) | −0.04 (0.07) | −0.06 (0.11) | +0.16 (0.06) | +0.12 (0.13) | +0.09 (0.05) | +0.13 (0.05) |
+| other origins | −0.48 (0.10) | −0.32 (0.08) | −0.02 (0.05) | +0.05 (0.06) | +0.06 (0.06) | +0.32 (0.08) | +0.14 (0.04) | +0.29 (0.06) |
+| to no-income-tax states, all | −0.07 (0.03) | −0.03 (0.02) | −0.01 (0.03) | +0.02 (0.02) | +0.04 (0.03) | −0.05 (0.03) | +0.05 (0.02) | +0.04 (0.01) |
+
+The itemiser − non-itemiser gap rises on a straight line from −0.39 pp in 2012 to zero in 2017 and keeps rising at the
+same slope after: the 2018–19 DiD (+0.13) is half the placebo on the pre-period (+0.24), the slope is the same in the
+high-SALT and the other origins, the triple difference itemiser × post × high-SALT origin is −0.05 (0.06), and the
+AGI ≥ 100k heads in high-SALT origins give +0.15 (0.34). The dyad version (rates per 1,000 origin heads of the group,
+dyad × group and dyad × year FE, three-way SE) gives +0.021 (0.008) for 2018–19 against a 2012–16 run of −0.076 → −0.004.
+What the design measures is the convergence of owners' and renters' mobility over the 2010s (itemisers are 83% owners),
+not the cap. The status of a mover is the destination's housing (22.7% of interstate movers are imputed itemisers against
+35.1% of stayers), so the level of the gap is not interpretable either; only its change is, and that change is a trend.
+
+![hypothetical itemisers vs non-itemisers](../../output/designs/acs_itemizer/figures/20_es_itemizers.png)
+
+### 4.7 Individual cap exposure: probability of moving and choice of destination (`21_individual_exposure.R`, 2026-11-09)
+
+Instead of the itemiser dummy, each head's own change in the effective post-itemisation SALT rate from the TCJA, T_i =
+100 × [MTR₂₀₁₇ × SALT × item₂₀₁₇ − MTR₂₀₁₈ × min(SALT, $10k) × item₂₀₁₈] / AGI (pp of AGI), with SALT = 1.70 × state income
+tax + 1.15 × property tax at the head's expense rank, itemisation under the 2017 and the 2018 rules (standard deductions
+$12,700 / $24,000 for MFJ etc.), and the federal brackets of each year at AGI minus the standard deduction. T is positive for
+33% of heads (mean 0.75 pp, 90th percentile 2.8, 99th 5.5); by AGI stub in high-SALT origins 0.4 (<25k) → 1.5 (75–100k)
+→ 3.7 (100–200k) → 5.3–5.7 (200k+), half that elsewhere; by state CT 1.8, NJ 1.7, NY 1.5, DC 1.4, MA 1.3. Interstate
+movers have T = 0.50 against 0.76 for stayers (destination housing again).
+
+**(a) Probability of an interstate move.** 100 × 1[moved to another state] on T and Post × T (or T × year) with origin ×
+year FE, hhwt, two-way clustering by origin-state-year and destination-state-year (destination = current state):
+
+| pp of move probability per pp of AGI lost | 2018–19 vs 2015–17 | 2018–19 vs 2012–17 | 2021 vs 2015–17 | placebo 2016–17 vs 2013–15 | T main effect |
+|---|---|---|---|---|---|
+| all heads | +0.000 (0.088) | +0.017 (0.079) | +0.035 (0.113) | +0.046 (0.081) | −0.29 |
+| high-SALT origins | −0.009 (0.075) | −0.007 (0.067) | −0.008 (0.108) | +0.019 (0.063) | −0.37 |
+| other origins | +0.015 (0.112) | +0.048 (0.101) | +0.091 (0.140) | +0.079 (0.107) | −0.20 |
+| AGI ≥ 100k | −0.039 (0.295) | −0.068 (0.261) | −0.043 (0.390) | −0.013 (0.294) | −0.43 |
+| itemisers (2017 rule) only | −0.043 (0.089) | −0.071 (0.080) | −0.102 (0.111) | −0.035 (0.077) | +0.06 |
+
+The year coefficients are within ±0.05 (SE 0.12–0.14) in every year 2012–2021; with the itemiser indicator included
+alongside, Post × T is −0.05 (0.10); the triple interaction with high-SALT origins is −0.02 (0.02). Against a move rate of
+2.1%, a head losing 1 pp of AGI (the 90th percentile of exposed heads loses 3.9) changes its move probability by 0.00 pp
+with a 95% interval of ±0.17 pp, i.e. ±8% of the rate per pp. The dummy's trend in §4.6 does not appear here: the
+exposure is concentrated on higher-income itemisers whose relative mobility did not drift, whereas the dummy contrasts
+owners with renters.
+
+**(b) Destination choice conditional on moving.** 203,824 interstate movers 2012–19 and 2021 × 49 alternatives (10.0m
+rows), y = 100 × 1[chosen] (mean 2.04), hhwt, two-way clustered origin-year and destination-year:
+
+| | coefficient (pp of choice probability) |
+|---|---|
+| Post × (DIFF_o − DIFF_d), mover + destination FE | +0.18 (0.10) |
+| T × DIFF_d, mover + destination FE | +1.19 (0.09) |
+| Post × DIFF_d | −0.27 (0.12) |
+| Post × T × DIFF_d | −0.02 (0.16) |
+| same with destination × year FE: Post × T × DIFF_d | −0.02 (0.16) |
+| no-income-tax destination: T × NIT_d / Post × NIT_d / Post × T × NIT_d | −0.90 (0.11) / +0.19 (0.11) / +0.03 (0.18) |
+| high-SALT origins, Post × T × DIFF_d (destination × year FE) | +0.19 (0.18) |
+| placebo 2016–17 vs 2013–15, Post × T × DIFF_d | −0.12 (0.20) |
+
+Exposed movers have always chosen high-rate destinations more and no-income-tax states less (T × DIFF_d +1.2, T × NIT_d
+−0.9, both t > 8): the rich move between NY, NJ, CT, CA and MA. After 2018 that pattern does not change: the triple
+interactions are zero with intervals of ±0.3 pp per pp × pp, in the full sample, the high-SALT origins and the placebo.
+The one marginal entry, Post × (DIFF_o − DIFF_d) +0.18 (0.10) without the mover's own exposure, is the state-level
+destination shift of §4.5 seen from the mover's side (destinations whose rate rose less gained share), and it does not
+load on the movers who were exposed.
+
+![individual exposure x year](../../output/designs/acs_itemizer/figures/21_es_exposure.png)
+
 ## 5. Step 4: elasticities
 
 The cell regressions give the semi-elasticity of the annual out-migration flow: β pp of out-of-state rate per log point

@@ -96,6 +96,76 @@ Full report: `text/reports/2026-11-06_acs_itemizer_migration.md`; the final elas
   (2011–16), out +0.030 (0.044); LEVEL continuous within ±0.008. Pair scatter slopes (Δrate per pp): DIFF +0.037 (0.004)
   all pairs, +0.025 (0.006) without the big four; LEVEL +0.003 (0.001). Figures `12_rates_states.png`,
   `12_es_topthird_diff.png`.
+- **Hypothetical itemisers from the expense rank (19, 20; 2026-11-09):** index = 1.70 × state income tax + 1.15 × property
+  tax + mortgage interest vs the 2017 standard deduction, multipliers fitted to the SOI 2017 itemiser share and the SIT / RE
+  deduction aggregates (share 33.5%; SIT $379bn vs 368, RE $221 vs 219, MI $389 vs 287 untargeted); by AGI bin within 1–9 pp
+  of SOI, by state corr 0.91. Itemiser − non-itemiser out-of-state move gap (pp, origin × year FE): −0.39 (2012) → 0 (2017)
+  → +0.10 (2019) → +0.25 (2021), same slope in high-SALT and other origins; DiD 2018–19 vs 2015–17 +0.13 (0.03), placebo
+  2016–17 vs 2013–15 +0.24 (0.05); triple diff × high-SALT origin −0.05 (0.06); dyad rates +0.021 (0.008) per 1,000 on a
+  −0.076 → −0.004 pre-period. An owner/renter mobility convergence trend, not a cap response; movers' status is the
+  destination's (22.7% itemisers among interstate movers vs 35.1% of stayers). Figure `20_es_itemizers.png`.
+- **Individual cap exposure (21):** T = federal deduction value lost under the 2018 rules at the head's expense rank, pp
+  of AGI (positive for 33% of heads, mean 0.75, p90 2.8; CT 1.8, NJ 1.7, NY 1.5). P(interstate move) on T × Post, origin ×
+  year FE, two-way cluster origin-year + destination-year: +0.000 (0.088) pp per pp of AGI (2018–19 vs 2015–17), year
+  coefficients within ±0.05 (SE 0.13) 2012–21, high-SALT origins −0.009 (0.075), AGI ≥ 100k −0.04 (0.30), itemisers
+  −0.04 (0.09); placebo +0.05 (0.08). Destination choice (204k movers × 49, mover + destination FE): Post × (DIFF_o −
+  DIFF_d) +0.18 (0.10); T × DIFF_d +1.19 (0.09) and T × NIT_d −0.90 (0.11) in all years (exposed movers pick high-rate
+  states), Post × T × DIFF_d −0.02 (0.16), × NIT_d +0.03 (0.18), high-SALT origins +0.19 (0.18), placebo −0.12 (0.20).
+  Figure `21_es_exposure.png`.
+- **Subsample cuts (22):** 16 cuts of the T × Post regression (MFJ / Single, AGI stubs, age < 65 / 65+, owners / renters,
+  children, origin state above / below the median SALT / AGI): every interval covers zero, placebos within 1 SE, pre-slopes
+  0.00–0.04/yr (joint p 0.9–1.0); the only sizeable points are negative (AGI 500k+ −0.87 [−2.9, +1.2], 200–500k −0.13
+  [−1.5, +1.2]); tightest bounds age 65+ ±0.09, owners ±0.11, above-median-SALT origins ±0.14. Report `text/reports/2026-11-09_acs_individual_exposure_null.md`: general-population per-year stock elasticity
+  0.00 [−0.14, +0.14]. Figure `22_subsamples.png`.
+- **Permutation placebo for Diop & Green (23):** 500 reshuffles of flows across dyads within year (A) and of the SALT series
+  across states (B): nulls centred on 0 (SD 6 out / 7–12 net), actual 2019 coefficients (+23.7 / +35.3) outside both (p ≤
+  0.002); White-SE test oversized under the null (16–19% / 40–50% rejections for net at nominal 5%); fixed-2017 ΔSALT 2018
+  coefficients inside the null (p 0.27–0.35), 2019 borderline (0.05–0.07). Figure `23_dg_permutation.png`. Event-study
+  view (23b, their exact spec, 300 draws): pre-period coefficients inside the permuted band (p 0.2–0.98), 2018–19 outside
+  (gross p < 0.01; net 2018 p 0.07, 2019 p 0.007). Figure `23b_dg_permutation_es.png`.
+- **Mechanical inflation shown (27):** real flows 2011–17 with ΔSALT fixed at 2017 halved from 2014 (fake cap, base 2013):
+  out-migration coefficients jump from ±3 to +24–35 and net from −5/+7 to +5–30 with nothing happening; simulated flows with
+  a constant slope 14.6 on the 2017 ranking give 2018–19 coefficients of +8.9 / +10.1 when regressed on the actual
+  time-varying ΔSALT (expected +11.4 from the 56% dispersion) and 0 on the fixed one. Three base-2017 event studies on
+  all dyads (26): their spec net +14.6 (4.6) / +28.6 (5.7); rates +5.4 (1.4) / +8.5 (1.6); fixed-2017 levels +1.3 (2.9) /
+  +8.4 (3.4) vs +5.3 in 2016. Same regression with four regressors (25): identical results for the three fixed ones (corr
+  0.95–1.00 with ΔSALT), the significance moving with base year, scaling and SEs, not the regressor. Rank version (28): the
+  within-year percentile rank of time-varying ΔSALT (ordering kept, scale dropped) gives out-migration −0.1 (0.3) / +0.2
+  (0.3) and net +0.1 (0.2) / +0.6 (0.2) in 2018–19 vs +0.3 in 2016, identical to the fixed-2017 rank; the level gives +0.4 /
+  +0.5 and +0.3 / +0.6 per 2017 SD. Figure `28_es_rank.png`. Within-year z-score (29, spacing kept): identical to
+  the fixed regressor (out −0.03 / +0.05, net +0.03 / +0.21 per SD in 2018–19 vs +0.11 in 2016); raw regressor adds +0.26 /
+  +0.24 = β₂₀₁₇ × (SD₂₀₁₇/SD_t − 1) with the SD of ΔSALT falling 0.022 → 0.012. Figures `29_es_zscore.png`, `29_dsalt_dispersion.png`. Fake cap in 2015
+  (30): the 2018–19 dispersion collapse moved to 2016–17 on the real pre-TCJA flows gives out +27.3 (8.8) / +20.4 (7.1) and
+  net +22.5 (5.1) / +12.5 (4.0) in 2016–17 vs +2.7 / −0.4 and +6.1 / +1.0 with the observed regressor. Figure `30_fake_cap_2015.png`.
+- **Moretti–Wilson form (31):** log odds of out-migration on Post × [Δln(1−τ_d) − Δln(1−τ_o)], pair + year FE, three-way SE:
+  η = 3.97 (0.91); flow elasticity 3.96; per-year stock elasticity 0.11 [0.06, 0.16] (out only), 0.22 under their symmetric
+  in-flow convention; with controls 0.09 [0.05, 0.12]; others 0.06 [0.02, 0.11], big four 0.05 [0.02, 0.07]. Event study flat
+  pre (±1.1), 2018 +1.8 (1.3), 2019 +5.6 (1.7). The pair FE, not the log, is the difference from the D&G FE (same point,
+  SE 0.9 vs 15 in log odds; 1.4 vs 10 in rates). Figure `31_mw_logodds.png`. ACS flows, same form (32): η 3.59 (2.68) Post 2018, 4.41 (2.58) with 2020; stock per year 0.09 [−0.04, 0.22] /
+  0.11 [−0.02, 0.23]; pre-period 2011–12 −5 to −10 (SE 3–3.5). Figure `32_mw_logodds_acs.png`. D&G spec with the log-odds outcome (33, base 2017, all dyads): SOI 2018 +7.5 (1.6 | 3.4), 2019 +8.6 (1.6 | 3.3); ACS
+  2018 +8.0 (2.2 | 3.4), 2020 +7.7 (2.3 | 3.4); pre within ±1.6 in both; Post × ΔSALT +6.1 (1.2 | 2.6) / +7.6 (2.2 | 3.1). Figure `33_dg_logodds.png`. Log odds on the post-itemisation rate-change differential, D&G controls,
+  three-way SE (34): SOI origin+year FE Post +0.023 (0.069) → stock 0.05 [−0.25, 0.36]; pair FE +0.032 (0.007) → 0.07 [0.04, 0.10];
+  ACS origin+year +0.032 (0.066) → 0.06 [−0.19, 0.31], pair FE +0.044 (0.031) → 0.09 [−0.03, 0.20]. Figure `34_logodds_dtau.png`. SE check (35A): origin+year FE leave the permanent dyad component in the residual (SD 0.84 vs 0.08),
+  pair-cluster SE 0.005 vs three-way 0.069; long difference across dyads +0.033 (0.008) = pair-FE panel. ACS individual
+  exposure as logit (35B): Post × T +0.009 (0.064) log points per pp of AGI, stock per year 0.02 [−0.19, 0.22], ES flat. Figure `35_logit_es.png`. State-rate-change treatments (36): P(move) on the head's own
+  change in the effective marginal state rate (state MTR × lost deductibility) +0.000 (0.326) pp per pp, stock 0.00 [−0.51, 0.51];
+  destination log odds by AGI group on the origin − destination post-itemisation rate-change differential (pair × group FE,
+  three-way) +0.013 (0.025) for 2018, +0.034 (0.025) with 2020, stock 0.03 [−0.07, 0.12] / 0.06 [−0.03, 0.15]; 53% zero cells.
+  Figures `36_es_detr.png`, `36_es_destination.png`.
+- **Clustering correction for the individual design (38):** destination-year clusters are outcome-defined at the head level
+  (two-way SE 0.088 vs origin-year 0.045, origin 0.012, hetero 0.011, permutation-null SD 0.010); with origin-year clustering
+  Post × T = +0.000 (0.045), stock elasticity 0.00 [−0.07, 0.07], origin clustering [−0.02, 0.02]. Figure `38_es_individual.png`.
+- **Other outcomes, pair FE + three-way (37):** SOI log AGI per out-migrant +0.027 (0.009) per pp of ΔR_o − ΔR_d (2019 +0.033,
+  placebo +0.004), exemptions per return 0, log AGI outflow +0.062 (0.016), log odds +0.041 (0.010); net AGI outflow fails the
+  placebo. ACS: movers' mean AGI +0.046 (0.022), shares ≥100k/200k and itemiser/age/children flat, married +0.021 (0.009).
+  Figures `37_es_soi.png`, `37_es_acs.png`.
+- **Exports (39):** plot-ready csvs of 31/32/34/37/38 and the state treatment in `output/designs/acs_itemizer/export/`, documented in
+  `export/README.md`.
+- **Destination choice by cut and over time (24):** pair differential Post × (ΔR_o − ΔR_d), mover + destination FE: all
+  movers +0.09 (0.10), MFJ +0.19 (0.09), 500k+ +1.70 (0.66) (867 movers), others within ±0.2; own exposure Post × T × ΔR_d
+  (destination × year FE) within ±0.3 everywhere, level T × ΔR_d +1.2 to +2.9 in all years; event studies flat through
+  2021 (pair differential drifts +0.1–0.3 from 2013 on in both origin-SALT halves). Figures `24_destination_cuts.png`,
+  `24_destination_es.png`.
 
 ![cells](03_es_cells.png)
 

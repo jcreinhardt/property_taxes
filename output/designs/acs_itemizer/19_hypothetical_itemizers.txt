@@ -1,0 +1,95 @@
+SOI TY2017: 151.7m returns, 47.0m itemisers (31.0% of returns); deducted state income tax $368bn, real estate tax $219bn, mortgage interest $287bn, charity $256bn, total itemised $1400bn.
+ACS 2017 households (heads 18+, gq 1-2): 120.0m; target household itemiser share 39.2%. Raw ACS aggregates: state income tax $289bn (TAXSIM), property tax $261bn, mortgage interest $459bn; share with sit + pt + mi > std17 at multipliers 1: 27.8%.
+
+Multipliers (grid 0.8-3 by 0.05, least squares in logs on share, SIT and RE aggregates):
+  household-share target: m_sit = 1.70, m_pt = 1.15 -> share 33.5% (target 39.2), SIT $379bn (368), RE $221bn (219), MI $389bn (untargeted, SOI 287)
+  returns-share target (31.0%): m_sit = 1.65, m_pt = 1.15 -> share 33.2%, SIT $366bn, RE $220bn, MI $388bn
+  share-only curve (pairs within 0.2 pp of the household target):
+Key: <ms, mp>
+      ms    mp share sit_bn re_bn mi_bn
+   <num> <num> <num>  <num> <num> <num>
+1:  0.85  3.00  39.0    182   676   413
+2:  1.10  2.75  39.1    242   615   413
+3:  1.35  2.45  39.1    304   542   412
+4:  1.60  2.20  39.1    368   480   411
+5:  2.00  1.80  39.2    473   384   408
+6:  2.30  1.55  39.3    554   325   406
+7:  2.65  1.20  39.0    649   242   401
+8:  3.00  0.95  39.3    746   188   398
+
+Benchmark: implied itemised deductions of the imputed itemisers = SIT + RE + MI $990bn + SOI charity per itemiser ($5437 x 40.2m) = $1208bn vs SOI total itemised $1400bn (medical, other taxes and the rest make the gap).
+Who itemises (2017): by filing status, tenure, AGI stub (2016 $):
+   fstatus      n share cal_02
+    <char>  <int> <num>  <num>
+1:     HoH 154924  20.6   19.2
+2:     MFJ 634588  41.7   36.3
+3:  Single 453981  27.8   38.2
+    owner      n share cal_02
+   <lgcl>  <int> <num>  <num>
+1:   TRUE 870886  49.4   46.3
+2:  FALSE 372607   5.4   13.7
+    stub      n share cal_02
+   <int>  <int> <num>  <num>
+1:     1 322617   7.2    5.1
+2:     2 297351  16.2   18.2
+3:     3 202576  30.8   37.2
+4:     4 142225  51.0   51.8
+5:     5 203149  74.9   75.3
+6:     6  65625  91.9   91.5
+7:     7   9591  94.7   96.7
+8:     8    359  96.2   98.0
+vs SOI by AGI bin (share of returns itemising, SOI 10 bins):
+Key: <stub10>
+    stub10   acs   soi
+     <int> <num> <num>
+ 1:      1   9.6   0.0
+ 2:      2   6.1   3.7
+ 3:      3   7.1   7.5
+ 4:      4  15.0  18.8
+ 5:      5  29.2  37.7
+ 6:      6  48.8  52.7
+ 7:      7  73.3  75.7
+ 8:      8  91.8  93.9
+ 9:      9  94.5  94.3
+10:     10  96.6  92.7
+vs SOI by state (share of returns itemising): corr 0.91, mean abs gap 5.9 pp
+    statefip   acs   soi
+       <int> <num> <num>
+ 1:       24  51.9  46.7
+ 2:       34  52.9  42.2
+ 3:        9  55.0  41.8
+ 4:       11  49.8  40.9
+ 5:       51  46.8  38.1
+ 6:       25  51.9  37.8
+ 7:       41  45.6  37.5
+ 8:       49  43.6  36.3
+ 9:        2  26.8  23.0
+10:        5  21.4  22.8
+11:       35  24.0  22.8
+12:       56  17.6  22.2
+13:       47  11.2  20.3
+14:       38  21.1  19.8
+15:       46  13.4  18.2
+16:       54  20.1  17.4
+
+state marginal rates merged from 19a
+Itemisation cutoff in 2017 = roughly the 52th national percentile of the index (varies with the filing-status threshold). Hypothetical itemiser share by year (expenses in 2017 $):
+Key: <year>
+     year  hh_m share owner_sh frate_it frate_non srate_it srate_non
+    <num> <num> <num>    <num>    <num>     <num>    <num>     <num>
+ 1:  2012 115.9  33.4     64.0     20.5      10.4      4.9       2.9
+ 2:  2013 116.3  32.6     63.6     20.8      10.5      5.0       2.8
+ 3:  2014 117.2  32.3     63.2     21.0      10.7      4.9       2.8
+ 4:  2015 118.2  32.4     63.1     21.4      11.1      4.9       2.8
+ 5:  2016 118.8  32.5     63.2     21.7      11.4      4.9       2.8
+ 6:  2017 120.0  33.5     64.0     21.8      11.7      4.9       2.8
+ 7:  2018 121.5  34.3     64.0     19.4       9.2      4.9       2.8
+ 8:  2019 122.8  34.1     64.2     19.9       9.5      4.9       2.8
+ 9:  2020 124.4  32.8     65.5     21.9      10.0      5.0       2.8
+10:  2021 127.5  31.9     65.5     22.4      10.1      4.9       2.7
+Movers vs stayers, 2017 (the mover's expenses are the destination's):
+          mover       n item_hyp owner
+         <char>   <int>    <num> <num>
+1:   same house 1103269     35.1  68.8
+2: within state  111720     23.1  32.3
+3:   interstate   23775     22.7  28.8

@@ -1,0 +1,181 @@
+design,sample,outcome,year,b,se,period
+household ES,all origins,any other state,2012,-0.387244012881804,0.074173220068386,
+household ES,all origins,any other state,2013,-0.316124499147354,0.0648239442991138,
+household ES,all origins,any other state,2014,-0.259351255662012,0.0671190225815083,
+household ES,all origins,any other state,2015,-0.180518448747371,0.0551962404658406,
+household ES,all origins,any other state,2016,-0.0304058401937645,0.0373364992471509,
+household ES,all origins,any other state,2018,0.0190199349520888,0.048723767780773,
+household ES,all origins,any other state,2019,0.0976887744705592,0.0430863779519005,
+household ES,all origins,any other state,2021,0.245970918076283,0.0705832909141641,
+household ES,all origins,to a no-income-tax state,2012,-0.0702087137751799,0.0263992500466503,
+household ES,all origins,to a no-income-tax state,2013,-0.0534799952659224,0.0248084245970761,
+household ES,all origins,to a no-income-tax state,2014,-0.0290265008055397,0.0236018183498999,
+household ES,all origins,to a no-income-tax state,2015,-0.0497363073049711,0.0205560364039879,
+household ES,all origins,to a no-income-tax state,2016,-0.0125366018684352,0.026727377685069,
+household ES,all origins,to a no-income-tax state,2018,0.0180236153538577,0.0231128968510602,
+household ES,all origins,to a no-income-tax state,2019,0.0438058233503707,0.0258932716222645,
+household ES,all origins,to a no-income-tax state,2021,-0.0471993160573144,0.032357623452844,
+household ES,all origins,to a high-SALT state,2012,-0.134676121318505,0.037669507013512,
+household ES,all origins,to a high-SALT state,2013,-0.101255797891858,0.0277376602108466,
+household ES,all origins,to a high-SALT state,2014,-0.0674547807372554,0.0249914564032375,
+household ES,all origins,to a high-SALT state,2015,-0.0700118482258491,0.02572823689506,
+household ES,all origins,to a high-SALT state,2016,-0.0182678090674505,0.0205281790593233,
+household ES,all origins,to a high-SALT state,2018,-0.0255445098607464,0.0199891671076154,
+household ES,all origins,to a high-SALT state,2019,0.0401895720245643,0.021077620843029,
+household ES,all origins,to a high-SALT state,2021,0.0955561145222916,0.027500556666652,
+household ES,high-SALT origins,any other state,2012,-0.211287424980986,0.0252131481482903,
+household ES,high-SALT origins,any other state,2013,-0.226999354183194,0.0711450935767999,
+household ES,high-SALT origins,any other state,2014,-0.135676909653981,0.10600652447499,
+household ES,high-SALT origins,any other state,2015,-0.0784353688096724,0.0713896169773708,
+household ES,high-SALT origins,any other state,2016,-0.0417729501019213,0.069731185255243,
+household ES,high-SALT origins,any other state,2018,-0.0614513147390004,0.105995191284623,
+household ES,high-SALT origins,any other state,2019,0.158514808867728,0.0599602881094375,
+household ES,high-SALT origins,any other state,2021,0.121016105132168,0.128322332608107,
+household ES,high-SALT origins,to a no-income-tax state,2012,0.018730633695519,0.0544103319937838,
+household ES,high-SALT origins,to a no-income-tax state,2013,0.0150100082663605,0.0433080601498284,
+household ES,high-SALT origins,to a no-income-tax state,2014,0.0327173158050725,0.0428287364817429,
+household ES,high-SALT origins,to a no-income-tax state,2015,-0.0329163984702478,0.027827621007872,
+household ES,high-SALT origins,to a no-income-tax state,2016,-0.00677303598945718,0.0523974565203526,
+household ES,high-SALT origins,to a no-income-tax state,2018,0.0162597392470492,0.0516332996437121,
+household ES,high-SALT origins,to a no-income-tax state,2019,0.0542171095996929,0.0451578789961421,
+household ES,high-SALT origins,to a no-income-tax state,2021,-0.0863481154817573,0.0722913805205861,
+household ES,high-SALT origins,to a high-SALT state,2012,-0.162785274443856,0.0486049716656304,
+household ES,high-SALT origins,to a high-SALT state,2013,-0.0762261597253277,0.030336168782004,
+household ES,high-SALT origins,to a high-SALT state,2014,-0.0609324081516685,0.043770291785068,
+household ES,high-SALT origins,to a high-SALT state,2015,-0.0779340820223042,0.0440660147426264,
+household ES,high-SALT origins,to a high-SALT state,2016,-0.0133374834102524,0.0392587399267113,
+household ES,high-SALT origins,to a high-SALT state,2018,-0.0384223512886012,0.0365262861456569,
+household ES,high-SALT origins,to a high-SALT state,2019,0.103306962732539,0.0407850121124604,
+household ES,high-SALT origins,to a high-SALT state,2021,0.143229558881979,0.0640239626523393,
+household ES,other origins,any other state,2012,-0.477130466138947,0.102270453196648,
+household ES,other origins,any other state,2013,-0.35750431096001,0.0891376985040484,
+household ES,other origins,any other state,2014,-0.317331147344533,0.0765712636245817,
+household ES,other origins,any other state,2015,-0.228473008865779,0.0715984002575302,
+household ES,other origins,any other state,2016,-0.0180542224368858,0.0449260702114062,
+household ES,other origins,any other state,2018,0.0531122942809386,0.0549372381854312,
+household ES,other origins,any other state,2019,0.0616701379400006,0.0584197296968262,
+household ES,other origins,any other state,2021,0.320611500037484,0.0753457666304376,
+household ES,other origins,to a no-income-tax state,2012,-0.116002196443194,0.0300116679114244,
+household ES,other origins,to a no-income-tax state,2013,-0.0878384926592556,0.0291060365238435,
+household ES,other origins,to a no-income-tax state,2014,-0.0593527403624001,0.0304331774060671,
+household ES,other origins,to a no-income-tax state,2015,-0.0566499874515315,0.0279772334730149,
+household ES,other origins,to a no-income-tax state,2016,-0.0135310358559196,0.0312538257571938,
+household ES,other origins,to a no-income-tax state,2018,0.0167494099929185,0.0245389665434087,
+household ES,other origins,to a no-income-tax state,2019,0.0368605762921066,0.0329654595780481,
+household ES,other origins,to a no-income-tax state,2021,-0.0237134536393215,0.0276912185414456,
+household ES,other origins,to a high-SALT state,2012,-0.1195650141899,0.0529850253690801,
+household ES,other origins,to a high-SALT state,2013,-0.113251996442715,0.0386973625022137,
+household ES,other origins,to a high-SALT state,2014,-0.06921330308746,0.0308878251425245,
+household ES,other origins,to a high-SALT state,2015,-0.0644907614735761,0.0324221852644844,
+household ES,other origins,to a high-SALT state,2016,-0.0195158007150088,0.0246669062612952,
+household ES,other origins,to a high-SALT state,2018,-0.020460595350803,0.0254025916480945,
+household ES,other origins,to a high-SALT state,2019,0.00695744845615002,0.0239656250720109,
+household ES,other origins,to a high-SALT state,2021,0.0718627510675653,0.0250505329061309,
+household ES,AGI >= 100k,any other state,2012,-0.761035029943141,0.342298037798987,
+household ES,AGI >= 100k,any other state,2013,-0.277290309454543,0.230484307538325,
+household ES,AGI >= 100k,any other state,2014,-0.398838257913879,0.23331702102499,
+household ES,AGI >= 100k,any other state,2015,-0.453836943513564,0.225659909272989,
+household ES,AGI >= 100k,any other state,2016,-0.204250468130251,0.242003559006001,
+household ES,AGI >= 100k,any other state,2018,-0.0965287100683429,0.168436910311096,
+household ES,AGI >= 100k,any other state,2019,0.0646642687748606,0.154347612188303,
+household ES,AGI >= 100k,any other state,2021,0.406348254012367,0.194643113259556,
+household ES,AGI >= 100k,to a no-income-tax state,2012,-0.325659291870102,0.173080549620421,
+household ES,AGI >= 100k,to a no-income-tax state,2013,-0.0988030295523151,0.124155639747747,
+household ES,AGI >= 100k,to a no-income-tax state,2014,0.00523990357944026,0.162891951930254,
+household ES,AGI >= 100k,to a no-income-tax state,2015,-0.266411144470169,0.121464001560635,
+household ES,AGI >= 100k,to a no-income-tax state,2016,-0.114510439455525,0.166561831985621,
+household ES,AGI >= 100k,to a no-income-tax state,2018,0.0241890397054437,0.126513615068584,
+household ES,AGI >= 100k,to a no-income-tax state,2019,0.103108423048468,0.122584326574124,
+household ES,AGI >= 100k,to a no-income-tax state,2021,-0.0524877667919087,0.177193291456663,
+household ES,AGI >= 100k,to a high-SALT state,2012,-0.322107882128149,0.121782028860103,
+household ES,AGI >= 100k,to a high-SALT state,2013,-0.0991979642041309,0.0830091951511954,
+household ES,AGI >= 100k,to a high-SALT state,2014,-0.0840278011162728,0.0665252751089895,
+household ES,AGI >= 100k,to a high-SALT state,2015,-0.138961243864923,0.0698116772869079,
+household ES,AGI >= 100k,to a high-SALT state,2016,-0.0962160985838073,0.0708152135071296,
+household ES,AGI >= 100k,to a high-SALT state,2018,-0.111404043938304,0.0663721002537906,
+household ES,AGI >= 100k,to a high-SALT state,2019,0.0790740285961095,0.0611127700401429,
+household ES,AGI >= 100k,to a high-SALT state,2021,0.189046694998888,0.0583784175889196,
+household ES,"AGI >= 100k, high-SALT origins",any other state,2012,-0.949497106629035,0.451327835652647,
+household ES,"AGI >= 100k, high-SALT origins",any other state,2013,-0.588479714377376,0.339626854525544,
+household ES,"AGI >= 100k, high-SALT origins",any other state,2014,-0.228857242113924,0.460421471776228,
+household ES,"AGI >= 100k, high-SALT origins",any other state,2015,-0.284942684831135,0.593111036580189,
+household ES,"AGI >= 100k, high-SALT origins",any other state,2016,-0.755295747199667,0.648771878742272,
+household ES,"AGI >= 100k, high-SALT origins",any other state,2018,-0.497457484778566,0.542078228154238,
+household ES,"AGI >= 100k, high-SALT origins",any other state,2019,0.0622584365590887,0.422106963751752,
+household ES,"AGI >= 100k, high-SALT origins",any other state,2021,-0.329574242407849,0.383234740550179,
+household ES,"AGI >= 100k, high-SALT origins",to a no-income-tax state,2012,-0.512591401922111,0.255229223703634,
+household ES,"AGI >= 100k, high-SALT origins",to a no-income-tax state,2013,-0.196993589370214,0.294801162059809,
+household ES,"AGI >= 100k, high-SALT origins",to a no-income-tax state,2014,-0.0621754415658841,0.445183142271643,
+household ES,"AGI >= 100k, high-SALT origins",to a no-income-tax state,2015,-0.533619008529303,0.321992145314348,
+household ES,"AGI >= 100k, high-SALT origins",to a no-income-tax state,2016,-0.530427694886968,0.533843031905161,
+household ES,"AGI >= 100k, high-SALT origins",to a no-income-tax state,2018,-0.274164576009532,0.363345585753204,
+household ES,"AGI >= 100k, high-SALT origins",to a no-income-tax state,2019,-0.0203579831342482,0.368151246138568,
+household ES,"AGI >= 100k, high-SALT origins",to a no-income-tax state,2021,-0.725570753853071,0.420958567781338,
+household ES,"AGI >= 100k, high-SALT origins",to a high-SALT state,2012,-0.364209205914998,0.167811982498996,
+household ES,"AGI >= 100k, high-SALT origins",to a high-SALT state,2013,-0.298762987335727,0.16164625100776,
+household ES,"AGI >= 100k, high-SALT origins",to a high-SALT state,2014,-0.0951440740247141,0.146576116096439,
+household ES,"AGI >= 100k, high-SALT origins",to a high-SALT state,2015,-0.138618943658498,0.151112236979166,
+household ES,"AGI >= 100k, high-SALT origins",to a high-SALT state,2016,-0.14773414498572,0.122696224317458,
+household ES,"AGI >= 100k, high-SALT origins",to a high-SALT state,2018,-0.165143167533634,0.163684055989708,
+household ES,"AGI >= 100k, high-SALT origins",to a high-SALT state,2019,0.122796545042066,0.108827303754175,
+household ES,"AGI >= 100k, high-SALT origins",to a high-SALT state,2021,0.207064709217809,0.104323237315405,
+household DiD,all origins,any other state,,0.12793975966245,0.0308568655900211,"2018-19, pre 2015-17"
+household DiD,all origins,any other state,,0.252534957782999,0.0360545228396757,"2018-19, pre 2012-17"
+household DiD,all origins,any other state,,0.315482607222346,0.0721721562510682,"2021, pre 2015-17"
+household DiD,all origins,any other state,,0.236773402205762,0.0459678145361932,placebo 2016-17 vs 2013-15
+household DiD,all origins,to a no-income-tax state,,0.0514665931750841,0.0149227400163826,"2018-19, pre 2015-17"
+household DiD,all origins,to a no-income-tax state,,0.066534404877143,0.0142844967388803,"2018-19, pre 2012-17"
+household DiD,all origins,to a no-income-tax state,,-0.0266716011799288,0.0280461794017416,"2021, pre 2015-17"
+household DiD,all origins,to a no-income-tax state,,0.037910779109625,0.0139478531661758,placebo 2016-17 vs 2013-15
+household DiD,all origins,to a high-SALT state,,0.0364854615115271,0.0157634576562596,"2018-19, pre 2015-17"
+household DiD,all origins,to a high-SALT state,,0.0721996829026275,0.016478774309022,"2018-19, pre 2012-17"
+household DiD,all origins,to a high-SALT state,,0.124657449524719,0.0303182887573772,"2021, pre 2015-17"
+household DiD,all origins,to a high-SALT state,,0.0705291546909894,0.0178880195877911,placebo 2016-17 vs 2013-15
+household DiD,high-SALT origins,any other state,,0.0887916771482795,0.0526813023995961,"2018-19, pre 2015-17"
+household DiD,high-SALT origins,any other state,,0.163863176896708,0.0400124381590431,"2018-19, pre 2012-17"
+household DiD,high-SALT origins,any other state,,0.1608574634984,0.119903041559252,"2021, pre 2015-17"
+household DiD,high-SALT origins,any other state,,0.12602099840122,0.0539152956783565,placebo 2016-17 vs 2013-15
+household DiD,high-SALT origins,to a no-income-tax state,,0.0484538086697147,0.0272324484330681,"2018-19, pre 2015-17"
+household DiD,high-SALT origins,to a no-income-tax state,,0.0309377957579107,0.0238998474686492,"2018-19, pre 2012-17"
+household DiD,high-SALT origins,to a no-income-tax state,,-0.073204960001583,0.055097500384842,"2021, pre 2015-17"
+household DiD,high-SALT origins,to a no-income-tax state,,-0.00822523243590382,0.023935423160625,placebo 2016-17 vs 2013-15
+household DiD,high-SALT origins,to a high-SALT state,,0.0629329595136642,0.0247804396185999,"2018-19, pre 2015-17"
+household DiD,high-SALT origins,to a high-SALT state,,0.0974840028592779,0.0297299478084876,"2018-19, pre 2012-17"
+household DiD,high-SALT origins,to a high-SALT state,,0.173450517133988,0.0758665899927757,"2021, pre 2015-17"
+household DiD,high-SALT origins,to a high-SALT state,,0.0650709058957156,0.021654710769326,placebo 2016-17 vs 2013-15
+household DiD,other origins,any other state,,0.13841480635269,0.0386648007786381,"2018-19, pre 2015-17"
+household DiD,other origins,any other state,,0.288584540632047,0.0459171292643702,"2018-19, pre 2012-17"
+household DiD,other origins,any other state,,0.40163126838482,0.0761474506207788,"2021, pre 2015-17"
+household DiD,other origins,any other state,,0.291999965196286,0.0589912065678799,placebo 2016-17 vs 2013-15
+household DiD,other origins,to a no-income-tax state,,0.0498901665793661,0.0177716069738413,"2018-19, pre 2015-17"
+household DiD,other origins,to a no-income-tax state,,0.0819581798277859,0.0166729476445385,"2018-19, pre 2012-17"
+household DiD,other origins,to a no-income-tax state,,-0.000637261760135995,0.025758060451171,"2021, pre 2015-17"
+household DiD,other origins,to a no-income-tax state,,0.0612688746546736,0.0160951284093946,placebo 2016-17 vs 2013-15
+household DiD,other origins,to a high-SALT state,,0.0208874205487771,0.0204683021461462,"2018-19, pre 2015-17"
+household DiD,other origins,to a high-SALT state,,0.0570925851484289,0.0205160531684204,"2018-19, pre 2012-17"
+household DiD,other origins,to a high-SALT state,,0.0994895002870268,0.0249653485407695,"2021, pre 2015-17"
+household DiD,other origins,to a high-SALT state,,0.0726824394647718,0.0247621149334228,placebo 2016-17 vs 2013-15
+household DiD,AGI >= 100k,any other state,,0.198541962311239,0.132722233054792,"2018-19, pre 2015-17"
+household DiD,AGI >= 100k,any other state,,0.311212283749278,0.15514065688261,"2018-19, pre 2012-17"
+household DiD,AGI >= 100k,any other state,,0.615264438206292,0.189532216608129,"2021, pre 2015-17"
+household DiD,AGI >= 100k,any other state,,0.283581129774778,0.168128826762041,placebo 2016-17 vs 2013-15
+household DiD,AGI >= 100k,to a no-income-tax state,,0.187216786538947,0.0625124905049082,"2018-19, pre 2015-17"
+household DiD,AGI >= 100k,to a no-income-tax state,,0.190314357452081,0.068634021922072,"2018-19, pre 2012-17"
+household DiD,AGI >= 100k,to a no-income-tax state,,0.0683591162803452,0.127533214089494,"2021, pre 2015-17"
+household DiD,AGI >= 100k,to a no-income-tax state,,0.0694153184324056,0.0747675175003386,placebo 2016-17 vs 2013-15
+household DiD,AGI >= 100k,to a high-SALT state,,0.0655641597832757,0.0502103246498031,"2018-19, pre 2015-17"
+household DiD,AGI >= 100k,to a high-SALT state,,0.10269660426912,0.0525234646607225,"2018-19, pre 2012-17"
+household DiD,AGI >= 100k,to a high-SALT state,,0.264208101876203,0.0563329495080102,"2021, pre 2015-17"
+household DiD,AGI >= 100k,to a high-SALT state,,0.0621217580676633,0.0542746048392367,placebo 2016-17 vs 2013-15
+household DiD,"AGI >= 100k, high-SALT origins",any other state,,0.144828863711751,0.341573040279165,"2018-19, pre 2015-17"
+household DiD,"AGI >= 100k, high-SALT origins",any other state,,0.236832679556658,0.316014341109898,"2018-19, pre 2012-17"
+household DiD,"AGI >= 100k, high-SALT origins",any other state,,0.0146462695546494,0.26337007057012,"2021, pre 2015-17"
+household DiD,"AGI >= 100k, high-SALT origins",any other state,,-0.0156959727536687,0.157535845141521,placebo 2016-17 vs 2013-15
+household DiD,"AGI >= 100k, high-SALT origins",to a no-income-tax state,,0.206926360406426,0.163525327698189,"2018-19, pre 2015-17"
+household DiD,"AGI >= 100k, high-SALT origins",to a no-income-tax state,,0.160317932738429,0.125202364066723,"2018-19, pre 2012-17"
+household DiD,"AGI >= 100k, high-SALT origins",to a no-income-tax state,,-0.379639586057826,0.221409307712139,"2021, pre 2015-17"
+household DiD,"AGI >= 100k, high-SALT origins",to a no-income-tax state,,0.0145193036578928,0.0727634342984593,placebo 2016-17 vs 2013-15
+household DiD,"AGI >= 100k, high-SALT origins",to a high-SALT state,,0.0814165174337028,0.101477686738372,"2018-19, pre 2015-17"
+household DiD,"AGI >= 100k, high-SALT origins",to a high-SALT state,,0.145055976650446,0.109136580974109,"2018-19, pre 2012-17"
+household DiD,"AGI >= 100k, high-SALT origins",to a high-SALT state,,0.300287696002141,0.0910385081944827,"2021, pre 2015-17"
+household DiD,"AGI >= 100k, high-SALT origins",to a high-SALT state,,0.0985357799352031,0.130785812263387,placebo 2016-17 vs 2013-15
