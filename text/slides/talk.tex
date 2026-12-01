@@ -1,0 +1,397 @@
+% talk.tex -- SALT-cap talk (30 min, 15 slides). Build: latexmk -pdf talk.tex  (needs two passes; latexmk does that)
+% Style and rules: .claude/skills/beamer-slides (ptaxslides.sty is a copy of the skill's template; edit the skill, then recopy)
+% Storyline and headline rules: .claude/skills/talk-structure
+\documentclass[11pt,aspectratio=169]{beamer}
+\usepackage{ptaxslides}
+\usepackage[round]{natbib}
+\bibliographystyle{plainnat}
+
+% Speaker notes: keep exactly one of these three lines active.
+\setbeameroption{hide notes}
+%\setbeameroption{show only notes}
+%\setbeameroption{show notes on second screen=right}
+
+\title{Household mobility and local fiscal adjustment after the SALT cap}
+\author{Jakob Reinhardt}
+\institute{Yale University}
+\date{}
+
+\begin{document}
+
+\begin{frame}[plain,noframenumbering]
+  \titlepage
+\end{frame}
+
+% 1. Motivation + research question --------------------------------------------
+\begin{frame}{Motivation}
+  \setbeamercovered{transparent=20}
+  \begin{itemize}
+    \item<1-> The 2017 TCJA overhauled fiscal transfers between levels of government
+    \item<2-> In 2017 the federal government subsidized \cred{\$117bn}\fn{1} of state and local taxes; after the TCJA the subsidy fell to \cred{\$20bn}\fn{1}
+    \item<3-> The \cred{\$97bn} withdrawn exceeds all federal aid to public schools, the EITC or SNAP\fn{2}
+  \end{itemize}
+  \vspace{0.2em}
+  \onslide<4->{\begin{block}{How did households and local governments respond to the SALT cap?}
+    \begin{enumerate}
+      \item Did households move when their effective state income tax rate rose?
+      \item How did local jurisdictions adjust: tax rates, prices and rents, spending?
+    \end{enumerate}
+  \end{block}}
+  \source{\fn{1} JCT and Treasury FY2019 estimates (TPC 2018)\quad \fn{2} NCES, IRS, USDA}
+\end{frame}
+
+% 2. Preview of results ---------------------------------------------------------
+\begin{frame}{Preview of results}
+  \setbeamercovered{transparent=20}
+  \textbf{Household mobility}
+  \begin{itemize}
+    \item<1-> We estimate the elasticity of migration with respect to the net-of-tax rate based on SOI and ACS data
+    \item<2-> IRS return data: \cred{0.11} (95\% CI $0.06$ to $0.16$); ACS: 0.09 ($-0.04$ to $0.22$)
+  \end{itemize}
+  \vspace{0.6em}
+  \vspace{-2pt}\uncover<3->{\textbf{Local jurisdictions}}
+  \begin{itemize}
+    \item<3-> We instrument the tax competition a jurisdiction faces
+    \item<4-> Moderate effects on spending per pupil and assessed values
+  \end{itemize}
+\end{frame}
+
+% 3. Related literature ---------------------------------------------------------
+\begin{frame}{Related literature}
+  \setbeamercovered{transparent=20}
+  \textbf{Tax-induced migration within countries}
+  \begin{itemize}
+    \item<1-> Lehmann et al. (2014); Kleven et al. (2020); Akcigit et al. (2022); Diop and Green (2026); Drukker (2025); Young and Lurie (2025)
+    \item<2-> \cred{This paper:}
+    \begin{itemize}
+      \item Elasticity 0.11 ($0.06$ to $0.16$): consistent with Young and Lurie (2025)
+      \item Below Drukker (2025), Diop and Green (2026) and Akcigit et al. (2022)
+    \end{itemize}
+  \end{itemize}
+  \vspace{-0.5em}
+  \uncover<3->{\textbf{Fiscal federalism and the federal subsidy to local taxes}}
+  \begin{itemize}
+    \item<3-> Feldstein and Metcalf (1987); Wilson (1986); Albouy (2012); Fajgelbaum et al. (2019); Ruggieri (2024, 2025)
+    \item<4-> \cred{This paper:}
+    \begin{itemize}
+      \item A new instrument for competition between local jurisdictions
+      \item Spending decreased in jurisdictions exposed to high tax competition
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{transitionframe}Migration responses\end{transitionframe}
+
+% 4. Context: deductibility ------------------------------------------------------
+\begin{frame}{Context: itemizing deductions lowers the effective state and local tax rate}
+  \setbeamercovered{transparent=20}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.42\textwidth}
+      \begin{itemize}
+        \item<1-> Filers either take the standard deduction or itemize (SALT, mortgage interest, gifts)
+        \item<2-> A deducted dollar saves the marginal federal rate (MTR)
+        \item<3-> Effective rate on statutory $\tau$:
+        \[
+          \tau^{\text{eff}}_i = \bigl(1 - \mathds{1}[\text{item}_i]\cdot \cred{\text{MTR}_i}\bigr)\,\tau
+        \]
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.56\textwidth}
+      \only<-4>{\visible<4>{\includegraphics[width=\linewidth]{figures/eff_state_rate_1.pdf}}}%   invisible on steps 1-3 so the text does not move
+      \only<5->{\includegraphics[width=\linewidth]{figures/eff_state_rate.pdf}}%
+    \end{column}
+  \end{columns}
+  \source{IRS SOI Historic Table 2 and TAXSIM}
+\end{frame}
+
+% 6. Data ------------------------------------------------------------------------
+\begin{frame}{Data}
+  \begingroup\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{5pt}%
+  \begin{tabular}{@{}l l l l@{}}
+    \toprule
+    \textbf{Source} & \textbf{Unit} & \textbf{Years} & \textbf{Used for} \\
+    \midrule
+    SOI tax statistics & area $\times$ AGI bin & 2012--22 & itemizers, SALT deducted \\
+    SOI migration files & state, county pairs & 2011--22 & return flows \\
+    ACS microdata & household & 2012--21 & residence, moves, tax rates \\
+    Census F-33 & school district & 2012--23 & revenue, spending per pupil \\
+    CoreLogic tax, deeds & parcel & 2012--24 & bills, values, sales \\
+    Data Axle & address $\times$ year & 2012--22 & moves, turnover \\
+    \bottomrule
+  \end{tabular}\endgroup
+\end{frame}
+
+% 7. Migration: research design ----------------------------------------------------
+\begin{frame}[label=mig-design]{Migration responses: research design}
+  \setbeamercovered{transparent=20}
+  \begin{itemize}
+    \item<1-> Idea: leverage changes in effective tax rate differentials across states
+    \item<2-> For each state and income bin, effective rate = statutory state income tax minus value of federal deduction, over AGI
+    \item<3-> Exposure is the 2017--18 change in the net-of-tax rate, $T_s = \Delta \ln(1-\tau_s)$
+    \begin{itemize}
+      \item<4-> Not a simulated instrument
+    \end{itemize}
+    \item<5-> For origin $o$, destination $d$ and year $t$ we estimate
+    \[
+      y_{odt} = \sum_{k \neq 2017} \cred{\beta_k}\,\mathds{1}[t=k]\,\cblue{T_{od}} + X_{ot}'\varphi_o + X_{dt}'\varphi_d + \alpha_{od} + \lambda_t + \varepsilon_{odt}
+    \]
+    \item<6-> Migration choice: $y_{odt}$ = returns moving from $o$ to $d$ as a share of returns in $o$
+    \item<6-> Destination choice: $y_{odt} = \log (P_{odt}/P_{oot})$, log odds of moving to $d$ vs staying
+    \item<7-> $\cblue{T_{od}} = T_o - T_d$; SE clustered by pair, origin-year and destination-year
+  \end{itemize}
+  \appendixlink{acs-design}{Alternative ACS design}
+\end{frame}
+
+% 8. Migration: returns moving per 1,000 ---------------------------------------------
+\begin{frame}{Migration choice: share of returns moving}
+  \centering\only<1>{\includegraphics[width=\linewidth]{figures/migration_es_rates_1.pdf}}\only<2->{\includegraphics[width=\linewidth]{figures/migration_es_rates.pdf}}\par
+  \vspace{-0.3em}
+  \begin{itemize}
+    \item 2019, per destination: \cred{0.003} (SE 0.001) in returns, \cblue{0.001} (0.002) in the ACS
+  \end{itemize}
+\end{frame}
+
+% 9. Migration: log odds ------------------------------------------------------
+\begin{frame}[label=mig-es]{Destination choice: log odds of moving}
+  \centering\only<1>{\includegraphics[width=\linewidth]{figures/migration_es_1.pdf}}\only<2->{\includegraphics[width=\linewidth]{figures/migration_es.pdf}}\par
+  \vspace{-0.3em}
+  \begin{itemize}
+    \item Post-2017 elasticity: \cred{0.11} ($0.06$ to $0.16$) in returns, \cblue{0.09} ($-0.04$ to $0.22$) in the ACS
+  \end{itemize}
+  \appendixlink{acs-design}{Alternative ACS design}
+  \begin{tikzpicture}[remember picture,overlay]\node[anchor=south west,inner sep=0pt] at ([xshift=1.6em,yshift=0.55em]current page.south west) {\hyperlink{mig-agi}{\beamergotobutton{AGI of movers}}\ \hyperlink{mig-het}{\beamergotobutton{Heterogeneity}}\ \hyperlink{acs-mw-het}{\beamergotobutton{ACS heterogeneity}}};\end{tikzpicture}
+\end{frame}
+
+\begin{transitionframe}Local jurisdictions\end{transitionframe}
+
+% 5. Context: fiscal federalism ---------------------------------------------------
+\begin{frame}[label=ctx-fed]{Context: property taxes are the main source of revenue for most school districts}
+  \setbeamercovered{transparent=20}
+  \begin{itemize}
+    \item<1-> Property taxes raise about \cred{\$660bn} a year, 45\% of local governments' own revenue\fn{1}
+    \item<2-> Schools are the largest use of local funds: K-12 takes 39\% of local spending\fn{2}
+    \item<3-> In 2017 the federal deduction subsidized \$117bn of state and local taxes; the TCJA cut this to \$20bn\fn{3}
+    \item<4-> The policy world was divided over deductibility \hyperlink{headlines}{\beamergotobutton{Headlines}}
+    \begin{itemize}
+      \item<5-> Its benefits went to high-income itemizers, so the cap made local tax financing more progressive
+      \item<6-> It also subsidized school finance, which can itself be progressive
+    \end{itemize}
+  \end{itemize}
+  \source{\fn{1} Census 2023 (CRS RL32781)\quad \fn{2} Urban Institute, 2021\quad \fn{3} JCT and Treasury FY2019 estimates (TPC 2018)}
+\end{frame}
+
+% 13. Border IV: identification --------------------------------------------------
+\begin{frame}{Local geography of tax competition}
+  \IfFileExists{figures/chicago_map.pdf}{\centering\includegraphics[width=\linewidth]{figures/chicago_map.pdf}\par}{\centering\includegraphics[width=\linewidth,height=2.4in]{example-image-16x9}\par}
+  \source{School districts around Chicago: own median effective property tax rate minus the cheapest adjacent district's, sales 2017--19 (CoreLogic); dashed line = Chicago city limits}
+\end{frame}
+
+% 14. Border IV: instrument and balance -------------------------------------------
+\begin{frame}[label=iv-design]{Research design}
+  \setbeamercovered{transparent=20}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{0.40\textwidth}
+      \begin{itemize}
+        \item<1-> $Z_i$ = distance to the state line
+        \item<2-> Sample: rural areas within 50 miles of a state border
+        \item<3-> Balance of covariate $x_i$:
+        \[
+          x_i = \cred{\beta}\,Z_i + \varepsilon_i
+        \]
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.58\textwidth}
+      \visible<4->{\includegraphics[width=\linewidth]{figures/iv_balance.pdf}}
+    \end{column}
+  \end{columns}
+  \source{Low-tax side; rural = below 1,000 people per sq mi; standardised covariates, $Z_i$ per 10 mi closer; 95\% CI, SE by county}
+  \appendixlink{iv-map}{Map}
+\end{frame}
+
+\begin{frame}{Research design: outcomes}
+  \setbeamercovered{transparent=20}
+  \begin{itemize}
+    \item<1-> $G_i$: maximum difference in effective property tax rate within a 30-minute drive
+    \item<2-> For unit $i$, border pair $p(i)$ and year $t$, with $G_i$ instrumented by distance $Z_i$:
+    \[
+      y_{it} = \sum_{k \neq 2017} \cred{\beta_k}\,\mathds{1}[t=k]\,\cblue{G_i} + \alpha_i + \alpha_{p(i)t} + \varepsilon_{it}
+    \]
+    \item<3-> First stage: the gap falls by \cred{0.24 pp} per 10 miles from the line (SE 0.05)
+    \item<4-> School districts: spending, property tax, local and state revenue per pupil; enrolment
+    \item<4-> Tracts: sale prices, assessed values, tax bills, effective rates, sales, move-out rates, income, population
+    \item<5-> Exclusion restriction: outcomes are affected by distance only through tax competition
+  \end{itemize}
+  \source{2016 median effective rates; $\alpha_i$: district or tract effects; $\alpha_{p(i)t}$: border pair $\times$ year effects; SE clustered by county}
+\end{frame}
+
+% 15. Border IV: reduced form ------------------------------------------------------
+\begin{frame}[label=iv-spend]{Spending per pupil}
+  \centering\includegraphics[width=\linewidth]{figures/iv_district_es.pdf}\par
+  \vspace{-0.3em}
+  \begin{itemize}
+    \item Per pp of cross-border gap, 2023: \cred{$-3.6\%$} (95\% CI $-7.5$ to $0.4$)
+  \end{itemize}
+  \source{School districts, F-33 FY2012--23; 2SLS, gap $\times$ year instrumented by distance $\times$ year, relative to 2017; unit and pair $\times$ year FE; 95\% CI, SE by county}
+  \appendixlink{iv-av}{Other outcomes}
+\end{frame}
+
+\begin{frame}{School district outcomes after 2017}
+  \centering\includegraphics[width=\linewidth]{figures/iv_pooled_districts.pdf}\par
+  \source{2SLS, gap $\times$ post-2017 instrumented by distance $\times$ post-2017; unit and pair $\times$ year FE; 95\% CI, SE by county; pre-test: 2012--16 event-study coefficients jointly zero at 5\%}
+\end{frame}
+
+\begin{frame}{Household moving rates}
+  \centering\includegraphics[width=\linewidth]{figures/iv_es_move.pdf}\par
+  \vspace{-0.3em}
+  \begin{itemize}
+    \item Null results also for sale prices, assessed values, tax bills, effective rates, income and population
+  \end{itemize}
+  \source{Tracts, Data Axle household files 2013--21; 2SLS, gap $\times$ year instrumented by distance $\times$ year, relative to 2017; unit and pair $\times$ year FE; 95\% CI, SE by county}
+\end{frame}
+
+\begin{frame}{Next steps}
+  \setbeamercovered{transparent=20}
+  \begin{itemize}
+    \item<1-> Welfare evaluation: simple models share three parameters
+    \begin{itemize}
+      \item Change in the marginal subsidy, tax-price elasticity of local spending, net social value of local spending
+      \item I have not yet worked out how to convert my estimates
+    \end{itemize}
+    \item<2-> School district data: more granular data sources?
+  \end{itemize}
+\end{frame}
+
+\begin{transitionframe}Thank you\end{transitionframe}
+
+\appendix
+
+% B. Migration: AGI of movers and heterogeneity by dyad group ----------------------------
+\begin{frame}[label=mig-agi]{Where more returns leave, the movers are also richer}
+  \centering\includegraphics[width=\linewidth]{figures/migration_es_agi.pdf}\par
+  \vspace{-0.3em}
+  \begin{itemize}
+    \item Post-2017: AGI per out-migrating return \cred{$+2.7\%$} (0.9) per pp of the rate-change differential; placebo $+0.4\%$ (0.6)
+  \end{itemize}
+  \source{IRS SOI state dyads 2011--19; log AGI per out-migrating return on the origin-minus-destination change in the effective state rate $\times$ year; pair and year FE; 95\% CI, three-way clustered SE}
+  \backlink{mig-es}
+\end{frame}
+
+\begin{frame}[label=acs-mw-het]{ACS: the migration response by group}
+  \centering\includegraphics[height=0.78\textheight]{figures/acs_mw_heterogeneity.pdf}\par
+  \source{ACS household heads; log odds of out-migration on Post $\times$ rate-change differential, as a flow elasticity; pair and year FE, controls; 95\% CI, three-way clustered SE}
+  \backlink{mig-es}
+\end{frame}
+
+\begin{frame}[label=mig-het]{The migration elasticity by group of state pairs}
+  \begingroup\renewcommand{\arraystretch}{1.3}\setlength{\tabcolsep}{8pt}%
+  \begin{tabular}{@{}l c c@{}}
+    \toprule
+    \textbf{State pairs} & \textbf{Pair and year FE} & \textbf{With controls} \\
+    \midrule
+    All 2,450 pairs & 0.11 (0.06 to 0.16) & 0.09 (0.05 to 0.12) \\
+    Pairs with NY, CA, FL or TX & 0.05 (0.02 to 0.07) & 0.02 ($-0.00$ to 0.04) \\
+    All other pairs & 0.06 (0.02 to 0.11) & 0.06 (0.03 to 0.09) \\
+    \bottomrule
+  \end{tabular}\endgroup
+  \source{Per-year elasticity of the stock of returns to the net-of-tax rate, out-migration only; IRS SOI, 2018--19 against 2015--17; 95\% CI, three-way clustered SE}
+  \backlink{mig-es}
+\end{frame}
+
+% B0. Contemporary reactions ----------------------------------------------------------
+\begin{frame}[label=headlines]{Contemporary reactions to the SALT cap}
+  \centering\includegraphics[height=0.78\textheight]{figures/headline_collage.png}\par
+  \backlink{ctx-fed}
+\end{frame}
+
+% 9. ACS design: imputation -------------------------------------------------------
+\begin{frame}[label=acs-design]{Did high-SALT households migrate in response to the SALT cap?}
+  \setbeamercovered{transparent=20}
+  \begin{itemize}
+    \item<1-> The ACS has each household's income, property tax, mortgage interest and rent, but not whether it itemizes
+    \item<2-> A household itemizes if $1.70\times$ state income tax (TAXSIM) $+\,1.15\times$ property tax $+$ mortgage interest exceeds its standard deduction
+    \begin{itemize}
+      \item<3-> Multipliers fitted to the 2017 SOI itemizer share and deducted amounts
+    \end{itemize}
+    \item<4-> Exposure: the lost federal value of the household's SALT deduction, in \% of AGI
+    \[
+      \cblue{T_i} = 100\,\bigl[\text{MTR}^{17}_i\,\text{SALT}_i\,\mathds{1}[\text{item}^{17}_i] - \text{MTR}^{18}_i\,\min(\text{SALT}_i, 10\text{k})\,\mathds{1}[\text{item}^{18}_i]\bigr] / \text{AGI}_i
+    \]
+    \item<5-> $T_i > 0$ for a third of households, mean 0.75 pp; 5--6 pp above \$200k of AGI in the high-SALT states
+  \end{itemize}
+  \backlink{mig-es}
+\end{frame}
+
+% 10. ACS design: specifications ----------------------------------------------------
+\begin{frame}{Two outcomes: whether a household leaves its state, and where movers go}
+  \setbeamercovered{transparent=20}
+  \begin{itemize}
+    \item<1-> Out-migration, all household heads $i$ in origin state $o$ and year $t$:
+    \[
+      100\cdot\mathds{1}[\text{moved state}]_{it} = \sum_{k \neq 2017} \cred{\beta_k}\,\mathds{1}[t=k]\,\cblue{T_i} + \mu_{ot} + \varepsilon_{it}
+    \]
+    \item<1-> $\beta_k$: pp of move probability per pp of AGI lost
+    \item<2-> Destination choice, movers $i$, alternatives $d$, $\Delta\tau_d$ = $d$'s 2017--18 rate change
+    \[
+      100\cdot\mathds{1}[\text{chose } d]_{id} = \gamma\,\cblue{T_i}\,\Delta\tau_d + \cred{\delta}\,\text{Post}_t\,\cblue{T_i}\,\Delta\tau_d + \alpha_i + \alpha_{dt} + \varepsilon_{id}
+    \]
+    \item<3-> Household weights; SE clustered by origin-year and destination-year
+  \end{itemize}
+\end{frame}
+
+% 11. ACS results: out-migration ----------------------------------------------------
+\begin{frame}[label=acs-move]{Exposed households were no more likely to leave their state after 2017}
+  \IfFileExists{figures/acs_es_move.pdf}{\centering\includegraphics[width=\linewidth]{figures/acs_es_move.pdf}\par}{\centering\includegraphics[width=\linewidth,height=2in]{example-image-16x9}\par}
+  \vspace{-0.3em}
+  \begin{itemize}
+    \item Post-2017: \cred{0.00} pp per pp of AGI lost (SE 0.09)
+  \end{itemize}
+  \source{\parbox{0.7\paperwidth}{ACS household heads 2012--2019, 2021; origin $\times$ year FE; 95\% CI, clustered by origin-year and destination-year}}
+  \appendixlink{acs-het}{Heterogeneity}
+\end{frame}
+
+% 12. ACS results: destination ------------------------------------------------------
+\begin{frame}{Exposed movers did not shift towards lower-tax destinations after 2017}
+  \IfFileExists{figures/acs_es_destination.pdf}{\centering\includegraphics[width=\linewidth]{figures/acs_es_destination.pdf}\par}{\centering\includegraphics[width=\linewidth,height=2in]{example-image-16x9}\par}
+  \vspace{-0.3em}
+  \begin{itemize}
+    \item Post-2017: \cred{$-0.02$} (SE 0.16) per pp of AGI lost $\times$ pp of destination rate change; $+0.03$ (0.18) towards no-income-tax states
+  \end{itemize}
+  \source{ACS household heads 2012--2019, 2021; origin $\times$ year FE; 95\% CI, clustered by origin-year and destination-year}
+\end{frame}
+
+
+% B1. Heterogeneity of the move response ---------------------------------------------
+\begin{frame}[label=acs-het]{The null holds in every subsample}
+  \IfFileExists{figures/acs_heterogeneity.pdf}{\centering\includegraphics[width=\linewidth]{figures/acs_heterogeneity.pdf}\par}{\centering\includegraphics[width=\linewidth,height=2.4in]{example-image-16x9}\par}
+  \source{Per-year stock elasticity $0.8\,\beta$ from $T_i \times$ Post, 2018--19 vs 2015--17, by subsample; origin $\times$ year FE; AGI $<$ 50k omitted}
+  \backlink{acs-move}
+\end{frame}
+
+% B2-B4. Other outcomes under the continuous instrument -----------------------------
+\begin{frame}[label=iv-av]{Assessed values per parcel do not respond to the cross-border gap}
+  \centering\includegraphics[width=\linewidth]{figures/iv_es_av.pdf}\par
+  \vspace{-0.3em}
+  \begin{itemize}
+    \item Per pp of cross-border gap, 2024: $-2.8\%$ (95\% CI $-11.1$ to $5.5$)
+  \end{itemize}
+  \source{Tracts, CoreLogic tax rolls 2012--24; 2SLS, gap $\times$ year instrumented by distance $\times$ year, relative to 2017; unit and pair $\times$ year FE; 95\% CI, SE by county}
+  \backlink{iv-spend}
+\end{frame}
+
+\begin{frame}{Property tax per pupil does not respond to the cross-border gap}
+  \centering\includegraphics[width=\linewidth]{figures/iv_es_ptpp.pdf}\par
+  \vspace{-0.3em}
+  \begin{itemize}
+    \item Per pp of cross-border gap, 2023: $-6.1\%$ (95\% CI $-13.9$ to $1.8$)
+  \end{itemize}
+  \source{School districts, F-33 FY2012--23; 2SLS, gap $\times$ year instrumented by distance $\times$ year, relative to 2017; unit and pair $\times$ year FE; 95\% CI, SE by county}
+  \backlink{iv-spend}
+\end{frame}
+
+\begin{frame}[label=iv-map]{School districts below 1,000 people per square mile}
+  \centering\includegraphics[height=0.74\textheight,trim={0 0 0 32bp},clip]{figures/rural_district_map_1000.png}\par
+  \source{8,545 districts below the cutoff; border sample (half the population within 50 mi of a state line): 1,199 low-tax-side (blue) and 1,624 high-tax-side (red) districts}
+  \backlink{iv-design}
+\end{frame}
+
+\end{document}

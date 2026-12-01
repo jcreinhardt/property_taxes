@@ -18,19 +18,20 @@ few, consistent, colour-blind-safe colours; type large enough for the back row, 
 3. Build with `latexmk -pdf deck.tex` (pdfLaTeX) or `latexmk -lualatex deck.tex`; both work. Two passes are needed
    for `\source`, the link buttons and table highlights; latexmk does that. Build files (`.aux .nav .snm .toc .out
    .fls .fdb_latexmk`) are not covered by `.gitignore`; build in a scratch folder or delete them before committing.
-4. The style loads Fira Sans Book with SemiBold for bold, maths in Fira through `mathastext` (so table digits and
-   equations match the text), `booktabs`, `dcolumn` (column type `d`), TikZ, `appendixnumberbeamer`, `pgfpages`.
+4. The style loads the `metropolis` theme (progress bar under the frame title, filled blocks; decision of 2026-11-09)
+   with the project palette, Fira Sans Book with SemiBold for bold, maths in Fira through `mathastext` (so table digits
+   and equations match the text), `booktabs`, `dcolumn` (column type `d`), TikZ, `appendixnumberbeamer`, `pgfpages`.
 
 What the style does, and why:
 
 | Setting | Choice | Source |
 |---------|--------|--------|
 | Canvas | 16:9, 160 x 90 mm, 11pt | Goldsmith-Pinkham, Alley templates |
-| Frame title | left-aligned, `\large` SemiBold, wraps to two lines, no bar | Alley, Doumont: headline top-left; Doumont, Tufte: no chrome |
-| Footline | frame number only, small grey, bottom right | GP, metropolis; questions cite slide numbers |
-| Logos, navigation symbols, progress bar | none | Doumont, Alley, Tufte |
+| Frame title | metropolis title bar, SemiBold (not Light), wraps to two lines | Alley, Doumont: headline top-left; metropolis manual |
+| Footline | frame number only, small, bottom right | GP, metropolis; questions cite slide numbers |
+| Logos, navigation symbols | none; the metropolis progress bar (red) stays under the title | Doumont, Alley, Tufte accept no chrome; the bar is the one exception, chosen 2026-11-09 |
 | Typeface | Fira Sans Book, not Light | metropolis manual: Light is too thin for projectors |
-| Colours | blue `ptaxblue` #2166AC, red `ptaxred` #B2182B, grey #8C8C8C, reserve green #1B7837 | same as `code/R/theme.R`; ColorBrewer RdBu is colour-blind safe |
+| Colours | blue `ptaxblue` #2166AC, red `ptaxred` #B2182B (also `\alert` and the progress bar), grey #8C8C8C, reserve green #1B7837 | same as `code/R/theme.R`; ColorBrewer RdBu is colour-blind safe |
 | Lists | en-dash markers; `wideitemize` adds 10pt between items | GP: spacing so less fits |
 | Background | white | matches the white figure backgrounds the R code saves |
 
@@ -40,12 +41,17 @@ Every frame is **headline + one piece of evidence + optional source line**.
 
 - **Headline.** The claim as a full sentence, at most two lines, about 12 words (Doumont), sentence case, no full
   stop needed. "Out-migration from exposed counties rose 0.3 pp after 2017", not "Migration results". Section
-  breaks and the title page are the only frames without a claim.
+  breaks and the title page are the only frames without a claim. On the opening slide the claim must be one the
+  audience can evaluate from common knowledge alone, since nothing has been built yet: state the starting fact
+  there and let the body build to the conclusion (`talk-structure`, common-knowledge rule).
 - **Evidence.** One figure, one equation, one short table, or one diagram. A second piece means a second slide.
   Two to four short items if there must be text, each at most two lines, with no nested sub-bullets (Alley,
   Tufte). Never more than about 40 words of body text.
+- **One sentence per bullet.** A bullet is one statement; a second sentence (or a second clause after a full stop
+  or semicolon that could stand alone) is a second bullet or goes to the speaker notes. Rule added 2026-11-09.
 - **Source line.** `\source{...}` bottom left, for data source, sample, weights and clustering. This replaces
-  footnote hacks and keeps notes off the figure.
+  footnote hacks and keeps notes off the figure. For several sources on one slide, mark the numbers with `\fn{1}`,
+  `\fn{2}` and write `\source{\fn{1} ... \quad \fn{2} ...}` as one row.
 - **Never shrink to fit.** No `\small`, `\footnotesize`, `\resizebox` on text or `[shrink]` to rescue a full frame.
   Split it, or move the detail to a backup slide and link to it (Goldsmith-Pinkham).
 
@@ -82,12 +88,14 @@ the size they will be shown, so that 11pt in R is 11pt on the slide:
 
 | Slot on the slide | ggsave width x height (in) |
 |-------------------|----------------------------|
-| `\slidefig` full width under a two-line headline | 5.8 x 2.5 |
-| full width under a one-line headline | 5.8 x 2.8 |
-| left column of the figure + text layout (0.58) | 3.4 x 2.5 |
-| two figures side by side | 2.8 x 2.4 each |
+| `\slidefig` full width under a two-line headline | 5.8 x 2.2 |
+| full width under a one-line headline | 5.8 x 2.4 |
+| full width with one bullet line below it | 5.8 x 2.0 |
+| left column of the figure + text layout (0.58) | 3.4 x 2.2 |
+| two figures side by side | 2.8 x 2.2 each |
 
-(Measured on the house style: text width 420 pt = 5.84 in, `\slidefig` height 179 pt = 2.49 in.)
+(Measured on the metropolis house style, 2026-11-09: text width 420 pt = 5.84 in; `\textheight` under a two-line title
+225 pt, so `\slidefig` at 0.70 of it is 157 pt = 2.18 in. The earlier restyled-default-theme numbers were 2.5 and 2.8.)
 
 ```r
 source("code/R/paths.R")                       # loads theme_ptax(), COL_SIDE, COL_PERIOD
@@ -156,8 +164,10 @@ Skim, and set notes.pdf as the synchronised notes document (View, Presentation o
 Before sending or presenting a deck, check every frame:
 
 1. The titles alone, read in order, tell the talk (`talk-structure`).
-2. Each title is a sentence of at most two lines.
-3. One piece of evidence per slide; at most four text items, none longer than two lines; no nested bullets.
+2. Each title is a sentence of at most two lines; the first title rests on common knowledge only, and every
+   bullet on every slide rests on common knowledge, on something said earlier, or follows a marked break.
+3. One piece of evidence per slide; at most four text items, none longer than two lines or one sentence; no
+   nested bullets.
 4. No `\small`, `\footnotesize` or `[shrink]` on body text; no frame overflows (`Overfull \vbox` in the log).
 5. Every figure was exported at slide size and its smallest text is readable at 50% zoom of the PDF.
 6. Red and blue mean the same thing in figures and text throughout.
@@ -166,15 +176,14 @@ Before sending or presenting a deck, check every frame:
 9. Source line on every figure or table built from data, with sample, weights, clustering.
 10. No "Thank you" or "Questions?" slide; the last main slide is the bottom line.
 
-## Migrating `text/presentation.tex` (metropolis) to the house style
+## Migrating `text/presentation.tex` to the house style
 
-The current deck uses `\usetheme[progressbar=frametitle]{metropolis}` at 10pt (`references/current-template.md`).
-To move it:
+The current deck uses `\usetheme[progressbar=frametitle]{metropolis}` at 10pt (`references/current-template.md`),
+so the theme stays; the style adds the palette, fonts and helpers. To move it:
 
-1. Class options `11pt,aspectratio=169`; replace `\usetheme{...}` and the colour definitions with
+1. Class options `11pt,aspectratio=169`; replace `\usetheme{...}`, `\metroset{...}` and the colour definitions with
    `\usepackage{ptaxslides}`; keep `natbib`.
-2. Delete `\metroset{...}`; turn `alertblock` model boxes into a plain display equation with `\cred{}` on the
-   coefficient.
+2. Turn `alertblock` model boxes into a plain display equation with `\cred{}` on the coefficient.
 3. Replace `figure` environments and `\footnotetext` source hacks with `\slidefig{}` and `\source{}`; re-export the
    figures at slide size (table above).
 4. Rewrite noun-phrase titles ("Results", "Corelogic Data") as claims; split full-text frames.
@@ -182,13 +191,19 @@ To move it:
 
 ## Known quirks
 
-- Plain frames (title page, section breaks) can log `Overfull \vbox (about 5pt too high)` when the deck also has
-  TikZ overlays. It does not change the output (checked pixel by pixel); ignore it on plain frames only.
+- The metropolis title page logs `Overfull \vbox (about 16pt too high)` and plain section frames about 5pt when the
+  deck also has TikZ overlays. It does not change the output (checked pixel by pixel); ignore it on plain frames only.
+- Metropolis's title bar costs one text line against the restyled default theme (225 pt vs 242 pt under a two-line
+  title): a text slide holds four two-line bullets plus a two-line block, not five.
 - `mathastext` sets maths letters in Fira italic. For Computer Modern maths instead, replace the `mathastext` line
   in the style with `\usefonttheme[onlymath]{serif}`; table digits in `d` columns then become serif too.
 - `\source`, `\appendixlink`, `\backlink` and `\highlightcells` use `remember picture`: they are misplaced after
-  a single compile pass and correct after the second.
+  a single compile pass and correct after the second. `\source`, `\appendixlink` and `\backlink` are set in zero-height boxes (2026-11-09), so they cost
+  no text line; call them after the frame's content.
 - `\highlightcells` marker names must be unique within a frame.
+- Never start a frame's body with a brace group (`{\renewcommand... \begin{tabular}...}`): beamer reads a `{...}` right
+  after `\begin{frame}{title}` as the frame subtitle and metropolis drops it, so the content vanishes without an error.
+  Use `\begingroup ... \endgroup`.
 
 ## References
 

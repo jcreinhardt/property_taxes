@@ -8,9 +8,10 @@ description: How to structure an academic economics talk (seminar, job talk, con
 A talk is not the paper read aloud. The paper documents; the talk gives a smart non-expert one
 idea, enough evidence to believe it, and the wish to read the paper. Ten guides for economists
 and scientists agree on this almost unanimously (`references/_overlap.md`); where they disagree
-this skill takes a position and says so.
+this skill takes a position and says so. Rule 5 and its section are this project's own addition
+(2026-11-06), not from the sources.
 
-## The five rules everyone agrees on
+## The six rules
 
 1. **Cut.** Present a few things well. A 30-minute talk is not a 90-minute talk given three
    times faster (Shapiro). Leave documentation to the paper.
@@ -22,7 +23,10 @@ this skill takes a position and says so.
    the consumption CAPM on new data" (Shapiro). Write that sentence before anything else.
 4. **Sparse slides, never read.** Slides support the voice; they are not notes. Everything on
    a slide gets talked about; nothing talked about at length is missing from it.
-5. **No literature review.** The value added goes on the "this paper" slide in one or two
+5. **Build on common knowledge only.** The first sentence assumes what everyone in the room
+   knows; each later one rests on common knowledge or on something the talk already said; between
+   consecutive statements there is a logical link or one of a few marked breaks (section below).
+6. **No literature review.** The value added goes on the "this paper" slide in one or two
    lines against the two or three closest papers. A slide of citations is "dull to read,
    worse to hear" (Bellemare).
 
@@ -94,6 +98,26 @@ Procedure for a new deck or a restructuring:
 4. Only then write frames (`beamer-slides` skill).
 5. Rehearse aloud, timed, in front of someone who does not know the paper. Rehearsal is editing:
    the slides that get narrated badly are the ones to cut.
+
+## Start from common knowledge; every sentence follows from the one before
+
+A slide, and the talk as a whole, is a chain. The first statement may assume only what the whole
+room knows before the talk starts (for a mixed economics audience: how taxes and governments are
+organised at the level of a newspaper, not the institutional detail of the setting). Every later
+statement must be either obvious from that common knowledge or derived from facts the talk has
+already introduced. A headline that presumes the chain ("the reform cut a $100bn subsidy") before the
+chain has been built is a claim the audience cannot yet evaluate; put the starting fact there
+instead, and let the body build up to the claim.
+
+Between any two consecutive bullets, and any two consecutive slides, there is either a logical link
+(the second uses the first: mechanism, then its size, then what the reform did to it) or a thematic
+break. Breaks are allowed but few: one at each block boundary of the order above, marked by a
+section frame or a spoken transition, never inside a slide. A bullet that needs neither the bullet
+before it nor a break is in the wrong place or on the wrong slide.
+
+Test for a draft: read each bullet and ask "what on this slide, or earlier, does this rest on?"
+If the answer is "the audience knows this already", it must be genuinely common knowledge; if it is
+"nothing", the bullet needs a predecessor or a break; if it is "a later slide", reorder.
 
 ## Decisions on the points where the guides disagree
 

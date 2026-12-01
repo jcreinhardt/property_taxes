@@ -1,0 +1,65 @@
+2SLS of 13's design: G = highest 2016 school-district median effective rate among districts with a tract within 30 min by car, any state, - own district's, 0 if none (pp), instrumented by distance / 10 mi.
+Rural pairs, low-tax side, within 50 mi: 5742 tracts, 42 pairs, G defined for 5413. Unit FE + pair x year FE, SE by county, 2017 = 0.
+
+G (pp), tracts:
+   10%    25%    50%    75%    90% 
+-0.117  0.000  0.157  0.530  1.516 
+G by distance to the line (with_other = tracts reaching >= 1 other district with a rate within 30 min):
+Key: <dist>
+      dist tracts with_other sh_G_pos sh_G_nonzero mean_G mean_n_dist
+    <fctr>  <int>      <int>    <num>        <num>  <num>       <num>
+1:   [0,5]   1141       1059    0.846        0.928  0.750         6.1
+2:  (5,10]    709        554    0.598        0.781  0.498         4.2
+3: (10,20]   1218        961    0.563        0.789  0.157         3.6
+4: (20,30]    895        660    0.556        0.737  0.207         5.7
+5: (30,50]   1450       1246    0.654        0.859  0.556         9.5
+share of tracts with G > 0: 0.651 | G != 0: 0.828 | own district without a rate: 329 | no reachable tract: 0
+correlation with the cross-state tract gap of GAP=xabs: 0.668 (N = 5358); within pair (both demeaned by pair): 0.623
+
+First stage, cross-section (tracts): G on distance / 10 mi | pair FE: -0.1088 (SE 0.0342, t -3.2, F 10.1), N = 5413
+First stage, districts (population-weighted G and distance): -0.1090 (SE 0.0523, t -2.1), N = 847 (SE by pair)
+First stage, counties (population-weighted G and distance): -0.0511 (SE 0.0168, t -3.0), N = 310 (SE by pair)
+
+2SLS: mean of beta_t over 2013-16 and 2018+, per pp of G (RMS SE), significant years, own-instrument first-stage F over years (min, median):
+     unit                                                         outcome
+   county            log expenditure, all local govts (CoG, census years)
+   county log property tax, all local govts in county (CoG, census years)
+   county              log property tax, school districts in county (CoG)
+   county              log total tax, all local govts (CoG, census years)
+   county                 log total tax, school districts in county (CoG)
+ district                  log current spending per pupil (F-33 district)
+ district                                   log enrolment (F-33 district)
+ district                     log local revenue per pupil (F-33 district)
+ district                      log property tax per pupil (F-33 district)
+ district                     log state revenue per pupil (F-33 district)
+    tract                               effective tax rate, % (CoreLogic)
+    tract                       log assessed value per parcel (CoreLogic)
+    tract                                 log median HH income (ACS 5-yr)
+    tract                                log median home value (ACS 5-yr)
+    tract                               log median sale price (CoreLogic)
+    tract                                       log population (ACS 5-yr)
+    tract                             log tax bill per parcel (CoreLogic)
+    tract                                 move-out rate, %/yr (Data Axle)
+    tract                                          owner share (ACS 5-yr)
+    tract                               sales per 100 parcels (CoreLogic)
+     pre    post se_post sig_pre sig_post F_own_min F_own_med     n
+     NaN -0.3344  0.2010       0        0   15.1644   15.1644   930
+     NaN -0.0266  0.1638       0        0   15.1644   15.1644   930
+  0.3217  0.0504  0.1780       0        0   13.4873   13.7610  2953
+     NaN -0.0703  0.1826       0        0   15.1644   15.1644   930
+  0.2508  0.0461  0.1632       0        0   13.8827   14.2230  2976
+ -0.0052 -0.0286  0.0295       0        0    6.8730    6.9327  9700
+  0.0105  0.0223  0.0276       0        0    6.8730    6.9327  9700
+  0.0098 -0.0982  0.1129       0        0    6.8730    6.9327  9700
+  0.0946 -0.0460  0.0687       0        0    4.1620    4.1856  7683
+  0.0294  0.0158  0.0366       0        0    6.8730    6.9327  9700
+ -0.0819  0.0883  0.1637       0        0    5.7419   10.3607 62215
+  0.2417 -0.0385  0.0710       0        0    5.5496   10.5558 62457
+  0.0026 -0.0188  0.0231       0        0   10.1110   10.1487 59434
+  0.0168 -0.0176  0.0269       0        0   10.2394   10.3834 59160
+ -0.0178 -0.0673  0.0774       0        0    5.7264   10.4270 62408
+  0.0099 -0.0041  0.0181       0        0   10.0915   10.0931 59537
+  0.0036  0.0166  0.0541       0        0    5.8037   10.3056 62799
+ -0.5005  0.0813  0.4176       0        0   10.4761   10.5047 47637
+ -0.0053 -0.0016  0.0068       0        0   10.0958   10.1063 59520
+ -0.4317 -0.2585  0.5026       0        0    5.7264   10.4270 62408
