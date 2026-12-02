@@ -1,0 +1,115 @@
+Balance of the both-sides border instrument. Z = signed distance / 10 mi (low side negative, high side positive), high = high-tax side.
+ Covariates in SD units (SD over the low side, all pairs, within 50 mi); SE by county.
+
+(A) x = b Z, no FE, density < 1,000 per sq mi within 50 mi: both sides 10478 tracts (low 4842, high 5636), 68 pairs
+Key: <var>
+                        var              both sides           low side only
+                     <char>                  <char>                  <char>
+               district SES -0.002 [-0.023, +0.019] +0.011 [-0.048, +0.069]
+       district test scores -0.007 [-0.027, +0.013] +0.024 [-0.033, +0.080]
+         effective tax rate +0.090 [+0.067, +0.112] +0.031 [-0.025, +0.087]
+             household size +0.005 [-0.007, +0.017] +0.004 [-0.025, +0.034]
+             itemiser share -0.002 [-0.023, +0.020] +0.036 [-0.026, +0.098]
+       log median HH income -0.001 [-0.018, +0.016] +0.028 [-0.024, +0.079]
+     log population density -0.003 [-0.012, +0.005] +0.005 [-0.017, +0.028]
+                 median age -0.000 [-0.015, +0.014] +0.032 [-0.005, +0.068]
+          median year built -0.005 [-0.018, +0.007] -0.029 [-0.061, +0.003]
+                owner share -0.009 [-0.017, -0.001] +0.007 [-0.012, +0.027]
+         share AGI >= $100k -0.004 [-0.023, +0.015] +0.030 [-0.029, +0.089]
+                  share BA+ -0.013 [-0.029, +0.004] +0.004 [-0.048, +0.056]
+ share of HHs with children +0.001 [-0.012, +0.014] -0.020 [-0.054, +0.015]
+             share under 18 -0.001 [-0.013, +0.010] -0.028 [-0.059, +0.004]
+                share white -0.005 [-0.017, +0.006] +0.017 [-0.011, +0.046]
+
+(B) x = b1 Z + b2 high + b3 Z x high (+ pair FE): number of the 14 controls with joint p < .05 (all three terms; slopes Z and Z x high only); districts = F-33 districts with >= 50% of their population in the sample
+ dens  mx tracts pairs districts share_f33 sig_all_none sig_all_pair
+  500  25   4712    68      1385     10.0%            3            6
+  500  50   7460    68      2216     16.0%            5            1
+  500 100  10053    68      3100     22.4%            9            3
+  500 200  10978    68      3364     24.3%            6            3
+ 1000  25   6628    68      1756     12.7%            2            8
+ 1000  50  10478    68      2825     20.4%            1            2
+ 1000 100  14061    68      3891     28.1%           11            3
+ 1000 200  15462    68      4217     30.4%            6            3
+ 2000  25   9415    69      2169     15.7%            7           11
+ 2000  50  14830    69      3435     24.8%            1            3
+ 2000 100  20005    69      4691     33.9%           11            3
+ 2000 200  22143    69      5086     36.7%            6            4
+ 5000  25  15197    70      2773     20.0%            8           11
+ 5000  50  23628    70      4280     30.9%            2            5
+ 5000 100  32685    70      5794     41.8%           11            6
+ 5000 200  37078    70      6326     45.7%            7            7
+ sig_slopes_none sig_slopes_pair
+               5               8
+               5               0
+              10               1
+               9               2
+               2               8
+               1               2
+              11               2
+               6               3
+               9              11
+               2               3
+              10               3
+               6               3
+               8              11
+               1               4
+              11               2
+               5               3
+
+(B) density < 2,000, within 50 mi, no FE: coefficients and joint F of all three terms
+                   variable      Z   high     Zh F_all p_all
+                     <char>  <num>  <num>  <num> <num> <num>
+         effective tax rate  0.016  0.685 -0.069  22.2 0.000
+       log median HH income  0.032  0.022 -0.057   0.9 0.423
+         share AGI >= $100k  0.026  0.050 -0.064   1.0 0.391
+             itemiser share  0.026  0.070 -0.066   1.0 0.405
+                 median age  0.024  0.044 -0.063   2.1 0.098
+             household size  0.018 -0.003 -0.013   1.3 0.270
+             share under 18 -0.019  0.002  0.035   1.0 0.413
+ share of HHs with children -0.009  0.023  0.019   0.3 0.795
+                owner share  0.014 -0.039 -0.023   1.0 0.415
+                  share BA+ -0.009  0.046 -0.015   0.7 0.569
+                share white  0.022 -0.094 -0.023   1.3 0.268
+          median year built -0.038 -0.008  0.079   3.2 0.022
+     log population density  0.006  0.026 -0.021   0.5 0.685
+       district test scores  0.015 -0.031 -0.022   0.1 0.946
+               district SES  0.004  0.004  0.000   0.0 0.988
+
+(B) density < 1,000, within 25 mi, no FE: coefficients and joint F of all three terms
+                   variable      Z   high     Zh F_all p_all
+                     <char>  <num>  <num>  <num> <num> <num>
+         effective tax rate  0.066  0.560 -0.089  16.1 0.000
+       log median HH income -0.016 -0.077  0.107   1.3 0.270
+         share AGI >= $100k -0.017 -0.046  0.086   0.6 0.644
+             itemiser share -0.012 -0.074  0.097   0.8 0.507
+                 median age  0.035  0.039 -0.086   1.1 0.349
+             household size -0.045 -0.045  0.123   3.2 0.023
+             share under 18 -0.040 -0.010  0.086   1.5 0.211
+ share of HHs with children -0.048  0.002  0.109   2.1 0.103
+                owner share -0.018 -0.059  0.052   1.6 0.182
+                  share BA+ -0.010 -0.078  0.080   0.8 0.468
+                share white -0.003 -0.031  0.004   0.3 0.818
+          median year built -0.074 -0.049  0.165   5.5 0.001
+     log population density  0.025 -0.015 -0.033   0.4 0.729
+       district test scores -0.055 -0.060  0.129   1.2 0.325
+               district SES -0.061 -0.064  0.165   1.6 0.190
+
+(B) density < 1,000, within 50 mi, no FE: coefficients and joint F of all three terms
+                   variable      Z   high     Zh F_all p_all
+                     <char>  <num>  <num>  <num> <num> <num>
+         effective tax rate  0.031  0.627 -0.088  24.5 0.000
+       log median HH income  0.028  0.024 -0.063   1.4 0.237
+         share AGI >= $100k  0.030  0.038 -0.077   1.9 0.133
+             itemiser share  0.036  0.021 -0.079   1.4 0.233
+                 median age  0.032  0.051 -0.078   3.4 0.017
+             household size  0.004 -0.030  0.011   0.5 0.714
+             share under 18 -0.028 -0.003  0.051   1.9 0.123
+ share of HHs with children -0.020  0.015  0.035   0.7 0.557
+                owner share  0.007 -0.028 -0.022   2.2 0.086
+                  share BA+  0.004  0.029 -0.042   2.2 0.087
+                share white  0.017 -0.020 -0.037   1.5 0.222
+          median year built -0.029 -0.022  0.053   2.2 0.085
+     log population density  0.005  0.010 -0.020   0.8 0.467
+       district test scores  0.024 -0.022 -0.052   0.9 0.437
+               district SES  0.011 -0.008 -0.022   0.1 0.947

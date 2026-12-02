@@ -1,0 +1,49 @@
+year,b,se,spec,cut
+2012,-0.0353810247315038,0.149176835667557,Post x (DR_o - DR_d) | mover + destination,all movers
+2013,-0.134663633132652,0.15856940390299,Post x (DR_o - DR_d) | mover + destination,all movers
+2014,0.0613734907126811,0.135525626801459,Post x (DR_o - DR_d) | mover + destination,all movers
+2015,0.0229046243032835,0.14686076274842,Post x (DR_o - DR_d) | mover + destination,all movers
+2016,0.0744344636267705,0.151519589872502,Post x (DR_o - DR_d) | mover + destination,all movers
+2018,0.132039947682663,0.145584261516754,Post x (DR_o - DR_d) | mover + destination,all movers
+2019,0.11662939898684,0.170605161978499,Post x (DR_o - DR_d) | mover + destination,all movers
+2021,0.280096193787714,0.21512377699203,Post x (DR_o - DR_d) | mover + destination,all movers
+2012,-0.328829863485201,0.327430445165818,T x DR_d x year | mover + destination x year,all movers
+2013,-0.0403210172841435,0.323222288504478,T x DR_d x year | mover + destination x year,all movers
+2014,-0.0580444678804355,0.311746189805313,T x DR_d x year | mover + destination x year,all movers
+2015,-0.0503678143894542,0.323128096570218,T x DR_d x year | mover + destination x year,all movers
+2016,-0.309971441258472,0.30165330022895,T x DR_d x year | mover + destination x year,all movers
+2018,-0.278926427936711,0.338788862918922,T x DR_d x year | mover + destination x year,all movers
+2019,-0.0372571187874655,0.345095549523887,T x DR_d x year | mover + destination x year,all movers
+2021,-0.172281662227019,0.289956732033713,T x DR_d x year | mover + destination x year,all movers
+2012,0.00435685559467033,0.28718385802697,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI above median
+2013,-0.103039894965803,0.292932318745763,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI above median
+2014,0.105963197165988,0.238047085043087,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI above median
+2015,0.0443519742651897,0.252507723873655,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI above median
+2016,0.0932543000935565,0.269594331573076,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI above median
+2018,0.0880480253229005,0.281784337726766,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI above median
+2019,0.0706215435505997,0.322633263472115,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI above median
+2021,0.345417516776091,0.325213160748135,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI above median
+2012,-0.476826441807395,0.337103366202917,T x DR_d x year | mover + destination x year,origin SALT/AGI above median
+2013,-0.0808487918188741,0.302503542142344,T x DR_d x year | mover + destination x year,origin SALT/AGI above median
+2014,-0.0647470686755174,0.279060707985051,T x DR_d x year | mover + destination x year,origin SALT/AGI above median
+2015,-0.192626648215093,0.278672484654707,T x DR_d x year | mover + destination x year,origin SALT/AGI above median
+2016,-0.431822457065066,0.267935717476819,T x DR_d x year | mover + destination x year,origin SALT/AGI above median
+2018,-0.464415906131891,0.356572113863615,T x DR_d x year | mover + destination x year,origin SALT/AGI above median
+2019,0.134955934603068,0.309968567902469,T x DR_d x year | mover + destination x year,origin SALT/AGI above median
+2021,-0.20202096638959,0.261448233924752,T x DR_d x year | mover + destination x year,origin SALT/AGI above median
+2012,-0.0797916086605083,0.18155156871552,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI below median
+2013,-0.177467907594282,0.192683614601911,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI below median
+2014,0.00629053962573795,0.195779355748552,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI below median
+2015,0.00480193437654973,0.216777625763094,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI below median
+2016,0.0578376204011962,0.20707440002035,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI below median
+2018,0.176014566180411,0.175421150401145,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI below median
+2019,0.160344407280134,0.201818010803512,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI below median
+2021,0.226118962298276,0.239277901966843,Post x (DR_o - DR_d) | mover + destination,origin SALT/AGI below median
+2012,-0.171761344428618,0.368105794733455,T x DR_d x year | mover + destination x year,origin SALT/AGI below median
+2013,-0.0104279086026566,0.354225666742608,T x DR_d x year | mover + destination x year,origin SALT/AGI below median
+2014,-0.0562657332356897,0.381715749991962,T x DR_d x year | mover + destination x year,origin SALT/AGI below median
+2015,0.0933878824508088,0.395784672803658,T x DR_d x year | mover + destination x year,origin SALT/AGI below median
+2016,-0.191021478573883,0.380773960948757,T x DR_d x year | mover + destination x year,origin SALT/AGI below median
+2018,-0.0517757193069151,0.361516914434676,T x DR_d x year | mover + destination x year,origin SALT/AGI below median
+2019,-0.210856360273806,0.383468245715879,T x DR_d x year | mover + destination x year,origin SALT/AGI below median
+2021,-0.173342282462365,0.334393992072698,T x DR_d x year | mover + destination x year,origin SALT/AGI below median

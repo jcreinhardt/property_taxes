@@ -1,0 +1,562 @@
+y,b,se,level,outcome,treat,sample,n
+2012,0.902019966947129,3.95262586967018,dyad log-odds,lodds,x_sub,"all 2,450 dyads",2450
+2013,1.01148059569381,3.1654980650152,dyad log-odds,lodds,x_sub,"all 2,450 dyads",2450
+2014,4.79125818057732,2.53710148800755,dyad log-odds,lodds,x_sub,"all 2,450 dyads",2450
+2015,4.17801609016186,4.81973787859578,dyad log-odds,lodds,x_sub,"all 2,450 dyads",2450
+2016,2.81300067187122,2.40807524494175,dyad log-odds,lodds,x_sub,"all 2,450 dyads",2450
+2017,0,0,dyad log-odds,lodds,x_sub,"all 2,450 dyads",2450
+2018,0.986673555584037,1.31128181481391,dyad log-odds,lodds,x_sub,"all 2,450 dyads",2450
+2019,4.23046067266541,1.61283218167304,dyad log-odds,lodds,x_sub,"all 2,450 dyads",2450
+2020,10.1950611918706,2.36356678530568,dyad log-odds,lodds,x_sub,"all 2,450 dyads",2450
+2021,12.0681618200492,3.1032304703486,dyad log-odds,lodds,x_sub,"all 2,450 dyads",2450
+2022,8.61618419936801,3.23930696155379,dyad log-odds,lodds,x_sub,"all 2,450 dyads",2450
+2012,1.62935250808121,3.90437311646985,dyad log-odds,lodds,x_sub,strict: no dyads among CA NY FL TX,2438
+2013,1.54266390278377,3.14850219227436,dyad log-odds,lodds,x_sub,strict: no dyads among CA NY FL TX,2438
+2014,5.20422223121141,2.5347285638533,dyad log-odds,lodds,x_sub,strict: no dyads among CA NY FL TX,2438
+2015,4.95455335025869,4.57021129178573,dyad log-odds,lodds,x_sub,strict: no dyads among CA NY FL TX,2438
+2016,3.22220416638052,2.29761476114945,dyad log-odds,lodds,x_sub,strict: no dyads among CA NY FL TX,2438
+2017,0,0,dyad log-odds,lodds,x_sub,strict: no dyads among CA NY FL TX,2438
+2018,1.1523013580198,1.28435716712682,dyad log-odds,lodds,x_sub,strict: no dyads among CA NY FL TX,2438
+2019,4.44376217369661,1.59411470933124,dyad log-odds,lodds,x_sub,strict: no dyads among CA NY FL TX,2438
+2020,10.0693520838767,2.48384495370223,dyad log-odds,lodds,x_sub,strict: no dyads among CA NY FL TX,2438
+2021,11.5244552151596,3.09242792022148,dyad log-odds,lodds,x_sub,strict: no dyads among CA NY FL TX,2438
+2022,8.13877123164069,3.13511130310101,dyad log-odds,lodds,x_sub,strict: no dyads among CA NY FL TX,2438
+2012,8.61560257038985,5.38850072602119,dyad log-odds,lodds,x_sub,broad: no dyad with CA NY FL TX,2070
+2013,7.39363057740975,4.79473780122186,dyad log-odds,lodds,x_sub,broad: no dyad with CA NY FL TX,2070
+2014,9.66425957379244,4.12805098384405,dyad log-odds,lodds,x_sub,broad: no dyad with CA NY FL TX,2070
+2015,13.491363826422,5.21216309411439,dyad log-odds,lodds,x_sub,broad: no dyad with CA NY FL TX,2070
+2016,6.63479052088964,2.26929925718448,dyad log-odds,lodds,x_sub,broad: no dyad with CA NY FL TX,2070
+2017,0,0,dyad log-odds,lodds,x_sub,broad: no dyad with CA NY FL TX,2070
+2018,1.8179838255685,1.02337080758751,dyad log-odds,lodds,x_sub,broad: no dyad with CA NY FL TX,2070
+2019,4.88975409333687,1.52295967974232,dyad log-odds,lodds,x_sub,broad: no dyad with CA NY FL TX,2070
+2020,4.9660342240734,2.57355438660011,dyad log-odds,lodds,x_sub,broad: no dyad with CA NY FL TX,2070
+2021,4.7731163764278,4.00039229217349,dyad log-odds,lodds,x_sub,broad: no dyad with CA NY FL TX,2070
+2022,3.14434060505761,3.78882367368529,dyad log-odds,lodds,x_sub,broad: no dyad with CA NY FL TX,2070
+2012,0.200017938122737,1.44896163818952,dyad log-odds,lodds,x_item,"all 2,450 dyads",2450
+2013,0.0965051192671675,1.17788634210286,dyad log-odds,lodds,x_item,"all 2,450 dyads",2450
+2014,1.58555798957015,0.932083749163513,dyad log-odds,lodds,x_item,"all 2,450 dyads",2450
+2015,1.37805618825818,1.78885023994403,dyad log-odds,lodds,x_item,"all 2,450 dyads",2450
+2016,0.988192587948656,0.892190147685762,dyad log-odds,lodds,x_item,"all 2,450 dyads",2450
+2017,0,0,dyad log-odds,lodds,x_item,"all 2,450 dyads",2450
+2018,0.300766288241597,0.435792167322904,dyad log-odds,lodds,x_item,"all 2,450 dyads",2450
+2019,1.46700402970964,0.527591726301095,dyad log-odds,lodds,x_item,"all 2,450 dyads",2450
+2020,2.81226622692444,0.913253216202559,dyad log-odds,lodds,x_item,"all 2,450 dyads",2450
+2021,3.09354670606578,1.13192084166628,dyad log-odds,lodds,x_item,"all 2,450 dyads",2450
+2022,2.18884533929169,1.08382125809202,dyad log-odds,lodds,x_item,"all 2,450 dyads",2450
+2012,0.429994187240684,1.45517778509231,dyad log-odds,lodds,x_item,strict: no dyads among CA NY FL TX,2438
+2013,0.247821913474835,1.19473588005811,dyad log-odds,lodds,x_item,strict: no dyads among CA NY FL TX,2438
+2014,1.70522079948232,0.939080158951108,dyad log-odds,lodds,x_item,strict: no dyads among CA NY FL TX,2438
+2015,1.61732465468145,1.72491302796837,dyad log-odds,lodds,x_item,strict: no dyads among CA NY FL TX,2438
+2016,1.12327587171441,0.864820857321928,dyad log-odds,lodds,x_item,strict: no dyads among CA NY FL TX,2438
+2017,0,0,dyad log-odds,lodds,x_item,strict: no dyads among CA NY FL TX,2438
+2018,0.350495906323572,0.428684217193228,dyad log-odds,lodds,x_item,strict: no dyads among CA NY FL TX,2438
+2019,1.53484515515558,0.521380091020242,dyad log-odds,lodds,x_item,strict: no dyads among CA NY FL TX,2438
+2020,2.70657161163323,0.959383835121512,dyad log-odds,lodds,x_item,strict: no dyads among CA NY FL TX,2438
+2021,2.81495728712633,1.12386955923968,dyad log-odds,lodds,x_item,strict: no dyads among CA NY FL TX,2438
+2022,1.95412905974311,1.04188594155853,dyad log-odds,lodds,x_item,strict: no dyads among CA NY FL TX,2438
+2012,2.78777535327459,1.9799451809207,dyad log-odds,lodds,x_item,broad: no dyad with CA NY FL TX,2070
+2013,2.12417421393267,1.78944932849259,dyad log-odds,lodds,x_item,broad: no dyad with CA NY FL TX,2070
+2014,2.96422159664132,1.49925149137277,dyad log-odds,lodds,x_item,broad: no dyad with CA NY FL TX,2070
+2015,4.65935668304832,1.82846648994208,dyad log-odds,lodds,x_item,broad: no dyad with CA NY FL TX,2070
+2016,2.28559689796472,0.812414944200661,dyad log-odds,lodds,x_item,broad: no dyad with CA NY FL TX,2070
+2017,0,0,dyad log-odds,lodds,x_item,broad: no dyad with CA NY FL TX,2070
+2018,0.622166419063822,0.40515611342847,dyad log-odds,lodds,x_item,broad: no dyad with CA NY FL TX,2070
+2019,1.63244823222838,0.524964102546482,dyad log-odds,lodds,x_item,broad: no dyad with CA NY FL TX,2070
+2020,0.396379889232834,0.889942137410568,dyad log-odds,lodds,x_item,broad: no dyad with CA NY FL TX,2070
+2021,-0.43637928063727,1.33548002322545,dyad log-odds,lodds,x_item,broad: no dyad with CA NY FL TX,2070
+2022,-0.371921829668965,1.27990986641551,dyad log-odds,lodds,x_item,broad: no dyad with CA NY FL TX,2070
+2012,-3.15264149461269,3.26753339848377,dyad log-odds,lodds,x_z1,"all 2,450 dyads",2450
+2013,-1.73514009641676,2.53658297534399,dyad log-odds,lodds,x_z1,"all 2,450 dyads",2450
+2014,0.693680013481318,2.10206408125861,dyad log-odds,lodds,x_z1,"all 2,450 dyads",2450
+2015,1.74458233417814,3.19793383791516,dyad log-odds,lodds,x_z1,"all 2,450 dyads",2450
+2016,1.16180478696324,1.88236959115574,dyad log-odds,lodds,x_z1,"all 2,450 dyads",2450
+2017,0,0,dyad log-odds,lodds,x_z1,"all 2,450 dyads",2450
+2018,1.48485675905674,1.50043968642103,dyad log-odds,lodds,x_z1,"all 2,450 dyads",2450
+2019,3.97448953912067,1.71719779042083,dyad log-odds,lodds,x_z1,"all 2,450 dyads",2450
+2020,13.3655130822536,2.19373701535634,dyad log-odds,lodds,x_z1,"all 2,450 dyads",2450
+2021,16.1801087908752,3.05249236170506,dyad log-odds,lodds,x_z1,"all 2,450 dyads",2450
+2022,11.0640489830509,3.37109338020756,dyad log-odds,lodds,x_z1,"all 2,450 dyads",2450
+2012,-2.669233363668,3.10246696748187,dyad log-odds,lodds,x_z1,strict: no dyads among CA NY FL TX,2438
+2013,-1.32801062653629,2.39166755287224,dyad log-odds,lodds,x_z1,strict: no dyads among CA NY FL TX,2438
+2014,0.872331941632541,2.14275916377293,dyad log-odds,lodds,x_z1,strict: no dyads among CA NY FL TX,2438
+2015,2.34903060941297,2.86246696086643,dyad log-odds,lodds,x_z1,strict: no dyads among CA NY FL TX,2438
+2016,1.43993230313064,1.77758266805867,dyad log-odds,lodds,x_z1,strict: no dyads among CA NY FL TX,2438
+2017,0,0,dyad log-odds,lodds,x_z1,strict: no dyads among CA NY FL TX,2438
+2018,1.62307002680538,1.44365626970848,dyad log-odds,lodds,x_z1,strict: no dyads among CA NY FL TX,2438
+2019,4.02060492917949,1.69013791906442,dyad log-odds,lodds,x_z1,strict: no dyads among CA NY FL TX,2438
+2020,13.2266989512673,2.24408230713358,dyad log-odds,lodds,x_z1,strict: no dyads among CA NY FL TX,2438
+2021,15.5734016663273,3.00851700706838,dyad log-odds,lodds,x_z1,strict: no dyads among CA NY FL TX,2438
+2022,10.4198129169503,3.26737759143235,dyad log-odds,lodds,x_z1,strict: no dyads among CA NY FL TX,2438
+2012,0.624050643431334,4.07072114634684,dyad log-odds,lodds,x_z1,broad: no dyad with CA NY FL TX,2070
+2013,1.6836803646697,3.4415297477329,dyad log-odds,lodds,x_z1,broad: no dyad with CA NY FL TX,2070
+2014,4.12668683780243,3.04362180981858,dyad log-odds,lodds,x_z1,broad: no dyad with CA NY FL TX,2070
+2015,5.97063919346141,3.81981382034811,dyad log-odds,lodds,x_z1,broad: no dyad with CA NY FL TX,2070
+2016,3.07662933967529,1.85731034576796,dyad log-odds,lodds,x_z1,broad: no dyad with CA NY FL TX,2070
+2017,0,0,dyad log-odds,lodds,x_z1,broad: no dyad with CA NY FL TX,2070
+2018,0.674147676693267,0.956681808915765,dyad log-odds,lodds,x_z1,broad: no dyad with CA NY FL TX,2070
+2019,3.15466277001016,1.69046845365259,dyad log-odds,lodds,x_z1,broad: no dyad with CA NY FL TX,2070
+2020,7.44869705891531,1.92037440895633,dyad log-odds,lodds,x_z1,broad: no dyad with CA NY FL TX,2070
+2021,8.51586337316582,3.18916606279385,dyad log-odds,lodds,x_z1,broad: no dyad with CA NY FL TX,2070
+2022,4.54499694813298,2.97580372318604,dyad log-odds,lodds,x_z1,broad: no dyad with CA NY FL TX,2070
+2012,13.070572637882,6.51707656455286,state,l_rout,x_sub,all 50 states,50
+2013,11.3395316801754,4.15926019613272,state,l_rout,x_sub,all 50 states,50
+2014,5.44133224650163,2.64747635351122,state,l_rout,x_sub,all 50 states,50
+2015,7.85611697560446,5.40866146695849,state,l_rout,x_sub,all 50 states,50
+2016,1.86094229770804,3.16743309444259,state,l_rout,x_sub,all 50 states,50
+2017,0,0,state,l_rout,x_sub,all 50 states,50
+2018,-1.03011427153768,1.44237224482427,state,l_rout,x_sub,all 50 states,50
+2019,-4.49581478224593,2.03979365633994,state,l_rout,x_sub,all 50 states,50
+2020,-12.0761540594203,3.07932771652138,state,l_rout,x_sub,all 50 states,50
+2021,-14.8891353941812,3.65222836933037,state,l_rout,x_sub,all 50 states,50
+2022,-12.0766514524152,3.04805427220704,state,l_rout,x_sub,all 50 states,50
+2012,7.99061570405799,4.2859707298511,state,l_rout,x_sub,other 46 (no CA NY FL TX),46
+2013,8.35270366116545,3.55820025464765,state,l_rout,x_sub,other 46 (no CA NY FL TX),46
+2014,3.48580538801912,3.16731147054216,state,l_rout,x_sub,other 46 (no CA NY FL TX),46
+2015,-0.326490816781964,4.06460543333993,state,l_rout,x_sub,other 46 (no CA NY FL TX),46
+2016,-1.72772543367379,2.33581545898824,state,l_rout,x_sub,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_rout,x_sub,other 46 (no CA NY FL TX),46
+2018,-0.0658546287209458,1.88073966838502,state,l_rout,x_sub,other 46 (no CA NY FL TX),46
+2019,-1.49478355082487,1.70584286386781,state,l_rout,x_sub,other 46 (no CA NY FL TX),46
+2020,-0.4316795199576,2.82031193361946,state,l_rout,x_sub,other 46 (no CA NY FL TX),46
+2021,0.0840295807565243,4.55297455794353,state,l_rout,x_sub,other 46 (no CA NY FL TX),46
+2022,-0.901244712163994,5.0755742304381,state,l_rout,x_sub,other 46 (no CA NY FL TX),46
+2012,4.16769774164197,2.38034986654136,state,l_rout,x_item,all 50 states,50
+2013,3.71643088910348,1.53176065296097,state,l_rout,x_item,all 50 states,50
+2014,1.54675257670409,0.955018491957313,state,l_rout,x_item,all 50 states,50
+2015,2.87422717123768,1.98555149409492,state,l_rout,x_item,all 50 states,50
+2016,0.611470008679048,1.18663141498082,state,l_rout,x_item,all 50 states,50
+2017,0,0,state,l_rout,x_item,all 50 states,50
+2018,-0.166117834460862,0.507783901358863,state,l_rout,x_item,all 50 states,50
+2019,-1.46318755559018,0.7030958221372,state,l_rout,x_item,all 50 states,50
+2020,-3.73172967080679,1.20498205689779,state,l_rout,x_item,all 50 states,50
+2021,-4.53319331188348,1.43168252972331,state,l_rout,x_item,all 50 states,50
+2022,-3.57086457528906,1.20400578106343,state,l_rout,x_item,all 50 states,50
+2012,1.36488113970625,1.6067497515455,state,l_rout,x_item,other 46 (no CA NY FL TX),46
+2013,2.03228142035877,1.40141315262059,state,l_rout,x_item,other 46 (no CA NY FL TX),46
+2014,0.3464458500163,1.12580450529618,state,l_rout,x_item,other 46 (no CA NY FL TX),46
+2015,-0.509048745028265,1.32111755218647,state,l_rout,x_item,other 46 (no CA NY FL TX),46
+2016,-0.901956967194213,0.805604769929219,state,l_rout,x_item,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_rout,x_item,other 46 (no CA NY FL TX),46
+2018,0.386387100278409,0.475369972446258,state,l_rout,x_item,other 46 (no CA NY FL TX),46
+2019,-0.233584746654755,0.484937686818228,state,l_rout,x_item,other 46 (no CA NY FL TX),46
+2020,1.11050267560163,0.678916566597882,state,l_rout,x_item,other 46 (no CA NY FL TX),46
+2021,1.90116412309036,1.28194385392805,state,l_rout,x_item,other 46 (no CA NY FL TX),46
+2022,1.62303356568606,1.46467935891734,state,l_rout,x_item,other 46 (no CA NY FL TX),46
+2012,16.0837789760643,4.6887974560267,state,l_rout,x_z1,all 50 states,50
+2013,13.2942611443084,2.99258209326942,state,l_rout,x_z1,all 50 states,50
+2014,8.57567050016085,1.96796197354186,state,l_rout,x_z1,all 50 states,50
+2015,6.20914574964941,3.70250440025457,state,l_rout,x_z1,all 50 states,50
+2016,2.34088868489043,2.32130091845933,state,l_rout,x_z1,all 50 states,50
+2017,0,0,state,l_rout,x_z1,all 50 states,50
+2018,-2.81762536427205,1.30115097894818,state,l_rout,x_z1,all 50 states,50
+2019,-5.59840334716771,1.82917009765092,state,l_rout,x_z1,all 50 states,50
+2020,-15.2826486575551,2.55480963048712,state,l_rout,x_z1,all 50 states,50
+2021,-18.840720934644,3.19667434764046,state,l_rout,x_z1,all 50 states,50
+2022,-15.4748704897364,2.46520052298063,state,l_rout,x_z1,all 50 states,50
+2012,13.1739587921492,6.12312701826399,state,l_rout,x_z1,other 46 (no CA NY FL TX),46
+2013,11.5918458233772,4.36713402841072,state,l_rout,x_z1,other 46 (no CA NY FL TX),46
+2014,6.97806332671025,3.63844116928464,state,l_rout,x_z1,other 46 (no CA NY FL TX),46
+2015,1.99140158983044,5.98000920922132,state,l_rout,x_z1,other 46 (no CA NY FL TX),46
+2016,0.407862759926831,2.5816975439822,state,l_rout,x_z1,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_rout,x_z1,other 46 (no CA NY FL TX),46
+2018,-1.85343499797444,2.24799798983058,state,l_rout,x_z1,other 46 (no CA NY FL TX),46
+2019,-2.12240918827768,1.98022951597794,state,l_rout,x_z1,other 46 (no CA NY FL TX),46
+2020,-4.83045128090993,2.15054282596036,state,l_rout,x_z1,other 46 (no CA NY FL TX),46
+2021,-5.55412876859744,3.40925461829114,state,l_rout,x_z1,other 46 (no CA NY FL TX),46
+2022,-6.01670184598539,3.72843525339212,state,l_rout,x_z1,other 46 (no CA NY FL TX),46
+2012,-2.28190551624937,7.33506962684218,state,l_rin,x_sub,all 50 states,50
+2013,0.313679394118536,6.76734751204814,state,l_rin,x_sub,all 50 states,50
+2014,4.65272214672064,9.22093015239208,state,l_rin,x_sub,all 50 states,50
+2015,0.670216630365229,9.21490321321059,state,l_rin,x_sub,all 50 states,50
+2016,0.152294703744566,3.04316711889841,state,l_rin,x_sub,all 50 states,50
+2017,0,0,state,l_rin,x_sub,all 50 states,50
+2018,-2.93528081128583,2.23853113055436,state,l_rin,x_sub,all 50 states,50
+2019,-2.307023429059,3.24544898956038,state,l_rin,x_sub,all 50 states,50
+2020,3.38705766950827,2.67875161406239,state,l_rin,x_sub,all 50 states,50
+2021,9.47148650002075,4.86255539894385,state,l_rin,x_sub,all 50 states,50
+2022,4.57576160065117,7.52981416434456,state,l_rin,x_sub,all 50 states,50
+2012,7.00077304034984,7.82864381478669,state,l_rin,x_sub,other 46 (no CA NY FL TX),46
+2013,5.54215291021344,6.44335877445068,state,l_rin,x_sub,other 46 (no CA NY FL TX),46
+2014,5.03637024390519,5.03932191431293,state,l_rin,x_sub,other 46 (no CA NY FL TX),46
+2015,8.24802292345916,5.69653928273424,state,l_rin,x_sub,other 46 (no CA NY FL TX),46
+2016,4.91241680643542,2.31251354955865,state,l_rin,x_sub,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_rin,x_sub,other 46 (no CA NY FL TX),46
+2018,1.70005890610222,2.75355793566088,state,l_rin,x_sub,other 46 (no CA NY FL TX),46
+2019,2.55436773100761,3.72361281023333,state,l_rin,x_sub,other 46 (no CA NY FL TX),46
+2020,-0.790642592824143,5.96216030176754,state,l_rin,x_sub,other 46 (no CA NY FL TX),46
+2021,-0.0112537278599423,7.67398831357761,state,l_rin,x_sub,other 46 (no CA NY FL TX),46
+2022,2.60860304844763,7.02066742227315,state,l_rin,x_sub,other 46 (no CA NY FL TX),46
+2012,-0.515326811690636,2.67728617771947,state,l_rin,x_item,all 50 states,50
+2013,0.284618768068988,2.48039367438565,state,l_rin,x_item,all 50 states,50
+2014,2.18711947580685,3.40176887460284,state,l_rin,x_item,all 50 states,50
+2015,1.00791322075418,3.37763737554574,state,l_rin,x_item,all 50 states,50
+2016,0.359355012348372,1.078979084479,state,l_rin,x_item,all 50 states,50
+2017,0,0,state,l_rin,x_item,all 50 states,50
+2018,-0.904785283275023,0.812437237147823,state,l_rin,x_item,all 50 states,50
+2019,-0.572829438606575,1.1824680039214,state,l_rin,x_item,all 50 states,50
+2020,1.07176815326624,0.851791805581057,state,l_rin,x_item,all 50 states,50
+2021,3.10369616463765,1.57489862237282,state,l_rin,x_item,all 50 states,50
+2022,1.51508397156713,2.54275955950748,state,l_rin,x_item,all 50 states,50
+2012,2.02964329749813,2.89823572783569,state,l_rin,x_item,other 46 (no CA NY FL TX),46
+2013,1.12772434670673,2.3087560463691,state,l_rin,x_item,other 46 (no CA NY FL TX),46
+2014,1.67777625872591,1.73449332591112,state,l_rin,x_item,other 46 (no CA NY FL TX),46
+2015,3.50760307051265,2.09895788482664,state,l_rin,x_item,other 46 (no CA NY FL TX),46
+2016,1.98625548367276,0.845017304614429,state,l_rin,x_item,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_rin,x_item,other 46 (no CA NY FL TX),46
+2018,0.918840637271335,0.902630225076809,state,l_rin,x_item,other 46 (no CA NY FL TX),46
+2019,1.50547647452163,1.16811090677336,state,l_rin,x_item,other 46 (no CA NY FL TX),46
+2020,-0.386906139178237,1.78975212312426,state,l_rin,x_item,other 46 (no CA NY FL TX),46
+2021,-0.510323136646068,2.34847115397981,state,l_rin,x_item,other 46 (no CA NY FL TX),46
+2022,0.360939506185844,2.24056267606636,state,l_rin,x_item,other 46 (no CA NY FL TX),46
+2012,-8.46238316058671,4.90566675157354,state,l_rin,x_z1,all 50 states,50
+2013,-5.35851845850976,4.25090941278075,state,l_rin,x_z1,all 50 states,50
+2014,-3.30489227480853,5.47432648594764,state,l_rin,x_z1,all 50 states,50
+2015,-8.9787797073959,5.61781392757507,state,l_rin,x_z1,all 50 states,50
+2016,-3.90322558159696,2.47954771080347,state,l_rin,x_z1,all 50 states,50
+2017,0,0,state,l_rin,x_z1,all 50 states,50
+2018,-4.13686077411177,2.32029449125831,state,l_rin,x_z1,all 50 states,50
+2019,-4.46559136678677,3.129188604944,state,l_rin,x_z1,all 50 states,50
+2020,3.43713982404063,3.88950321033127,state,l_rin,x_z1,all 50 states,50
+2021,9.94676958578205,6.18381304795386,state,l_rin,x_z1,all 50 states,50
+2022,3.36873237235993,7.97702409104392,state,l_rin,x_z1,all 50 states,50
+2012,-1.40615245633973,5.41517525991244,state,l_rin,x_z1,other 46 (no CA NY FL TX),46
+2013,0.115411481482394,4.23001575371714,state,l_rin,x_z1,other 46 (no CA NY FL TX),46
+2014,0.619242211071792,3.14926135994849,state,l_rin,x_z1,other 46 (no CA NY FL TX),46
+2015,-2.41433624389826,4.02535737458978,state,l_rin,x_z1,other 46 (no CA NY FL TX),46
+2016,0.423420911797919,2.24754184581888,state,l_rin,x_z1,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_rin,x_z1,other 46 (no CA NY FL TX),46
+2018,-3.13902216342707,2.5357202101627,state,l_rin,x_z1,other 46 (no CA NY FL TX),46
+2019,-4.76772398202922,3.57846808728469,state,l_rin,x_z1,other 46 (no CA NY FL TX),46
+2020,-5.7761600480113,5.59064193669486,state,l_rin,x_z1,other 46 (no CA NY FL TX),46
+2021,-5.48500728557488,7.11721886253812,state,l_rin,x_z1,other 46 (no CA NY FL TX),46
+2022,-6.29213956380404,5.7392276242259,state,l_rin,x_z1,other 46 (no CA NY FL TX),46
+2012,64.8886250479385,32.0965021621126,state,r_net,x_sub,all 50 states,50
+2013,52.6154827183064,28.9769810122655,state,r_net,x_sub,all 50 states,50
+2014,27.6314065885768,34.9360200236765,state,r_net,x_sub,all 50 states,50
+2015,59.2079640562016,18.4018055985318,state,r_net,x_sub,all 50 states,50
+2016,29.7625565722589,10.441516082502,state,r_net,x_sub,all 50 states,50
+2017,0,0,state,r_net,x_sub,all 50 states,50
+2018,30.3409444064642,11.8645390665031,state,r_net,x_sub,all 50 states,50
+2019,23.3989978777491,16.3106625837401,state,r_net,x_sub,all 50 states,50
+2020,-16.6039240337246,15.0952446712115,state,r_net,x_sub,all 50 states,50
+2021,-45.811861246504,19.3803698233274,state,r_net,x_sub,all 50 states,50
+2022,-27.0416091589135,22.3920484953181,state,r_net,x_sub,all 50 states,50
+2012,24.3979458911553,43.1825575720805,state,r_net,x_sub,other 46 (no CA NY FL TX),46
+2013,32.826729365975,37.5699733487365,state,r_net,x_sub,other 46 (no CA NY FL TX),46
+2014,23.0026099400968,31.2050458808417,state,r_net,x_sub,other 46 (no CA NY FL TX),46
+2015,16.3418971061663,36.0437589026389,state,r_net,x_sub,other 46 (no CA NY FL TX),46
+2016,3.91657520489121,18.6130287525081,state,r_net,x_sub,other 46 (no CA NY FL TX),46
+2017,0,0,state,r_net,x_sub,other 46 (no CA NY FL TX),46
+2018,8.10971058253996,21.8654198098934,state,r_net,x_sub,other 46 (no CA NY FL TX),46
+2019,3.66823155912574,25.5758878275753,state,r_net,x_sub,other 46 (no CA NY FL TX),46
+2020,14.5145594091153,33.2618713135294,state,r_net,x_sub,other 46 (no CA NY FL TX),46
+2021,13.0606532115951,46.7669803172415,state,r_net,x_sub,other 46 (no CA NY FL TX),46
+2022,3.46689338221887,45.9373000380932,state,r_net,x_sub,other 46 (no CA NY FL TX),46
+2012,20.9010129455269,12.4470067059275,state,r_net,x_item,all 50 states,50
+2013,17.2618257449743,11.235365487711,state,r_net,x_item,all 50 states,50
+2014,7.15258849876338,13.3170997059513,state,r_net,x_item,all 50 states,50
+2015,19.2321539355389,7.18695390274687,state,r_net,x_item,all 50 states,50
+2016,9.36948886951226,4.0019890729478,state,r_net,x_item,all 50 states,50
+2017,0,0,state,r_net,x_item,all 50 states,50
+2018,10.715152808892,4.37454123168045,state,r_net,x_item,all 50 states,50
+2019,7.83614092109673,6.0236438596925,state,r_net,x_item,all 50 states,50
+2020,-4.08037073179008,5.48344446948408,state,r_net,x_item,all 50 states,50
+2021,-13.4900604742971,7.04719466721757,state,r_net,x_item,all 50 states,50
+2022,-7.13603792853968,7.89391388783214,state,r_net,x_item,all 50 states,50
+2012,5.28484015040353,16.3262694008235,state,r_net,x_item,other 46 (no CA NY FL TX),46
+2013,11.0820682468802,13.8200871236828,state,r_net,x_item,other 46 (no CA NY FL TX),46
+2014,5.58641536849696,11.4029751754352,state,r_net,x_item,other 46 (no CA NY FL TX),46
+2015,2.82495916587686,13.9857870201567,state,r_net,x_item,other 46 (no CA NY FL TX),46
+2016,-0.792126779380624,7.52232346923579,state,r_net,x_item,other 46 (no CA NY FL TX),46
+2017,0,0,state,r_net,x_item,other 46 (no CA NY FL TX),46
+2018,2.62190565356617,8.25994676045846,state,r_net,x_item,other 46 (no CA NY FL TX),46
+2019,0.231315231079803,9.5155928574021,state,r_net,x_item,other 46 (no CA NY FL TX),46
+2020,9.32938680484339,11.2552427388671,state,r_net,x_item,other 46 (no CA NY FL TX),46
+2021,12.5253060249874,15.750417293253,state,r_net,x_item,other 46 (no CA NY FL TX),46
+2022,10.1634530937672,16.0798453327466,state,r_net,x_item,other 46 (no CA NY FL TX),46
+2012,90.6655356415152,22.0503520226762,state,r_net,x_z1,all 50 states,50
+2013,75.5215047427375,19.3107737827151,state,r_net,x_z1,all 50 states,50
+2014,60.1003908722506,19.7373949722604,state,r_net,x_z1,all 50 states,50
+2015,81.383549553702,17.1324213858201,state,r_net,x_z1,all 50 states,50
+2016,44.507814872314,8.49353878311137,state,r_net,x_z1,all 50 states,50
+2017,0,0,state,r_net,x_z1,all 50 states,50
+2018,32.3600158364117,14.1995480762081,state,r_net,x_z1,all 50 states,50
+2019,30.180624809483,17.2498516686201,state,r_net,x_z1,all 50 states,50
+2020,-20.6536877626965,16.9409406048213,state,r_net,x_z1,all 50 states,50
+2021,-49.9503469525652,22.2140800402283,state,r_net,x_z1,all 50 states,50
+2022,-25.3856903505119,22.6973710534757,state,r_net,x_z1,all 50 states,50
+2012,73.7993837117573,33.746552489544,state,r_net,x_z1,other 46 (no CA NY FL TX),46
+2013,66.6490413847852,30.6215948935372,state,r_net,x_z1,other 46 (no CA NY FL TX),46
+2014,56.2318705455984,25.6953477659294,state,r_net,x_z1,other 46 (no CA NY FL TX),46
+2015,67.7168414302371,31.0374160122554,state,r_net,x_z1,other 46 (no CA NY FL TX),46
+2016,35.1366628233297,18.3395012407524,state,r_net,x_z1,other 46 (no CA NY FL TX),46
+2017,0,0,state,r_net,x_z1,other 46 (no CA NY FL TX),46
+2018,29.2769798023809,16.3736896185093,state,r_net,x_z1,other 46 (no CA NY FL TX),46
+2019,35.1711744835105,18.4270620045002,state,r_net,x_z1,other 46 (no CA NY FL TX),46
+2020,25.5897609592233,23.252679548812,state,r_net,x_z1,other 46 (no CA NY FL TX),46
+2021,20.3945751004164,34.1470159514824,state,r_net,x_z1,other 46 (no CA NY FL TX),46
+2022,19.6860386257728,31.2152805839573,state,r_net,x_z1,other 46 (no CA NY FL TX),46
+2012,-1.81462549306327,1.40630426630079,state,l_ret,x_sub,all 50 states,50
+2013,-1.58803683772594,1.1923205297143,state,l_ret,x_sub,all 50 states,50
+2014,-1.6976489564028,1.06480836273867,state,l_ret,x_sub,all 50 states,50
+2015,-1.5348561532487,0.756940356682517,state,l_ret,x_sub,all 50 states,50
+2016,-1.50844380154553,0.694369303291392,state,l_ret,x_sub,all 50 states,50
+2017,0,0,state,l_ret,x_sub,all 50 states,50
+2018,0.23899999588876,0.149818517961717,state,l_ret,x_sub,all 50 states,50
+2019,2.79743286605854,0.55048597537005,state,l_ret,x_sub,all 50 states,50
+2020,2.63256894212815,0.716239521121998,state,l_ret,x_sub,all 50 states,50
+2021,3.14086898553064,0.58028122748927,state,l_ret,x_sub,all 50 states,50
+2022,4.42234764894665,0.779513205855734,state,l_ret,x_sub,all 50 states,50
+2012,-0.147736942678162,2.25559643779361,state,l_ret,x_sub,other 46 (no CA NY FL TX),46
+2013,-0.680911413491223,1.86492891787271,state,l_ret,x_sub,other 46 (no CA NY FL TX),46
+2014,-0.484087293382358,1.57530208636633,state,l_ret,x_sub,other 46 (no CA NY FL TX),46
+2015,-0.413390078740981,1.03067413488408,state,l_ret,x_sub,other 46 (no CA NY FL TX),46
+2016,-0.347213721288194,0.400028582274754,state,l_ret,x_sub,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_ret,x_sub,other 46 (no CA NY FL TX),46
+2018,0.246443313729571,0.40273046455046,state,l_ret,x_sub,other 46 (no CA NY FL TX),46
+2019,2.51978136610201,1.01134460833695,state,l_ret,x_sub,other 46 (no CA NY FL TX),46
+2020,2.47648307082763,1.34857514098282,state,l_ret,x_sub,other 46 (no CA NY FL TX),46
+2021,2.24691516823162,1.3129480791243,state,l_ret,x_sub,other 46 (no CA NY FL TX),46
+2022,1.1222137953893,1.40405477293944,state,l_ret,x_sub,other 46 (no CA NY FL TX),46
+2012,-0.949081540720491,0.453791433942589,state,l_ret,x_item,all 50 states,50
+2013,-0.776069406701814,0.40428953013576,state,l_ret,x_item,all 50 states,50
+2014,-0.792659089811627,0.366859839016751,state,l_ret,x_item,all 50 states,50
+2015,-0.663517862599887,0.264306069306678,state,l_ret,x_item,all 50 states,50
+2016,-0.616413793314826,0.243155034609338,state,l_ret,x_item,all 50 states,50
+2017,0,0,state,l_ret,x_item,all 50 states,50
+2018,0.118936397819017,0.0567258812945645,state,l_ret,x_item,all 50 states,50
+2019,1.003006270622,0.184367271964106,state,l_ret,x_item,all 50 states,50
+2020,0.93778875219767,0.237809254083076,state,l_ret,x_item,all 50 states,50
+2021,1.1306790566255,0.200286862699411,state,l_ret,x_item,all 50 states,50
+2022,1.69135734119324,0.260251315408705,state,l_ret,x_item,all 50 states,50
+2012,-0.78760618228434,0.747601976070988,state,l_ret,x_item,other 46 (no CA NY FL TX),46
+2013,-0.754232639570537,0.622977883538213,state,l_ret,x_item,other 46 (no CA NY FL TX),46
+2014,-0.650022764222059,0.529474300471141,state,l_ret,x_item,other 46 (no CA NY FL TX),46
+2015,-0.434190058879776,0.355779677801458,state,l_ret,x_item,other 46 (no CA NY FL TX),46
+2016,-0.271836957394979,0.136172012348702,state,l_ret,x_item,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_ret,x_item,other 46 (no CA NY FL TX),46
+2018,0.218055852856497,0.14801964354241,state,l_ret,x_item,other 46 (no CA NY FL TX),46
+2019,0.83525841102207,0.38537017159355,state,l_ret,x_item,other 46 (no CA NY FL TX),46
+2020,0.721662708296837,0.565131263420896,state,l_ret,x_item,other 46 (no CA NY FL TX),46
+2021,0.771189575863908,0.536522206739685,state,l_ret,x_item,other 46 (no CA NY FL TX),46
+2022,0.775869562064683,0.579910577088887,state,l_ret,x_item,other 46 (no CA NY FL TX),46
+2012,-0.335626456070143,1.69242643042966,state,l_ret,x_z1,all 50 states,50
+2013,-0.484217655038586,1.40140882980416,state,l_ret,x_z1,all 50 states,50
+2014,-0.795800010966723,1.19514237611058,state,l_ret,x_z1,all 50 states,50
+2015,-0.974791256993526,0.791516500678504,state,l_ret,x_z1,all 50 states,50
+2016,-0.904471793901294,0.633764219171958,state,l_ret,x_z1,all 50 states,50
+2017,0,0,state,l_ret,x_z1,all 50 states,50
+2018,0.313544833858278,0.152266198301992,state,l_ret,x_z1,all 50 states,50
+2019,2.46194297852534,0.919704057276242,state,l_ret,x_z1,all 50 states,50
+2020,2.21627299713702,1.3079107050508,state,l_ret,x_z1,all 50 states,50
+2021,2.9878397436488,1.08309169955737,state,l_ret,x_z1,all 50 states,50
+2022,4.21104402926674,1.06450631328644,state,l_ret,x_z1,all 50 states,50
+2012,-0.789282697609993,1.70027458678955,state,l_ret,x_z1,other 46 (no CA NY FL TX),46
+2013,-0.900558766355971,1.42266806888903,state,l_ret,x_z1,other 46 (no CA NY FL TX),46
+2014,-0.744515090540012,1.19406887388731,state,l_ret,x_z1,other 46 (no CA NY FL TX),46
+2015,-0.694229083434606,0.80393124138771,state,l_ret,x_z1,other 46 (no CA NY FL TX),46
+2016,-0.33971843272594,0.34967122782663,state,l_ret,x_z1,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_ret,x_z1,other 46 (no CA NY FL TX),46
+2018,0.395393135391429,0.356586716540326,state,l_ret,x_z1,other 46 (no CA NY FL TX),46
+2019,3.03518768266871,0.973215469171824,state,l_ret,x_z1,other 46 (no CA NY FL TX),46
+2020,3.73329236124119,1.44797565534438,state,l_ret,x_z1,other 46 (no CA NY FL TX),46
+2021,3.46007256536088,1.4039612564616,state,l_ret,x_z1,other 46 (no CA NY FL TX),46
+2022,2.06400015720356,1.65282908576993,state,l_ret,x_z1,other 46 (no CA NY FL TX),46
+2012,-1.87830136332629,4.28861268742437,state,l_200k,x_sub,all 50 states,50
+2013,-1.96849777117589,3.71703524796694,state,l_200k,x_sub,all 50 states,50
+2014,-0.605506506719178,3.28316989263108,state,l_200k,x_sub,all 50 states,50
+2015,-2.28687848554997,2.21463333783495,state,l_200k,x_sub,all 50 states,50
+2016,-5.74166402470726,2.4909165306328,state,l_200k,x_sub,all 50 states,50
+2017,0,0,state,l_200k,x_sub,all 50 states,50
+2018,0.218489160369789,1.31067288705752,state,l_200k,x_sub,all 50 states,50
+2019,3.13791731577398,1.42134945079879,state,l_200k,x_sub,all 50 states,50
+2020,5.52143864191072,3.07355023899471,state,l_200k,x_sub,all 50 states,50
+2021,7.90030335670966,3.37112521639332,state,l_200k,x_sub,all 50 states,50
+2022,11.6172258275782,2.46866010183368,state,l_200k,x_sub,all 50 states,50
+2012,-3.4609742624668,7.39413442070546,state,l_200k,x_sub,other 46 (no CA NY FL TX),46
+2013,-3.28992028894414,6.29184085169918,state,l_200k,x_sub,other 46 (no CA NY FL TX),46
+2014,-1.0663608917686,5.3476384365485,state,l_200k,x_sub,other 46 (no CA NY FL TX),46
+2015,-2.42331311227412,3.52778793525133,state,l_200k,x_sub,other 46 (no CA NY FL TX),46
+2016,-2.07097066663657,1.66991343109346,state,l_200k,x_sub,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_200k,x_sub,other 46 (no CA NY FL TX),46
+2018,3.89094374950339,1.27839836054871,state,l_200k,x_sub,other 46 (no CA NY FL TX),46
+2019,5.93989994029628,2.17834321288106,state,l_200k,x_sub,other 46 (no CA NY FL TX),46
+2020,7.6383393675054,3.5017339034726,state,l_200k,x_sub,other 46 (no CA NY FL TX),46
+2021,11.4989593397444,3.92795065548991,state,l_200k,x_sub,other 46 (no CA NY FL TX),46
+2022,11.6037208071509,3.57955014160349,state,l_200k,x_sub,other 46 (no CA NY FL TX),46
+2012,-1.16957051152307,1.46195610001377,state,l_200k,x_item,all 50 states,50
+2013,-1.02883233063477,1.30810266609531,state,l_200k,x_item,all 50 states,50
+2014,-0.552867440799739,1.17698873306677,state,l_200k,x_item,all 50 states,50
+2015,-0.973535750270966,0.810210682490477,state,l_200k,x_item,all 50 states,50
+2016,-2.19033101085197,0.875229901922886,state,l_200k,x_item,all 50 states,50
+2017,0,0,state,l_200k,x_item,all 50 states,50
+2018,-0.040045638319387,0.484919337003097,state,l_200k,x_item,all 50 states,50
+2019,1.067293294034,0.533655856050402,state,l_200k,x_item,all 50 states,50
+2020,1.87480042594786,1.1423631384105,state,l_200k,x_item,all 50 states,50
+2021,2.30744542326864,1.30976455020284,state,l_200k,x_item,all 50 states,50
+2022,3.52181028045719,1.02881958728158,state,l_200k,x_item,all 50 states,50
+2012,-2.35617075449909,2.55900654652177,state,l_200k,x_item,other 46 (no CA NY FL TX),46
+2013,-1.96028436897696,2.18293062451699,state,l_200k,x_item,other 46 (no CA NY FL TX),46
+2014,-1.3271143905586,1.81797136929748,state,l_200k,x_item,other 46 (no CA NY FL TX),46
+2015,-1.25613299029316,1.26349446167028,state,l_200k,x_item,other 46 (no CA NY FL TX),46
+2016,-0.795130636619715,0.597557415524695,state,l_200k,x_item,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_200k,x_item,other 46 (no CA NY FL TX),46
+2018,1.17733358550017,0.487705639059525,state,l_200k,x_item,other 46 (no CA NY FL TX),46
+2019,2.08128487618625,0.823337868463068,state,l_200k,x_item,other 46 (no CA NY FL TX),46
+2020,2.75674090524455,1.28802640210996,state,l_200k,x_item,other 46 (no CA NY FL TX),46
+2021,2.8876747041752,1.48859330188483,state,l_200k,x_item,other 46 (no CA NY FL TX),46
+2022,2.47738012996847,1.40041716322511,state,l_200k,x_item,other 46 (no CA NY FL TX),46
+2012,0.996935253267111,5.28607783894261,state,l_200k,x_z1,all 50 states,50
+2013,-0.477631215716288,4.3501040278861,state,l_200k,x_z1,all 50 states,50
+2014,0.346864609907446,3.45655220402187,state,l_200k,x_z1,all 50 states,50
+2015,-1.67523872888391,2.34263953791739,state,l_200k,x_z1,all 50 states,50
+2016,-3.97775243441017,2.31658086807922,state,l_200k,x_z1,all 50 states,50
+2017,0,0,state,l_200k,x_z1,all 50 states,50
+2018,1.08035009551927,1.03473788571354,state,l_200k,x_z1,all 50 states,50
+2019,3.47917895881393,1.64638890055975,state,l_200k,x_z1,all 50 states,50
+2020,6.63648358409907,3.43177417552461,state,l_200k,x_z1,all 50 states,50
+2021,11.1756412113956,3.22224056315022,state,l_200k,x_z1,all 50 states,50
+2022,14.9706301710735,2.44215292005759,state,l_200k,x_z1,all 50 states,50
+2012,-4.94471579715748,5.09128436259093,state,l_200k,x_z1,other 46 (no CA NY FL TX),46
+2013,-5.38700045077899,4.3039900458991,state,l_200k,x_z1,other 46 (no CA NY FL TX),46
+2014,-3.08356306768703,3.61136551829826,state,l_200k,x_z1,other 46 (no CA NY FL TX),46
+2015,-3.71280461543321,2.31954601018272,state,l_200k,x_z1,other 46 (no CA NY FL TX),46
+2016,-2.82969115762423,1.11195614898575,state,l_200k,x_z1,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_200k,x_z1,other 46 (no CA NY FL TX),46
+2018,3.85164876683552,0.85600032256449,state,l_200k,x_z1,other 46 (no CA NY FL TX),46
+2019,5.97074041958864,1.64756834053668,state,l_200k,x_z1,other 46 (no CA NY FL TX),46
+2020,9.60819159311713,2.6462134888467,state,l_200k,x_z1,other 46 (no CA NY FL TX),46
+2021,16.4502281754625,2.95253493150314,state,l_200k,x_z1,other 46 (no CA NY FL TX),46
+2022,17.3967715838329,2.65172551909987,state,l_200k,x_z1,other 46 (no CA NY FL TX),46
+2012,0.389935119419615,6.51525552986698,state,l_500k,x_sub,all 50 states,50
+2013,-3.32154419884294,5.56376888769451,state,l_500k,x_sub,all 50 states,50
+2014,-1.58595104251211,4.7406758418665,state,l_500k,x_sub,all 50 states,50
+2015,-4.0946345781189,2.93521915703897,state,l_500k,x_sub,all 50 states,50
+2016,-9.71648447925673,4.34830572090175,state,l_500k,x_sub,all 50 states,50
+2017,0,0,state,l_500k,x_sub,all 50 states,50
+2018,-1.06670547316208,2.29840300190219,state,l_500k,x_sub,all 50 states,50
+2019,1.46100708362337,2.98376661654322,state,l_500k,x_sub,all 50 states,50
+2020,3.33417294434616,6.60508487423565,state,l_500k,x_sub,all 50 states,50
+2021,5.52139810926566,7.24888823751459,state,l_500k,x_sub,all 50 states,50
+2022,11.1291888821499,4.34048553486477,state,l_500k,x_sub,all 50 states,50
+2012,-2.30949273601576,9.6414399821369,state,l_500k,x_sub,other 46 (no CA NY FL TX),46
+2013,-4.82272548890501,8.03422330637252,state,l_500k,x_sub,other 46 (no CA NY FL TX),46
+2014,-2.6250555594616,6.63017107243108,state,l_500k,x_sub,other 46 (no CA NY FL TX),46
+2015,-4.09042983189412,4.52413901039239,state,l_500k,x_sub,other 46 (no CA NY FL TX),46
+2016,-2.55404820425795,2.37939733385757,state,l_500k,x_sub,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_500k,x_sub,other 46 (no CA NY FL TX),46
+2018,6.39263776958024,2.30438696538458,state,l_500k,x_sub,other 46 (no CA NY FL TX),46
+2019,6.96385573504737,3.00447245533202,state,l_500k,x_sub,other 46 (no CA NY FL TX),46
+2020,11.3125596623318,6.29268351525799,state,l_500k,x_sub,other 46 (no CA NY FL TX),46
+2021,17.0202575957835,6.53892758177154,state,l_500k,x_sub,other 46 (no CA NY FL TX),46
+2022,14.8141850083375,4.1799816623808,state,l_500k,x_sub,other 46 (no CA NY FL TX),46
+2012,-0.937298213640401,2.19117880974737,state,l_500k,x_item,all 50 states,50
+2013,-1.68755388999486,1.91515572150765,state,l_500k,x_item,all 50 states,50
+2014,-0.970832237749619,1.71598143841267,state,l_500k,x_item,all 50 states,50
+2015,-1.76802735450823,1.04728711519627,state,l_500k,x_item,all 50 states,50
+2016,-3.8493228647066,1.4954287327275,state,l_500k,x_item,all 50 states,50
+2017,0,0,state,l_500k,x_item,all 50 states,50
+2018,-0.424276278067522,0.839706369507629,state,l_500k,x_item,all 50 states,50
+2019,0.635210036581517,1.03976325717505,state,l_500k,x_item,all 50 states,50
+2020,1.41508719964144,2.29035780978453,state,l_500k,x_item,all 50 states,50
+2021,1.90981126544481,2.57428518355708,state,l_500k,x_item,all 50 states,50
+2022,3.76949851658139,1.56596735702452,state,l_500k,x_item,all 50 states,50
+2012,-3.56616099588057,3.1755125978291,state,l_500k,x_item,other 46 (no CA NY FL TX),46
+2013,-3.00488787779338,2.74743349476701,state,l_500k,x_item,other 46 (no CA NY FL TX),46
+2014,-2.16751743332905,2.27221091663751,state,l_500k,x_item,other 46 (no CA NY FL TX),46
+2015,-2.23230771053297,1.60512483272912,state,l_500k,x_item,other 46 (no CA NY FL TX),46
+2016,-1.29591379411807,0.847007006514492,state,l_500k,x_item,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_500k,x_item,other 46 (no CA NY FL TX),46
+2018,2.28880547089554,0.8593416040162,state,l_500k,x_item,other 46 (no CA NY FL TX),46
+2019,2.9274239050526,1.06605537927191,state,l_500k,x_item,other 46 (no CA NY FL TX),46
+2020,4.91049421031333,2.2188629427724,state,l_500k,x_item,other 46 (no CA NY FL TX),46
+2021,6.15999186429234,2.44041581511555,state,l_500k,x_item,other 46 (no CA NY FL TX),46
+2022,4.63370090441294,1.74368241638462,state,l_500k,x_item,other 46 (no CA NY FL TX),46
+2012,6.4452368860082,7.70209029530636,state,l_500k,x_z1,all 50 states,50
+2013,-0.447793508265063,6.83018260767303,state,l_500k,x_z1,all 50 states,50
+2014,-0.36580975864076,4.90645572033771,state,l_500k,x_z1,all 50 states,50
+2015,-2.42042945098169,3.48396491740213,state,l_500k,x_z1,all 50 states,50
+2016,-5.22784421960973,4.29769473179091,state,l_500k,x_z1,all 50 states,50
+2017,0,0,state,l_500k,x_z1,all 50 states,50
+2018,-0.942520141125056,2.09913931521001,state,l_500k,x_z1,all 50 states,50
+2019,0.561155134285272,3.5420055595836,state,l_500k,x_z1,all 50 states,50
+2020,1.58027396727672,7.86583728223506,state,l_500k,x_z1,all 50 states,50
+2021,5.26543265342615,8.54972791304753,state,l_500k,x_z1,all 50 states,50
+2022,10.2621822150607,6.48893511058506,state,l_500k,x_z1,all 50 states,50
+2012,-0.760733191575324,6.82484347939708,state,l_500k,x_z1,other 46 (no CA NY FL TX),46
+2013,-6.45090129540127,5.59931028842939,state,l_500k,x_z1,other 46 (no CA NY FL TX),46
+2014,-4.52595332399131,4.48124389143042,state,l_500k,x_z1,other 46 (no CA NY FL TX),46
+2015,-4.77171427369986,3.05541522279832,state,l_500k,x_z1,other 46 (no CA NY FL TX),46
+2016,-2.53184143243482,1.68357316541472,state,l_500k,x_z1,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_500k,x_z1,other 46 (no CA NY FL TX),46
+2018,4.52104020504934,1.65613792776626,state,l_500k,x_z1,other 46 (no CA NY FL TX),46
+2019,5.57888284618732,2.47943235364002,state,l_500k,x_z1,other 46 (no CA NY FL TX),46
+2020,10.3522298487498,4.71377225294348,state,l_500k,x_z1,other 46 (no CA NY FL TX),46
+2021,17.567843267947,5.36015020776932,state,l_500k,x_z1,other 46 (no CA NY FL TX),46
+2022,15.9351410564446,4.86118023019469,state,l_500k,x_z1,other 46 (no CA NY FL TX),46
+2012,0.478012360144657,6.42536912826709,state,l_1m,x_sub,all 50 states,50
+2013,-4.90916464361196,5.65578770515318,state,l_1m,x_sub,all 50 states,50
+2014,-2.97904433597709,5.14910606364168,state,l_1m,x_sub,all 50 states,50
+2015,-6.67855425499708,2.90843638204797,state,l_1m,x_sub,all 50 states,50
+2016,-12.9105694642482,6.05461455163345,state,l_1m,x_sub,all 50 states,50
+2017,0,0,state,l_1m,x_sub,all 50 states,50
+2018,0.331909262080631,2.78392201571125,state,l_1m,x_sub,all 50 states,50
+2019,3.44584669181219,3.28127395903305,state,l_1m,x_sub,all 50 states,50
+2020,5.86057364963883,7.50435818497762,state,l_1m,x_sub,all 50 states,50
+2021,9.07098095230616,8.37289690616703,state,l_1m,x_sub,all 50 states,50
+2022,17.8408999560795,4.32239936301888,state,l_1m,x_sub,all 50 states,50
+2012,1.00094185698221,9.98718014407316,state,l_1m,x_sub,other 46 (no CA NY FL TX),46
+2013,-2.94355656316122,8.63788386083028,state,l_1m,x_sub,other 46 (no CA NY FL TX),46
+2014,-0.318835772626741,6.85893085831659,state,l_1m,x_sub,other 46 (no CA NY FL TX),46
+2015,-4.32040109909682,4.55636682324666,state,l_1m,x_sub,other 46 (no CA NY FL TX),46
+2016,-2.60394956547699,2.33703039864265,state,l_1m,x_sub,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_1m,x_sub,other 46 (no CA NY FL TX),46
+2018,9.52636604774887,2.20109646126011,state,l_1m,x_sub,other 46 (no CA NY FL TX),46
+2019,9.132441351036,2.6202221745495,state,l_1m,x_sub,other 46 (no CA NY FL TX),46
+2020,13.5481350367419,5.43212367745027,state,l_1m,x_sub,other 46 (no CA NY FL TX),46
+2021,21.6635983719715,5.60492358748896,state,l_1m,x_sub,other 46 (no CA NY FL TX),46
+2022,19.6680207610853,5.45778229150403,state,l_1m,x_sub,other 46 (no CA NY FL TX),46
+2012,-1.15142644311837,2.21750036170802,state,l_1m,x_item,all 50 states,50
+2013,-2.28336147609088,1.96904267642128,state,l_1m,x_item,all 50 states,50
+2014,-1.53763958115987,1.88630648218743,state,l_1m,x_item,all 50 states,50
+2015,-2.80642668201912,1.02824592612001,state,l_1m,x_item,all 50 states,50
+2016,-5.1656331981374,2.10006652174567,state,l_1m,x_item,all 50 states,50
+2017,0,0,state,l_1m,x_item,all 50 states,50
+2018,-0.0605489134407931,1.03737581910188,state,l_1m,x_item,all 50 states,50
+2019,0.996263993137166,1.21213631963386,state,l_1m,x_item,all 50 states,50
+2020,1.84741437557323,2.71174575613079,state,l_1m,x_item,all 50 states,50
+2021,2.51838214206055,3.0655251886327,state,l_1m,x_item,all 50 states,50
+2022,5.24213512213052,1.78452155602821,state,l_1m,x_item,all 50 states,50
+2012,-3.30331527881089,3.10330144427619,state,l_1m,x_item,other 46 (no CA NY FL TX),46
+2013,-2.58381793580487,2.80766597676785,state,l_1m,x_item,other 46 (no CA NY FL TX),46
+2014,-1.70715854197438,2.22668338119348,state,l_1m,x_item,other 46 (no CA NY FL TX),46
+2015,-2.67382229053957,1.54643981204341,state,l_1m,x_item,other 46 (no CA NY FL TX),46
+2016,-1.54623065012515,0.934263434151646,state,l_1m,x_item,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_1m,x_item,other 46 (no CA NY FL TX),46
+2018,3.18747235709159,0.825306252592243,state,l_1m,x_item,other 46 (no CA NY FL TX),46
+2019,2.84293980328327,1.00413063270506,state,l_1m,x_item,other 46 (no CA NY FL TX),46
+2020,4.5141256796259,1.9677735705018,state,l_1m,x_item,other 46 (no CA NY FL TX),46
+2021,5.97328026953237,2.26817327827475,state,l_1m,x_item,other 46 (no CA NY FL TX),46
+2022,3.66461569752438,2.17006225723621,state,l_1m,x_item,other 46 (no CA NY FL TX),46
+2012,6.28538817701728,6.95223469249156,state,l_1m,x_z1,all 50 states,50
+2013,-3.15430365178294,6.70718035807323,state,l_1m,x_z1,all 50 states,50
+2014,-2.46493825932043,4.93181021662093,state,l_1m,x_z1,all 50 states,50
+2015,-4.94687307070332,3.53331480024793,state,l_1m,x_z1,all 50 states,50
+2016,-6.62169544419704,5.50975089390904,state,l_1m,x_z1,all 50 states,50
+2017,0,0,state,l_1m,x_z1,all 50 states,50
+2018,1.45021278475637,2.13262671615802,state,l_1m,x_z1,all 50 states,50
+2019,4.73401641477106,3.28288261843072,state,l_1m,x_z1,all 50 states,50
+2020,6.90233645818995,8.14338009673719,state,l_1m,x_z1,all 50 states,50
+2021,11.8597828432122,9.16278442918146,state,l_1m,x_z1,all 50 states,50
+2022,21.2954061719182,5.61188301679893,state,l_1m,x_z1,all 50 states,50
+2012,2.34995259063508,7.43365549106078,state,l_1m,x_z1,other 46 (no CA NY FL TX),46
+2013,-7.16742393004824,6.2922051723038,state,l_1m,x_z1,other 46 (no CA NY FL TX),46
+2014,-3.93728974595409,4.88943889433158,state,l_1m,x_z1,other 46 (no CA NY FL TX),46
+2015,-5.82873537966597,3.34167872157247,state,l_1m,x_z1,other 46 (no CA NY FL TX),46
+2016,-2.05454963628645,2.02713046295566,state,l_1m,x_z1,other 46 (no CA NY FL TX),46
+2017,0,0,state,l_1m,x_z1,other 46 (no CA NY FL TX),46
+2018,7.03130442616446,1.85495577851605,state,l_1m,x_z1,other 46 (no CA NY FL TX),46
+2019,9.84283122288328,2.06643203299874,state,l_1m,x_z1,other 46 (no CA NY FL TX),46
+2020,16.071084504618,4.16592058224401,state,l_1m,x_z1,other 46 (no CA NY FL TX),46
+2021,25.989569759161,4.60126520338591,state,l_1m,x_z1,other 46 (no CA NY FL TX),46
+2022,26.7659312830791,4.60584272018616,state,l_1m,x_z1,other 46 (no CA NY FL TX),46

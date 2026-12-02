@@ -41,8 +41,13 @@ The login node is a shell, not a compute host. Anything heavier than `ls`/`git`/
 
 Inside tmux pane `ptax`:
 ```bash
-salloc --partition=devel --time=06:00:00 --cpus-per-task=4 --mem=60G
+salloc --account=pi_johng --partition=devel --time=06:00:00 --cpus-per-task=4 --mem=60G
 ```
+
+**Account (user instruction 2026-11-02): every job is charged to `pi_johng`.** `jr2728` has two associations, `pi_csl53` (the
+default) and `pi_johng`; always pass `--account=pi_johng` to `salloc`/`sbatch`/`srun`. Belt and braces on Bouchet (do not rely on the environment alone):
+`~/.bashrc` exports `SBATCH_ACCOUNT=SALLOC_ACCOUNT=SLURM_ACCOUNT=pi_johng` (added 2026-11-02), every `*.sbatch` template under `~/ptax_explore`
+has `#SBATCH --account=pi_johng`, and `jobsize.sh` prints `--account=pi_johng` with the size. Verify with `squeue -u jr2728 -o "%i %a"`.
 
 **Bouchet limits (verified 2026-10-08):**
 - **Login node: 1 core and 1 GB RAM per user** (hard cgroup limit). Only `ls`, `git`, editing, `squeue`/`sbatch`.
@@ -64,12 +69,20 @@ salloc --partition=devel --time=06:00:00 --cpus-per-task=4 --mem=60G
   **largest size that is allocatable right now without waiting**, capped at **16 CPUs, 320G**. Measured on the 2019 jobs at up to
   40c/640G: peak memory 60–300G, CPU efficiency 2–48% (I/O-bound reads of the DB; extra cores barely shorten jobs). Raise the cap
   with `MAXC=40 MAXG=640 ~/ptax_explore/jobsize.sh ...` only for queries that need it (e.g. all-years panel joins).
-  If nothing larger starts without waiting, use **4 cores / 64G** and let it queue. `~/ptax_explore/jobsize.sh HH:MM:SS`
+  If nothing larger starts without waiting, use **4 cores / 64G** — but only if that starts now (next rule). `~/ptax_explore/jobsize.sh HH:MM:SS`
   implements this: it picks the `day` node with the most free CPUs and memory (idle/mixed, including `mixed-`), caps at 16/320G,
   and accepts the size if `sbatch --test-only` estimates a start no later than the 4c/64G baseline (+2 min); otherwise
   it halves the request, falling back to `--cpus-per-task=4 --mem=64G`. (`--test-only` adds a constant ~40 min to every
   estimate, so only the comparison with the baseline is meaningful.) QOS `part_day` per-user caps: 1500 CPUs, 20000G, 24h.
   Free memory, not CPUs, is usually the binding constraint on `day` nodes.
+- **Jobs must start now, and say so (user instruction, 2026-11-05):**
+  - Launch only jobs that start within about a minute. No queueing for later unless the user asks for an overnight or later run.
+  - `srun`/`salloc`: add `--immediate=60`, which fails instead of waiting.
+  - `sbatch`: run `squeue -j ID -o "%T %R %N"` about 60 s after submitting. Still PENDING → `scancel`.
+  - Then report to the user: the pending reason, what would fit now (`sinfo -p day,devel -o "%P %D %C"`, `jobsize.sh`), and ask.
+  - After every launch, state RUNNING or not, with job ID, node and size. A bare "submitted" doesn't count.
+  - Check `squeue -u jr2728` before using `devel`: its 4-CPU per-user budget is shared by all sessions. If another session's job holds it, say so instead of submitting, and offer a `day` job if one starts now.
+  - Also don't let your own probe hold devel longer than needed: it blocks other sessions' jobs (pending `QOSMaxCpuPerUserLimit`).
 - **Storage (verified 2026-10-13):** home `/home/jr2728` 125 GiB personal, backed up → default for our outputs
   (`~/ptax_explore/samples/`). `/nfs/roberts/project/pi_csl53/jr2728` exists but group project quota is at 92% — avoid.
   `/nfs/roberts/scratch/pi_csl53/jr2728` is purged after 30 days.

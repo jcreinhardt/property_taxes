@@ -1,0 +1,20 @@
+Permutation placebo for Diop & Green Figure 10 (06), SOI 2011-2019, 22050 dyad-years, 500 draws, set.seed(1). Coefficients: dSALT x year, k households per dyad per unit dSALT, ref 2011.
+(A) flows permuted across dyads within year (n1_rev = permuted n1 of the reverse dyad), dSALT and controls unchanged; also with dSALT fixed at TY2017.
+(B) SALT state labels permuted (whole series, same map for o and d), flows and controls unchanged.
+size_white = share of draws with |White t| > 1.96 (nominal 0.05); p_perm = share of permuted coefficients >= actual; p_perm_abs = share with |b| >= |actual|.
+
+  scheme            y     year | actual b (t) | perm b mean sd      [2.5, 97.5]      | perm t mean sd      [2.5, 97.5]      | size  p_perm p_abs 
+  A flows           emig  2018 |  +18.3 (2.43) |       -0.82    6.00 [ -12.8,  +11.4] |       -0.14    1.02 [ -2.18,  +1.88] | 0.064  0.002  0.002
+  A flows           emig  2019 |  +23.7 (2.93) |       -0.34    6.20 [ -11.7,  +12.5] |       -0.05    0.98 [ -1.87,  +1.90] | 0.042  0.000  0.000
+  A flows           net   2018 |  +21.3 (5.11) |       -1.43   11.86 [ -24.7,  +22.2] |       -0.18    1.42 [ -2.94,  +2.71] | 0.190  0.032  0.088
+  A flows           net   2019 |  +35.3 (6.53) |       -0.48   12.25 [ -22.8,  +25.4] |       -0.05    1.37 [ -2.66,  +2.73] | 0.162  0.002  0.002
+  A flows, dSALT17  emig  2018 |   +3.6 (0.75) |       -0.53    3.94 [  -8.3,   +7.2] |       -0.14    1.02 [ -2.18,  +1.91] | 0.058  0.138  0.354
+  A flows, dSALT17  emig  2019 |   +7.2 (1.43) |       -0.31    4.10 [  -7.7,   +7.9] |       -0.08    1.00 [ -1.88,  +1.87] | 0.040  0.038  0.074
+  A flows, dSALT17  net   2018 |   +8.8 (3.94) |       -1.05    7.82 [ -16.2,  +14.7] |       -0.20    1.44 [ -2.94,  +2.71] | 0.188  0.106  0.268
+  A flows, dSALT17  net   2019 |  +15.9 (5.47) |       -0.61    8.11 [ -15.6,  +15.2] |       -0.11    1.40 [ -2.70,  +2.65] | 0.162  0.020  0.046
+  B treatment       emig  2018 |  +18.3 (2.43) |       -0.03    6.25 [ -14.0,  +11.3] |       +0.04    1.36 [ -2.75,  +2.62] | 0.152  0.000  0.002
+  B treatment       emig  2019 |  +23.7 (2.93) |       +0.05    6.37 [ -14.9,  +11.0] |       +0.05    1.28 [ -2.65,  +2.45] | 0.122  0.000  0.000
+  B treatment       net   2018 |  +21.3 (5.11) |       +0.01    4.74 [  -9.0,   +9.0] |       -0.04    2.15 [ -4.18,  +3.62] | 0.404  0.000  0.000
+  B treatment       net   2019 |  +35.3 (6.53) |       +0.03    7.37 [ -14.7,  +14.0] |       -0.09    2.49 [ -4.80,  +4.45] | 0.498  0.000  0.000
+
+Flows under (A): mean n1 within year preserved, so emig keeps its mean; dsalt, controls and FE unchanged.

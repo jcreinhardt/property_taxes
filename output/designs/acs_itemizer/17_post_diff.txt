@@ -1,0 +1,55 @@
+Post x (DIFF_o - DIFF_d): per 1,000 origin returns per pp of the change differential, their controls, origin + year FE. SEs: White | origin | origin + destination | pair | three-way pair + origin-year + destination-year (Moretti-Wilson). eps_2y = stock elasticity cumulative 2018-19 (= 2 x -(1-ATR) n_d b / 10), 95% CI under pair and three-way SEs.
+                 source                 sample         pre outcome
+                 <char>                 <char>      <char>  <char>
+ 1:         SOI returns dyads with NY CA FL TX pre 2015-17  emig_r
+ 2:         SOI returns dyads with NY CA FL TX pre 2015-17   net_r
+ 3:         SOI returns dyads with NY CA FL TX pre 2011-17  emig_r
+ 4:         SOI returns dyads with NY CA FL TX pre 2011-17   net_r
+ 5:         SOI returns        all other dyads pre 2015-17  emig_r
+ 6:         SOI returns        all other dyads pre 2015-17   net_r
+ 7:         SOI returns        all other dyads pre 2011-17  emig_r
+ 8:         SOI returns        all other dyads pre 2011-17   net_r
+ 9: ACS household heads dyads with NY CA FL TX pre 2015-17  emig_r
+10: ACS household heads dyads with NY CA FL TX pre 2015-17   net_r
+11: ACS household heads dyads with NY CA FL TX pre 2011-17  emig_r
+12: ACS household heads dyads with NY CA FL TX pre 2011-17   net_r
+13: ACS household heads        all other dyads pre 2015-17  emig_r
+14: ACS household heads        all other dyads pre 2015-17   net_r
+15: ACS household heads        all other dyads pre 2011-17  emig_r
+16: ACS household heads        all other dyads pre 2011-17   net_r
+                                                 b eps_2y        ci_pair
+                                            <char>  <num>         <char>
+ 1: +0.046 (0.062 | 0.011 | 0.018 | 0.011 | 0.149)  -0.37 [-0.54, -0.20]
+ 2: +0.089 (0.054 | 0.024 | 0.055 | 0.015 | 0.078)  -0.71 [-0.95, -0.47]
+ 3: +0.029 (0.045 | 0.012 | 0.020 | 0.011 | 0.111)  -0.24 [-0.40, -0.07]
+ 4: +0.129 (0.039 | 0.031 | 0.055 | 0.020 | 0.069)  -1.04 [-1.36, -0.72]
+ 5: +0.010 (0.035 | 0.009 | 0.015 | 0.008 | 0.017)  -0.08  [-0.19, 0.04]
+ 6: +0.009 (0.013 | 0.005 | 0.010 | 0.005 | 0.018)  -0.07  [-0.14, 0.01]
+ 7: +0.019 (0.029 | 0.008 | 0.019 | 0.006 | 0.022)  -0.14 [-0.23, -0.05]
+ 8: +0.030 (0.011 | 0.007 | 0.011 | 0.007 | 0.012)  -0.22 [-0.33, -0.11]
+ 9: +0.057 (0.044 | 0.028 | 0.026 | 0.024 | 0.082)  -0.46 [-0.84, -0.07]
+10: +0.087 (0.057 | 0.045 | 0.062 | 0.039 | 0.118)  -0.70 [-1.32, -0.09]
+11: +0.090 (0.036 | 0.030 | 0.034 | 0.021 | 0.063)  -0.73 [-1.06, -0.39]
+12: +0.145 (0.049 | 0.039 | 0.069 | 0.032 | 0.083)  -1.17 [-1.67, -0.66]
+13: -0.004 (0.027 | 0.010 | 0.012 | 0.011 | 0.027)   0.03  [-0.14, 0.19]
+14: +0.005 (0.021 | 0.015 | 0.020 | 0.017 | 0.019)  -0.04  [-0.29, 0.22]
+15: +0.030 (0.024 | 0.013 | 0.018 | 0.010 | 0.014)  -0.22 [-0.37, -0.07]
+16: +0.039 (0.018 | 0.016 | 0.020 | 0.015 | 0.018)  -0.29 [-0.50, -0.07]
+           ci_3way
+            <char>
+ 1:  [-2.72, 1.98]
+ 2:  [-1.94, 0.51]
+ 3:  [-1.98, 1.51]
+ 4:  [-2.13, 0.05]
+ 5:  [-0.32, 0.17]
+ 6:  [-0.33, 0.20]
+ 7:  [-0.46, 0.18]
+ 8: [-0.40, -0.04]
+ 9:  [-1.75, 0.84]
+10:  [-2.56, 1.16]
+11:  [-1.72, 0.27]
+12:  [-2.47, 0.14]
+13:  [-0.37, 0.42]
+14:  [-0.31, 0.24]
+15: [-0.43, -0.01]
+16: [-0.55, -0.03]

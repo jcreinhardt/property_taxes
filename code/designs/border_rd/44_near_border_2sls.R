@@ -19,13 +19,23 @@
 #   GAP=xabs (user, 2026-11-10, after the absolute gap's weak first stage): the same maximum over reachable tracts in another
 #     state only (state = first two digits of the tract id); 0 when the tract reaches tracts with a 2016 rate but none across a
 #     state line (no cross-border option within 30 min); outputs with suffix _xabs.
+#   GAP=dist (user, 2026-11-10): the gap between school districts instead of tracts, on either side of the state line.
+#     r_j = 2016 district median effective rate = sales-weighted median of the 2016 tract medians above (weights: 2016 sales
+#     n_sales; tract -> district (leaid) from data/built/geo/iv_tract.parquet; districts with >= 20 sales, as border_iv/04).
+#     District j is reachable from tract i if any tract of j (j != i's own district) is within 30 min of i. G_i = max over
+#     reachable j with a rate of |r_own(i) - r_j|; 0 if i reaches tracts but no other district with a rate; missing if the own
+#     district has no rate. GAP=distlow: r_own - lowest reachable district rate; GAP=disthigh: highest reachable - r_own (signed
+#     readings of "maximum differential"; 0 if no other district). Outputs c56_near_border_2sls_dist[low|high].
 # Outputs (output/designs/border_rd/): c54_near_border_2sls[_abs].csv, .txt, figures/c54_near_border_2sls[_abs].png.
 suppressPackageStartupMessages({library(data.table); library(DBI); library(fixest); library(ggplot2)})
 source("code/R/paths.R"); OUT <- out_dir("designs/border_rd"); invisible(out_dir("designs/border_rd/figures")); MX <- 50; REF <- 2017; TMIN <- 30
-GAP <- Sys.getenv("GAP", "signed"); stopifnot(GAP %in% c("signed", "abs", "xabs")); SF <- if (GAP == "signed") "" else paste0("_", GAP)
+GAP <- Sys.getenv("GAP", "signed"); stopifnot(GAP %in% c("signed", "abs", "xabs", "dist", "distlow", "disthigh")); PFX <- if (grepl("^dist", GAP)) "c56" else "c54"; SF <- if (GAP == "signed") "" else paste0("_", GAP)
 GDEF <- switch(GAP, abs = sprintf("largest |own - neighbour| 2016 median effective rate among tracts within %d min by car (pp)", TMIN),
   xabs = sprintf("largest |own - neighbour| 2016 median effective rate among tracts in another state within %d min by car, 0 if none (pp)", TMIN),
-  signed = sprintf("own 2016 median effective rate - lowest 2016 rate among tracts within %d min by car (pp)", TMIN))
+  signed = sprintf("own 2016 median effective rate - lowest 2016 rate among tracts within %d min by car (pp)", TMIN),
+  dist = sprintf("largest |own - other| 2016 school-district median effective rate among districts with a tract within %d min by car, any state, 0 if none (pp)", TMIN),
+  distlow = sprintf("own school district's 2016 median effective rate - lowest among districts with a tract within %d min by car, any state, 0 if none (pp)", TMIN),
+  disthigh = sprintf("highest 2016 school-district median effective rate among districts with a tract within %d min by car, any state, - own district's, 0 if none (pp)", TMIN))
 d <- readRDS(file.path(DATA, "built/geo/low_side_balance_tracts.rds"))[dist_mi < MX]
 metro <- fread(file.path(OUT, "c22_low_side_metro_pairs.csv"))$pair
 d <- d[!pair %in% metro][, d10 := dist_mi / 10]
@@ -35,8 +45,20 @@ con <- db_mem(); duckdb::duckdb_register(con, "r", r16); duckdb::duckdb_register
 nb <- as.data.table(dbGetQuery(con, sprintf("SELECT m.o tract, count(*) n_nb16, min(b.r) r_min, max(abs(a.r - b.r)) abs_max,
   count(*) FILTER (WHERE substr(m.o, 1, 2) <> substr(m.d, 1, 2)) n_x16, max(abs(a.r - b.r)) FILTER (WHERE substr(m.o, 1, 2) <> substr(m.d, 1, 2)) xabs_max FROM '%s/data/external/csds_ttm/tract_drive_le90.parquet' m
   JOIN s ON s.tract = m.o JOIN r a ON a.tract = m.o JOIN r b ON b.tract = m.d WHERE m.o <> m.d AND m.m <= %d GROUP BY 1", ROOT, TMIN)))
+if (grepl("^dist", GAP)) { # district rates from the 2016 tract medians, and the districts each sample tract reaches within TMIN
+  tl <- as.data.table(dbGetQuery(con, sprintf("SELECT tract, leaid FROM '%s/data/built/geo/iv_tract.parquet' WHERE leaid IS NOT NULL", ROOT)))
+  rs <- merge(readRDS(file.path(DATA, "built/corelogic/tract_year.rds"))[y == 2016 & n >= 50 & is.finite(eff50) & n_sales > 0, .(tract, r = 100 * eff50, w = n_sales)], tl, by = "tract")
+  dr <- rs[, .(ns = sum(w), rd = { o <- order(r); m <- r[o]; cw <- cumsum(w[o]) / sum(w); m[which(cw >= .5)[1]] }), by = leaid][ns >= 20, .(leaid, rd)]
+  duckdb::duckdb_register(con, "tl", tl); duckdb::duckdb_register(con, "dr", dr); duckdb::duckdb_register(con, "so", d[, .(tract, leaid)])
+  nbd <- as.data.table(dbGetQuery(con, sprintf("WITH e AS (SELECT DISTINCT m.o tract, so.leaid own, tl.leaid nb FROM '%s/data/external/csds_ttm/tract_drive_le90.parquet' m
+    JOIN so ON so.tract = m.o LEFT JOIN tl ON tl.tract = m.d WHERE m.o <> m.d AND m.m <= %d)
+    SELECT e.tract, count(*) n_reach, count(dr.rd) n_dist16, min(dr.rd) rd_min, max(dr.rd) rd_max FROM e LEFT JOIN dr ON dr.leaid = e.nb AND e.nb <> e.own GROUP BY 1", ROOT, TMIN)))
+  nbd <- merge(merge(d[, .(tract, leaid)], dr, by = "leaid", all.x = TRUE), nbd, by = "tract", all.x = TRUE)[, .(tract, rd_own = rd, n_reach, n_dist16, rd_min, rd_max)] }
 DBI::dbDisconnect(con, shutdown = TRUE)
-d <- merge(merge(d, r16[, .(tract, r16 = r)], by = "tract", all.x = TRUE), nb, by = "tract", all.x = TRUE)[, G := switch(GAP, abs = abs_max, xabs = fifelse(is.finite(abs_max) & is.na(xabs_max), 0, xabs_max), signed = r16 - r_min)]
+d <- merge(merge(d, r16[, .(tract, r16 = r)], by = "tract", all.x = TRUE), nb, by = "tract", all.x = TRUE)[, G := switch(GAP, abs = abs_max, xabs = fifelse(is.finite(abs_max) & is.na(xabs_max), 0, xabs_max), signed = r16 - r_min, NA_real_)]
+if (grepl("^dist", GAP)) { d <- merge(d, nbd, by = "tract", all.x = TRUE)
+  d[, Gx := fifelse(is.finite(abs_max) & is.na(xabs_max), 0, xabs_max)]   # the cross-state tract gap of GAP=xabs, for comparison
+  d[, G := fifelse(is.na(rd_own) | is.na(n_reach), NA_real_, fifelse(n_dist16 == 0, 0, switch(GAP, dist = pmax(abs(rd_own - rd_min), abs(rd_own - rd_max)), distlow = rd_own - rd_min, disthigh = rd_max - rd_own)))] }
 cat(sprintf("sample: %d tracts in %d pairs | 2016 rate: %d | >= 1 reachable tract with a 2016 rate: %d | G defined: %d (median neighbours %d)\n",
             nrow(d), uniqueN(d$pair), sum(is.finite(d$r16)), sum(is.finite(d$r_min)), sum(is.finite(d$G)), as.integer(median(d$n_nb16, na.rm = TRUE))))
 fs0 <- feols(G ~ d10 | pair, d[is.finite(G)], cluster = ~cty)
@@ -58,13 +80,18 @@ addv(P$f, c(lptax = "log property tax per pupil (F-33 district)", lloc = "log lo
             lspend = "log current spending per pupil (F-33 district)", lenr = "log enrolment (F-33 district)"), "district", "leaid", "cty")
 addv(P$sd, c(lptax = "log property tax, school districts in county (CoG)", ltax = "log total tax, school districts in county (CoG)"), "county", "cty", "cty")
 addv(P$ar, c(lptax = "log property tax, all local govts in county (CoG, census years)", ltax = "log total tax, all local govts (CoG, census years)", lexp = "log expenditure, all local govts (CoG, census years)"), "county", "cty", "cty")
-res <- rbindlist(res)[order(unit, outcome, y)]; fwrite(res, file.path(OUT, paste0("c54_near_border_2sls", SF, ".csv")))
-sink(file.path(OUT, paste0("c54_near_border_2sls", SF, ".txt")), split = TRUE)
+res <- rbindlist(res)[order(unit, outcome, y)]; fwrite(res, file.path(OUT, paste0(PFX, "_near_border_2sls", SF, ".csv")))
+sink(file.path(OUT, paste0(PFX, "_near_border_2sls", SF, ".txt")), split = TRUE)
 cat(sprintf("2SLS of 13's design: G = %s, instrumented by distance / 10 mi.\n", GDEF))
 cat(sprintf("Rural pairs, low-tax side, within %d mi: %d tracts, %d pairs, G defined for %d. Unit FE + pair x year FE, SE by county, %d = 0.\n\n", MX, nrow(d), uniqueN(d$pair), sum(is.finite(d$G)), REF))
 cat("G (pp), tracts:\n"); print(round(quantile(d$G, c(.1, .25, .5, .75, .9), na.rm = TRUE), 3))
 if (GAP == "xabs") { cat("tracts with a cross-border tract within", TMIN, "min, by distance to the line:\n")
   print(d[is.finite(G), .(tracts = .N, with_cross = sum(n_x16 > 0, na.rm = TRUE), mean_G = round(mean(G), 3)), keyby = .(dist = cut(dist_mi, c(0, 5, 10, 20, 30, 50), include.lowest = TRUE))]) }
+if (grepl("^dist", GAP)) { cat("G by distance to the line (with_other = tracts reaching >= 1 other district with a rate within", TMIN, "min):\n")
+  print(d[is.finite(G), .(tracts = .N, with_other = sum(n_dist16 > 0), sh_G_pos = round(mean(G > 0), 3), sh_G_nonzero = round(mean(G != 0), 3), mean_G = round(mean(G), 3), mean_n_dist = round(mean(n_dist16), 1)), keyby = .(dist = cut(dist_mi, c(0, 5, 10, 20, 30, 50), include.lowest = TRUE))])
+  cat(sprintf("share of tracts with G > 0: %.3f | G != 0: %.3f | own district without a rate: %d | no reachable tract: %d\n", mean(d$G > 0, na.rm = TRUE), mean(d$G != 0, na.rm = TRUE), sum(is.na(d$rd_own)), sum(is.na(d$n_reach))))
+  cat(sprintf("correlation with the cross-state tract gap of GAP=xabs: %.3f (N = %d); within pair (both demeaned by pair): %.3f\n", d[is.finite(G) & is.finite(Gx), cor(G, Gx)], d[is.finite(G) & is.finite(Gx), .N],
+              d[is.finite(G) & is.finite(Gx)][, `:=`(a = G - mean(G), b = Gx - mean(Gx)), by = pair][, cor(a, b)])) }
 cat(sprintf("\nFirst stage, cross-section (tracts): G on distance / 10 mi | pair FE: %.4f (SE %.4f, t %.1f, F %.1f), N = %d\n", coef(fs0)[1], se(fs0)[1], coef(fs0)[1] / se(fs0)[1], (coef(fs0)[1] / se(fs0)[1])^2, nobs(fs0)))
 for (k in c("leaid", "cty")) { u <- if (k == "leaid") P$dis else P$cnt; f <- feols(G ~ d10 | pair, u[is.finite(G)], cluster = ~pair)
   cat(sprintf("First stage, %s (population-weighted G and distance): %.4f (SE %.4f, t %.1f), N = %d (SE by pair)\n", if (k == "leaid") "districts" else "counties", coef(f)[1], se(f)[1], coef(f)[1] / se(f)[1], nobs(f))) }
@@ -82,4 +109,4 @@ g <- ggplot(pl, aes(y, b)) + geom_hline(yintercept = 0, colour = "grey70") + geo
        subtitle = sprintf("gap = %s\ninstrument distance / 10 mi x year; first stage %.3f pp per 10 mi (t %.1f); %d tracts in %d pairs",
                           GDEF, coef(fs0)[1], coef(fs0)[1] / se(fs0)[1], sum(is.finite(d$G)), uniqueN(d$pair))) +
   theme_minimal(base_size = 8) + theme(strip.text = element_text(size = 6.5))
-ggsave(file.path(OUT, paste0("figures/c54_near_border_2sls", SF, ".png")), g, width = 11, height = 10, dpi = 150, bg = "white")
+ggsave(file.path(OUT, paste0("figures/", PFX, "_near_border_2sls", SF, ".png")), g, width = 11, height = 10, dpi = 150, bg = "white")

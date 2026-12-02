@@ -2406,6 +2406,21 @@ Notebook `notebook/2026-10-27-state-tax-changes-and-migration/`; build `code/bui
 - **Reforms (net rate, two years before → after):** KS 2013 cut −0.32, −0.43 → −0.48, −0.24; KS 2017 reversal −0.64, −0.78 → −0.43, −0.46; NC 2014 cut +0.35, +0.34 → +0.26, +0.25; IL 2015 expiry −0.62, −0.75 → −0.46, −0.80; IL 2017 increase −0.80, −1.27 → −0.84, −0.79; ME 2016 cut +0.15, −0.11 → +0.29, +0.96. Net migration improves after the two increases and does not after the cuts.
 - **Reading:** no within-state response to tax law in this period; the cross-state gradient is levels. The legislated changes are small (14% of state-years move by more than 0.1 pp) and mostly cuts in states already gaining people. Open: a state-specific household mix for the law-only rate; a rate for the AGI ≥ $200k group where the literature finds the response.
 
+### 4.46 Budget-first vs rate-first tax areas (2026-11-04)
+Notebook `notebook/2026-11-04-levy-vs-rate-regimes`. SOM `code/build/corelogic/som/n_levy_regime.sbatch` (job 3944304, 4c/96G, 8 min) → `data/built/corelogic/levyreg/`; local `code/build/corelogic/13_levy_regime.R`.
+- **Test:** per tax area, log levy growth on log AV growth, both on the parcels present in the area in t-1 and t (no new construction, no division bias). Slope 0 = levy fixed, rate adjusts; slope 1 = rate fixed.
+- **Result:** national pooled slope 0.34 (SE 0.01; 78k areas, 741k area-years 2013–24). Levy-limit states near 0 (IA −0.01, AZ 0.02, NY 0.07, NJ 0.08, MA 0.14, WI 0.15, WA 0.23); CA 0.82, OR 0.82, PA 0.81, OK 0.94, WV 1.10; TX 0.37, IL 0.41, FL 0.68. Year FE change little.
+- **Per area:** 24% of parcels budget-first, 19% mixed, 18% rate-first, 21% imprecise, 18% without AV variation (PA, OR, half of NY/NJ: no reassessment).
+- **Caveats:** the bill stacks all overlying levies; noise in AV growth biases towards 0.
+
+### 4.47 SOI state files: Diop & Green as event studies, the big four, movers' income, migration elasticities (2026-11-06)
+Notebook: `notebook/2026-11-06-soi-state-migration-elasticities/`; report `text/reports/2026-11-06_soi_state_migration_salt_cap.md`; scripts `designs/exposure_did/20-22` + `soi_state_panels.R`.
+- **Replication:** their Post x HighSALT (post = files 1819+1920) gives out 0.42-0.44k, net 0.45-0.46k per dyad-year here (theirs 0.63 / 0.48); the six states' flows rise on a line from 2012 (+0.13k per dyad per year; +1.5%/yr in logs) and the 2018-19 files are on it; logs/rates: +2.8% (1.5) vs 2013-16, -2.6% vs trend.
+- **Exclusions:** without the 12 dyads among CA NY FL TX 85% of the levels effect remains; without every dyad touching the four (CT PA MA IL vs 42) a fifth remains in levels (on a pre-trend) and nothing in logs (+0.015 (0.015); -0.000 (0.027) in 2020-22) or rates.
+- **Movers:** leavers from the six states no richer relative to stayers in 2018-19 (-0.001 (0.013)), +12% (3) in 2020-22; exemptions per return +1.2% (0.3) from 2018; share to no-income-tax states on trend; stock of >= $1m returns -5.6% (1.9) in TY2018-19, -14% (5.5) 2020-22, six states' national share 43.2% -> 37.9% (2016 -> 2022), confounded by income growth (national >= $1m +44% TY2021, -8.5% TY2022; FL/TX +51%/+38% in TY2017).
+- **Elasticities (x = cap-induced log change in 1-ATR, NY -0.015, per itemiser x3):** Moretti & Wilson form (lodds ~ Post x dx | dyad + year, coefficient = eta, e = eta(1-P), P = 0.030): e = 0.3 (2.2) pre-COVID, 4.8 (2.5) on their post files, 7.8 (3.3) 2020-22, 2SLS on the realised differential the same (first stage 0.8-1.0), broad exclusion wrong-signed; out-rate -9.4 (1.8) vs 2013-16, +1.1 vs trend pre-COVID; dyad log-odds -0.6 (1.5) / per itemiser -0.1 (0.5); 2020-22 dyad +7.1 (2.9) all beyond trend, gone in the broad exclusion; top-bracket stock elasticities 4-21 are upper bounds (income growth); realised-rate OLS wrong-signed. The SOI state files bound the all-filer response to the state-average change; no top-income elasticity.
+- **Data:** 69 suppressed dyad-years carry -1 in the source (set to NA here; scripts 16/19 used them as counts); SOI classifies by the address on the return as filed.
+
 ### 4.48 Effective-rate variance: nominal rate vs assessment ratio, by school district (2026-11-02)
 
 `code/designs/assessment_lag/01_ratio_variance_decomposition.R` on the laptop copies of `kpanel/sales_YYYY.parquet` (48.5m arm's-length
