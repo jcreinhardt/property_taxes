@@ -1,0 +1,81 @@
+source,outcome,treatment,weighting,spec,slope,se,n,n_pairs
+corelogic,eff,current: D from 2017 (same sample),length,raw (across points),-0.186993226092262,0.0656997710311918,2182,67
+corelogic,eff,current: D from 2017 (same sample),length,pair FE (within),-0.399602621159228,0.0732959653022924,2182,67
+corelogic,eff,current: D from 2017 (same sample),DL,raw (across points),-0.18071605252574,0.0576313785720369,2182,67
+corelogic,eff,current: D from 2017 (same sample),DL,pair FE (within),-0.31710447820149,0.0712727673427524,2182,67
+corelogic,eff,(a) D from 2014-16 levels,length,raw (across points),-0.13079920224314,0.0646439886954754,2182,67
+corelogic,eff,(a) D from 2014-16 levels,length,pair FE (within),-0.251796134433455,0.0687227910186288,2182,67
+corelogic,eff,(a) D from 2014-16 levels,DL,raw (across points),-0.139992169433434,0.0549306990587719,2182,67
+corelogic,eff,(a) D from 2014-16 levels,DL,pair FE (within),-0.206001265626164,0.0639693738712323,2182,67
+corelogic,eff,"(b) split sample: D from half A, rate delta from half B",length,raw (across points),-0.171712779988671,0.0777886067886333,2161,65
+corelogic,eff,"(b) split sample: D from half A, rate delta from half B",length,pair FE (within),-0.25883258896146,0.0977083150629418,2161,65
+corelogic,eff,"(b) split sample: D from half A, rate delta from half B",DL,raw (across points),-0.226724029782858,0.0527778280578837,2161,65
+corelogic,eff,"(b) split sample: D from half A, rate delta from half B",DL,pair FE (within),-0.268179313184366,0.097862631178275,2161,65
+corelogic,eff,(c) D from the nominal rate 2016-17,length,raw (across points),0.0338555565461284,0.0322788110319766,2182,67
+corelogic,eff,(c) D from the nominal rate 2016-17,length,pair FE (within),-0.0993527455786105,0.0988114529794615,2182,67
+corelogic,eff,(c) D from the nominal rate 2016-17,DL,raw (across points),0.0418128519019801,0.0214764563598804,2182,67
+corelogic,eff,(c) D from the nominal rate 2016-17,DL,pair FE (within),-0.0265410367345474,0.0800393357337061,2182,67
+corelogic,lp50,current: D from 2017 (same sample),length,raw (across points),0.0614691348815174,0.0549931795880008,2182,67
+corelogic,lp50,current: D from 2017 (same sample),length,pair FE (within),0.111133362925086,0.0459643637876699,2182,67
+corelogic,lp50,current: D from 2017 (same sample),DL,raw (across points),0.0570894749310019,0.0302458326198329,2182,67
+corelogic,lp50,current: D from 2017 (same sample),DL,pair FE (within),0.132009597879087,0.0174898672799776,2182,67
+corelogic,lp50,(a) D from 2014-16 levels,length,raw (across points),0.0243317292899532,0.0476770358532555,2182,67
+corelogic,lp50,(a) D from 2014-16 levels,length,pair FE (within),0.0486506272444286,0.0365336207485808,2182,67
+corelogic,lp50,(a) D from 2014-16 levels,DL,raw (across points),0.0467298017920166,0.0274742577690246,2182,67
+corelogic,lp50,(a) D from 2014-16 levels,DL,pair FE (within),0.100742599540378,0.0151098261285203,2182,67
+corelogic,lp50,"(b) split sample: D from half A, rate delta from half B",length,raw (across points),0.0653639568813795,0.0544251143457569,2182,67
+corelogic,lp50,"(b) split sample: D from half A, rate delta from half B",length,pair FE (within),0.102123025526552,0.0450540076577384,2182,67
+corelogic,lp50,"(b) split sample: D from half A, rate delta from half B",DL,raw (across points),0.05788864465352,0.0301415779817527,2182,67
+corelogic,lp50,"(b) split sample: D from half A, rate delta from half B",DL,pair FE (within),0.131129322299175,0.017814727747554,2182,67
+corelogic,lp50,(c) D from the nominal rate 2016-17,length,raw (across points),-0.0521634672418538,0.0313693773168459,2182,67
+corelogic,lp50,(c) D from the nominal rate 2016-17,length,pair FE (within),-0.0148635284044103,0.0506713619705589,2182,67
+corelogic,lp50,(c) D from the nominal rate 2016-17,DL,raw (across points),-0.0258763961894997,0.0177333333637886,2182,67
+corelogic,lp50,(c) D from the nominal rate 2016-17,DL,pair FE (within),0.0359620044864641,0.0433150877110597,2182,67
+prices,hed,current: D from 2017 (same sample),length,raw (across points),0.0452831081705566,0.0441043567371654,2182,67
+prices,hed,current: D from 2017 (same sample),length,pair FE (within),0.068631267755286,0.0269710991506093,2182,67
+prices,hed,current: D from 2017 (same sample),DL,raw (across points),0.0634689052343948,0.0297945314881435,2182,67
+prices,hed,current: D from 2017 (same sample),DL,pair FE (within),0.0842665853972469,0.0197267812451143,2182,67
+prices,hed,(a) D from 2014-16 levels,length,raw (across points),0.011497812509375,0.043557632567355,2182,67
+prices,hed,(a) D from 2014-16 levels,length,pair FE (within),0.0433606903803407,0.0297831557154656,2182,67
+prices,hed,(a) D from 2014-16 levels,DL,raw (across points),0.0484997196550327,0.0285001041032592,2182,67
+prices,hed,(a) D from 2014-16 levels,DL,pair FE (within),0.0700969206402442,0.0183599655393376,2182,67
+prices,hed,"(b) split sample: D from half A, rate delta from half B",length,raw (across points),0.0430012485929188,0.0452192865231476,2182,67
+prices,hed,"(b) split sample: D from half A, rate delta from half B",length,pair FE (within),0.0578345975763908,0.0195645275784028,2182,67
+prices,hed,"(b) split sample: D from half A, rate delta from half B",DL,raw (across points),0.0638456632975729,0.0301852098301598,2182,67
+prices,hed,"(b) split sample: D from half A, rate delta from half B",DL,pair FE (within),0.0802659413592063,0.0182946568804068,2182,67
+prices,hed,(c) D from the nominal rate 2016-17,length,raw (across points),-0.0364829414896553,0.0240912001072202,2182,67
+prices,hed,(c) D from the nominal rate 2016-17,length,pair FE (within),0.00120771448076338,0.0406922827377977,2182,67
+prices,hed,(c) D from the nominal rate 2016-17,DL,raw (across points),-0.0180935796693256,0.0207477470996499,2182,67
+prices,hed,(c) D from the nominal rate 2016-17,DL,pair FE (within),0.0354552541771771,0.0307635161248342,2182,67
+district,lspend,current: D from 2017 (same sample),length,raw (across points),-0.0144248133173957,0.0162774154721484,2182,67
+district,lspend,current: D from 2017 (same sample),length,pair FE (within),-0.0439554906042013,0.0255243793379427,2182,67
+district,lspend,current: D from 2017 (same sample),DL,raw (across points),-0.0216187660358399,0.0149540241903516,2182,67
+district,lspend,current: D from 2017 (same sample),DL,pair FE (within),-0.0390733404215095,0.0216697301939365,2182,67
+district,lspend,(a) D from 2014-16 levels,length,raw (across points),-0.00722862606809531,0.0160201138451314,2182,67
+district,lspend,(a) D from 2014-16 levels,length,pair FE (within),-0.0358099368125982,0.0249931510762456,2182,67
+district,lspend,(a) D from 2014-16 levels,DL,raw (across points),-0.0157739944766651,0.0149174238284989,2182,67
+district,lspend,(a) D from 2014-16 levels,DL,pair FE (within),-0.0308517168909301,0.0209555398961958,2182,67
+district,lspend,"(b) split sample: D from half A, rate delta from half B",length,raw (across points),-0.0144363483570673,0.016272823903959,2182,67
+district,lspend,"(b) split sample: D from half A, rate delta from half B",length,pair FE (within),-0.0309598497170693,0.0254697298201094,2182,67
+district,lspend,"(b) split sample: D from half A, rate delta from half B",DL,raw (across points),-0.0207917763069556,0.0149201429343139,2182,67
+district,lspend,"(b) split sample: D from half A, rate delta from half B",DL,pair FE (within),-0.0272791414174272,0.021340978885509,2182,67
+district,lspend,(c) D from the nominal rate 2016-17,length,raw (across points),0.00216712381459877,0.0125870930481499,2182,67
+district,lspend,(c) D from the nominal rate 2016-17,length,pair FE (within),-0.0504452260794848,0.0273943845763041,2182,67
+district,lspend,(c) D from the nominal rate 2016-17,DL,raw (across points),-0.00162085575655898,0.0114512281221041,2182,67
+district,lspend,(c) D from the nominal rate 2016-17,DL,pair FE (within),-0.0429915868734147,0.0236065824774499,2182,67
+acs,sh_own,current: D from 2017 (same sample),length,raw (across points),0.00305866816739984,0.00407907533197321,2146,64
+acs,sh_own,current: D from 2017 (same sample),length,pair FE (within),-0.0125632305977055,0.00823492760482767,2146,64
+acs,sh_own,current: D from 2017 (same sample),DL,raw (across points),0.00367497488586413,0.00402096450810126,2146,64
+acs,sh_own,current: D from 2017 (same sample),DL,pair FE (within),-0.00674959279306372,0.0059073952985193,2146,64
+acs,sh_own,(a) D from 2014-16 levels,length,raw (across points),0.000554318279127982,0.00385375153720651,2146,64
+acs,sh_own,(a) D from 2014-16 levels,length,pair FE (within),-0.012920531777256,0.00801839205250771,2146,64
+acs,sh_own,(a) D from 2014-16 levels,DL,raw (across points),0.00150431334552856,0.00353262366329685,2146,64
+acs,sh_own,(a) D from 2014-16 levels,DL,pair FE (within),-0.00672182104881125,0.00558604994423212,2146,64
+acs,sh_own,"(b) split sample: D from half A, rate delta from half B",length,raw (across points),0.00109239497842068,0.00364882960927,2146,64
+acs,sh_own,"(b) split sample: D from half A, rate delta from half B",length,pair FE (within),-0.0130333337313303,0.00952613812501965,2146,64
+acs,sh_own,"(b) split sample: D from half A, rate delta from half B",DL,raw (across points),0.00268507466390941,0.00395863936380118,2146,64
+acs,sh_own,"(b) split sample: D from half A, rate delta from half B",DL,pair FE (within),-0.00787119610985886,0.00611072859546218,2146,64
+acs,sh_own,(c) D from the nominal rate 2016-17,length,raw (across points),-0.00187636788149288,0.0032644751782359,2146,64
+acs,sh_own,(c) D from the nominal rate 2016-17,length,pair FE (within),0.00613967793770547,0.0102264393480743,2146,64
+acs,sh_own,(c) D from the nominal rate 2016-17,DL,raw (across points),-0.00235549434148538,0.00296506173660672,2146,64
+acs,sh_own,(c) D from the nominal rate 2016-17,DL,pair FE (within),0.00363654508700229,0.00614481502463545,2146,64

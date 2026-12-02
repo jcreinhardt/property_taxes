@@ -1,0 +1,31 @@
+Dose-response with an independent treatment measure: 2182 b30 points with Kish n >= 10 per side in 67 pairs; local fits 0.0 min
+
+== reliability of the local D: correlations by Kish-n class (min of the two sides), raw and within pair (length-weighted pair means removed); sd of D(2017) and the mean HC1 SE of the half-sample D
+ kclass    n cor_pre_17 cor_A_B cor_nom_17 cor_pre_17_within cor_A_B_within cor_nom_17_within sd_D17 mean_se_A
+    all 2182      0.935   0.884      0.008             0.865          0.775             0.463  0.576     0.190
+  10-30  906      0.914   0.849     -0.068             0.676          0.489             0.467  0.562     0.204
+  30-60 1149      0.943   0.885     -0.044             0.896          0.855             0.329  0.519     0.180
+    60+  127      0.962   0.976      0.367             0.966          0.979             0.729  0.929     0.180
+
+== slopes of the 2020-24 mean local delta on the local D, per pp (SE clustered by pair)
+ outcome                                               treatment    across_length        across_DL    within_length        within_DL
+  sh_own                               (a) D from 2014-16 levels +0.0006 (0.0039) +0.0015 (0.0035) -0.0129 (0.0080) -0.0067 (0.0056)
+  sh_own (b) split sample: D from half A, rate delta from half B +0.0011 (0.0036) +0.0027 (0.0040) -0.0130 (0.0095) -0.0079 (0.0061)
+  sh_own                     (c) D from the nominal rate 2016-17 -0.0019 (0.0033) -0.0024 (0.0030) +0.0061 (0.0102) +0.0036 (0.0061)
+  sh_own                      current: D from 2017 (same sample) +0.0031 (0.0041) +0.0037 (0.0040) -0.0126 (0.0082) -0.0067 (0.0059)
+     eff                               (a) D from 2014-16 levels -0.1308 (0.0646) -0.1400 (0.0549) -0.2518 (0.0687) -0.2060 (0.0640)
+     eff (b) split sample: D from half A, rate delta from half B -0.1717 (0.0778) -0.2267 (0.0528) -0.2588 (0.0977) -0.2682 (0.0979)
+     eff                     (c) D from the nominal rate 2016-17 +0.0339 (0.0323) +0.0418 (0.0215) -0.0994 (0.0988) -0.0265 (0.0800)
+     eff                      current: D from 2017 (same sample) -0.1870 (0.0657) -0.1807 (0.0576) -0.3996 (0.0733) -0.3171 (0.0713)
+    lp50                               (a) D from 2014-16 levels +0.0243 (0.0477) +0.0467 (0.0275) +0.0487 (0.0365) +0.1007 (0.0151)
+    lp50 (b) split sample: D from half A, rate delta from half B +0.0654 (0.0544) +0.0579 (0.0301) +0.1021 (0.0451) +0.1311 (0.0178)
+    lp50                     (c) D from the nominal rate 2016-17 -0.0522 (0.0314) -0.0259 (0.0177) -0.0149 (0.0507) +0.0360 (0.0433)
+    lp50                      current: D from 2017 (same sample) +0.0615 (0.0550) +0.0571 (0.0302) +0.1111 (0.0460) +0.1320 (0.0175)
+  lspend                               (a) D from 2014-16 levels -0.0072 (0.0160) -0.0158 (0.0149) -0.0358 (0.0250) -0.0309 (0.0210)
+  lspend (b) split sample: D from half A, rate delta from half B -0.0144 (0.0163) -0.0208 (0.0149) -0.0310 (0.0255) -0.0273 (0.0213)
+  lspend                     (c) D from the nominal rate 2016-17 +0.0022 (0.0126) -0.0016 (0.0115) -0.0504 (0.0274) -0.0430 (0.0236)
+  lspend                      current: D from 2017 (same sample) -0.0144 (0.0163) -0.0216 (0.0150) -0.0440 (0.0255) -0.0391 (0.0217)
+     hed                               (a) D from 2014-16 levels +0.0115 (0.0436) +0.0485 (0.0285) +0.0434 (0.0298) +0.0701 (0.0184)
+     hed (b) split sample: D from half A, rate delta from half B +0.0430 (0.0452) +0.0638 (0.0302) +0.0578 (0.0196) +0.0803 (0.0183)
+     hed                     (c) D from the nominal rate 2016-17 -0.0365 (0.0241) -0.0181 (0.0207) +0.0012 (0.0407) +0.0355 (0.0308)
+     hed                      current: D from 2017 (same sample) +0.0453 (0.0441) +0.0635 (0.0298) +0.0686 (0.0270) +0.0843 (0.0197)

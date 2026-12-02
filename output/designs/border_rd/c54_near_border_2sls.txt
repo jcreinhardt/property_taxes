@@ -1,0 +1,54 @@
+2SLS of 13's design: G = own 2016 median effective rate - lowest 2016 rate among tracts within 30 min by car (pp), instrumented by distance / 10 mi.
+Rural pairs, low-tax side, within 50 mi: 5742 tracts, 42 pairs, G defined for 5394. Unit FE + pair x year FE, SE by county, 2017 = 0.
+
+G (pp), tracts:
+  10%   25%   50%   75%   90% 
+0.001 0.107 0.307 0.599 1.252 
+
+First stage, cross-section (tracts): G on distance / 10 mi | pair FE: -0.0008 (SE 0.0323, t -0.0, F 0.0), N = 5394
+First stage, districts (population-weighted G and distance): -0.0030 (SE 0.0345, t -0.1), N = 863 (SE by pair)
+First stage, counties (population-weighted G and distance): -0.0143 (SE 0.0111, t -1.3), N = 314 (SE by pair)
+
+2SLS: mean of beta_t over 2013-16 and 2018+, per pp of G (RMS SE), min first-stage F over years:
+     unit                                                         outcome
+   county            log expenditure, all local govts (CoG, census years)
+   county log property tax, all local govts in county (CoG, census years)
+   county              log property tax, school districts in county (CoG)
+   county              log total tax, all local govts (CoG, census years)
+   county                 log total tax, school districts in county (CoG)
+ district                  log current spending per pupil (F-33 district)
+ district                                   log enrolment (F-33 district)
+ district                     log local revenue per pupil (F-33 district)
+ district                      log property tax per pupil (F-33 district)
+ district                     log state revenue per pupil (F-33 district)
+    tract                               effective tax rate, % (CoreLogic)
+    tract                       log assessed value per parcel (CoreLogic)
+    tract                                 log median HH income (ACS 5-yr)
+    tract                                log median home value (ACS 5-yr)
+    tract                               log median sale price (CoreLogic)
+    tract                                       log population (ACS 5-yr)
+    tract                             log tax bill per parcel (CoreLogic)
+    tract                                 move-out rate, %/yr (Data Axle)
+    tract                                          owner share (ACS 5-yr)
+    tract                               sales per 100 parcels (CoreLogic)
+      pre    post    se_post sig_pre sig_post  F_min     n
+      NaN -1.2203     1.0528       0        0 2.1288   942
+      NaN -0.0622     0.5929       0        0 2.1288   942
+   1.1826  0.1896     0.8010       0        0 0.8650  2997
+      NaN -0.2476     0.6819       0        0 2.1288   942
+   0.9449  0.1722     0.7273       0        0 0.9099  3020
+  -0.5427 -1.0763     8.7036       0        0 0.2028  9892
+  -5.0133  0.7510    13.8825       0        0 0.2028  9892
+  -3.8068 -3.3075    28.8214       0        0 0.2028  9892
+  -3.2390  3.0550    65.0656       0        0 0.1344  7873
+   2.9639  0.6626     8.7657       0        0 0.2028  9892
+  -3.9400  3.7022  1091.5235       0        0 1.2044 62193
+ -75.2607  9.5209 23486.9642       0        0 0.9996 62420
+  -1.0645 -3.3721   190.1167       0        0 2.9754 59272
+   3.0385 -2.2945   110.8355       0        0 1.5464 59061
+  -3.0088 -1.8701   157.9468       0        0 1.1952 62378
+   1.1365 -0.5636    26.7500       0        0 0.0009 59330
+   0.8788 -1.9429   440.4427       0        0 0.9435 62761
+ 170.9021 -1.1655 51150.8019       0        0 1.4831 47627
+  -0.6275 -0.0435    13.5471       0        0 0.0009 59319
+  -4.0261  4.0936  1629.0562       0        0 1.1952 62378

@@ -1,0 +1,55 @@
+sample,dep,fe,model,beta,se,n,r2
+"all pairs, roll of the sale year (ofs 0)",dlav,none,all,0.441362233672422,0.00896174264071999,204805,0.140772590900623
+"all pairs, roll of the sale year (ofs 0)",dlav,state x t0 x t1,all,0.401135881247329,0.0104528850454488,204706,0.123693002476557
+"all pairs, roll of the sale year (ofs 0)",dlav,district x t0 x t1,all,0.386660378662857,0.0182082887499704,133928,0.130751509050909
+"all pairs, roll of the sale year (ofs 0)",dlav,none,gap 1-2,0.246989162207084,0.0104753602188724,69840,0.0579107521094859
+"all pairs, roll of the sale year (ofs 0)",dlav,district x t0 x t1,gap 1-2,0.246170637713765,0.0147392632597471,47183,0.0707931378854784
+"all pairs, roll of the sale year (ofs 0)",dlav,none,gap 3-5,0.481553465769971,0.0129229774864398,87867,0.144470312653499
+"all pairs, roll of the sale year (ofs 0)",dlav,district x t0 x t1,gap 3-5,0.465919647059924,0.0219195810163617,59751,0.163109468509805
+"all pairs, roll of the sale year (ofs 0)",dlav,none,gap 6+,0.559953322365353,0.013582046941619,47098,0.186754557770999
+"all pairs, roll of the sale year (ofs 0)",dlav,district x t0 x t1,gap 6+,0.523962249868155,0.029152531967265,26994,0.199349926094962
+"all pairs, roll of the sale year (ofs 0)",dla,none,all,-0.558637766327642,0.00896174264072034,204805,0.207902181341019
+"all pairs, roll of the sale year (ofs 0)",dla,state x t0 x t1,all,-0.598864118752666,0.0104528850454487,204706,0.239313888201393
+"all pairs, roll of the sale year (ofs 0)",dla,district x t0 x t1,all,-0.61333962133715,0.0182082887499705,133928,0.274564446092879
+"all pairs, roll of the sale year (ofs 0)",dla,none,gap 1-2,-0.753010837792933,0.0104753602188724,69840,0.363610717108367
+"all pairs, roll of the sale year (ofs 0)",dla,district x t0 x t1,gap 1-2,-0.753829362286231,0.014739263259747,47183,0.416711656871094
+"all pairs, roll of the sale year (ofs 0)",dla,none,gap 3-5,-0.518446534230038,0.0129229774864399,87867,0.163692394020894
+"all pairs, roll of the sale year (ofs 0)",dla,district x t0 x t1,gap 3-5,-0.534080352940071,0.0219195810163616,59751,0.203882086613347
+"all pairs, roll of the sale year (ofs 0)",dla,none,gap 6+,-0.440046677634622,0.0135820469416188,47098,0.124206701997696
+"all pairs, roll of the sale year (ofs 0)",dla,district x t0 x t1,gap 6+,-0.476037750131833,0.0291525319672648,26994,0.170483108737134
+"all pairs, roll of the year before the sale (ofs -1)",dlav_m1,none,all,0.300538197606084,0.00791802371601766,186423,0.0582254542916979
+"all pairs, roll of the year before the sale (ofs -1)",dlav_m1,state x t0 x t1,all,0.241028750298603,0.00854793413186325,186288,0.0408423435943603
+"all pairs, roll of the year before the sale (ofs -1)",dlav_m1,district x t0 x t1,all,0.224173757136763,0.0136467265262219,123065,0.0415267270102664
+"all pairs, roll of the year before the sale (ofs -1)",dlav_m1,none,gap 1-2,0.00983534428974858,0.00598155084378384,65692,0.000110808497775339
+"all pairs, roll of the year before the sale (ofs -1)",dlav_m1,district x t0 x t1,gap 1-2,0.0223015874539156,0.00670741634937261,44674,0.000725186324891491
+"all pairs, roll of the year before the sale (ofs -1)",dlav_m1,none,gap 3-5,0.372824045192126,0.0134363939632315,80432,0.0691884630136875
+"all pairs, roll of the year before the sale (ofs -1)",dlav_m1,district x t0 x t1,gap 3-5,0.348786579302757,0.0206903160003148,55043,0.0743566876487148
+"all pairs, roll of the year before the sale (ofs -1)",dlav_m1,none,gap 6+,0.465755911135434,0.0142066350593879,40299,0.108714523779572
+"all pairs, roll of the year before the sale (ofs -1)",dlav_m1,district x t0 x t1,gap 6+,0.432573877179582,0.0259915749137662,23348,0.120947178044914
+pairs with assessor market value (ofs 0),dlmv,none,all,0.475067459188455,0.0103911203946192,170074,0.216030982062286
+pairs with assessor market value (ofs 0),dlmv,state x t0 x t1,all,0.40460646634257,0.0112240421141013,169987,0.165652101115504
+pairs with assessor market value (ofs 0),dlmv,district x t0 x t1,all,0.383432168242081,0.0186866803276441,115695,0.157262804971495
+pairs with assessor market value (ofs 0),dlmv,none,gap 1-2,0.231445431003289,0.0104582850959839,59060,0.0811025485292308
+pairs with assessor market value (ofs 0),dlmv,district x t0 x t1,gap 1-2,0.215010353998592,0.0148755160027125,41307,0.0773124702467579
+pairs with assessor market value (ofs 0),dlmv,none,gap 3-5,0.505337078072077,0.0141824484179162,73023,0.216719534754204
+pairs with assessor market value (ofs 0),dlmv,district x t0 x t1,gap 3-5,0.474461533414706,0.0225619593373149,51489,0.197791548750031
+pairs with assessor market value (ofs 0),dlmv,none,gap 6+,0.629559854989516,0.0154805663805079,37991,0.297474255485116
+pairs with assessor market value (ofs 0),dlmv,district x t0 x t1,gap 6+,0.556015385571161,0.0293306531770829,22899,0.249348724842757
+pairs with assessor market value (ofs 0),dlav,none,all,0.442603972009287,0.00988979390653761,170074,0.157269192307464
+pairs with assessor market value (ofs 0),dlav,state x t0 x t1,all,0.392889137128198,0.0114914146630725,169987,0.134090316807292
+pairs with assessor market value (ofs 0),dlav,district x t0 x t1,all,0.37840127436997,0.0194067090594357,115695,0.141581086519476
+pairs with assessor market value (ofs 0),dlav,none,gap 1-2,0.237397847997494,0.0104208746045959,59060,0.0689316716417893
+pairs with assessor market value (ofs 0),dlav,district x t0 x t1,gap 1-2,0.230405705157297,0.0145979200484991,41307,0.0756878913919588
+pairs with assessor market value (ofs 0),dlav,none,gap 3-5,0.476161452431576,0.014251812938344,73023,0.155148976129704
+pairs with assessor market value (ofs 0),dlav,district x t0 x t1,gap 3-5,0.46040049833694,0.0232989475396082,51489,0.176504085944689
+pairs with assessor market value (ofs 0),dlav,none,gap 6+,0.569749572408818,0.015255068622641,37991,0.200888421014303
+pairs with assessor market value (ofs 0),dlav,district x t0 x t1,gap 6+,0.5262306554282,0.0315995020227943,22899,0.215164068574781
+pairs with assessor market value (ofs -1),dlmv_m1,none,all,0.320164737879763,0.00898654370842715,154386,0.0873893812180128
+pairs with assessor market value (ofs -1),dlmv_m1,state x t0 x t1,all,0.242759678655456,0.00898954375736949,154280,0.0518548325381802
+pairs with assessor market value (ofs -1),dlmv_m1,district x t0 x t1,all,0.22278642549895,0.0141071321443185,105852,0.0479182069216971
+pairs with assessor market value (ofs -1),dlmv_m1,none,gap 1-2,0.00284391077334506,0.00537753222902871,55477,1.33980914182041e-05
+pairs with assessor market value (ofs -1),dlmv_m1,district x t0 x t1,gap 1-2,0.00966124394162401,0.00637579999253712,39053,0.000178078318746167
+pairs with assessor market value (ofs -1),dlmv_m1,none,gap 3-5,0.382497693094973,0.0140664412526922,66522,0.0984462155514961
+pairs with assessor market value (ofs -1),dlmv_m1,district x t0 x t1,gap 3-5,0.344744371496575,0.0213492082260107,47144,0.0825213046271341
+pairs with assessor market value (ofs -1),dlmv_m1,none,gap 6+,0.527639641512108,0.0161969042644074,32387,0.180405195893673
+pairs with assessor market value (ofs -1),dlmv_m1,district x t0 x t1,gap 6+,0.466828113059847,0.0265662860819533,19655,0.156498040125961

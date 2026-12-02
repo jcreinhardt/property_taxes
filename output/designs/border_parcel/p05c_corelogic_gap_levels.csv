@@ -1,0 +1,79 @@
+outcome,year,est,se,series,panel
+eff_rate,2012,0.908434395914808,0.0251953009178796,"pointwise, 2016 density weights",effective rate gap (pp)
+eff_rate,2013,0.721692159655265,0.00939913590659649,"pointwise, 2016 density weights",effective rate gap (pp)
+eff_rate,2014,0.803018347151722,0.0106879906102085,"pointwise, 2016 density weights",effective rate gap (pp)
+eff_rate,2015,0.770255430581991,0.00849894730499582,"pointwise, 2016 density weights",effective rate gap (pp)
+eff_rate,2016,0.705572510132665,0.00742610880422335,"pointwise, 2016 density weights",effective rate gap (pp)
+eff_rate,2017,0.736226256854206,0.00853611860749067,"pointwise, 2016 density weights",effective rate gap (pp)
+eff_rate,2018,0.662312414336297,0.00571753078736125,"pointwise, 2016 density weights",effective rate gap (pp)
+eff_rate,2019,0.646160029309935,0.00582202176597791,"pointwise, 2016 density weights",effective rate gap (pp)
+eff_rate,2020,0.647719980486563,0.00719833306160178,"pointwise, 2016 density weights",effective rate gap (pp)
+eff_rate,2021,0.518650546276347,0.00525432682901947,"pointwise, 2016 density weights",effective rate gap (pp)
+eff_rate,2022,0.472908551758908,0.00699114727856373,"pointwise, 2016 density weights",effective rate gap (pp)
+eff_rate,2023,0.445530077993835,0.00819938901120565,"pointwise, 2016 density weights",effective rate gap (pp)
+eff_rate,2024,0.389387165133287,0.00686947719247659,"pointwise, 2016 density weights",effective rate gap (pp)
+eff_rate,2012,0.590695479545656,0.00953290464992777,"pointwise, uniform per km",effective rate gap (pp)
+eff_rate,2013,0.469916926468633,0.00358191668833589,"pointwise, uniform per km",effective rate gap (pp)
+eff_rate,2014,0.517715827177277,0.00608553706215688,"pointwise, uniform per km",effective rate gap (pp)
+eff_rate,2015,0.581580099244403,0.00459289324068791,"pointwise, uniform per km",effective rate gap (pp)
+eff_rate,2016,0.515419042004918,0.00340468486273375,"pointwise, uniform per km",effective rate gap (pp)
+eff_rate,2017,0.581083186346576,0.00350596347846108,"pointwise, uniform per km",effective rate gap (pp)
+eff_rate,2018,0.50951991338676,0.00469220528191829,"pointwise, uniform per km",effective rate gap (pp)
+eff_rate,2019,0.478547980188534,0.00346881578282049,"pointwise, uniform per km",effective rate gap (pp)
+eff_rate,2020,0.43882013668538,0.00331845952591203,"pointwise, uniform per km",effective rate gap (pp)
+eff_rate,2021,0.401990446196251,0.00232798070302108,"pointwise, uniform per km",effective rate gap (pp)
+eff_rate,2022,0.351490528071525,0.00291535421013109,"pointwise, uniform per km",effective rate gap (pp)
+eff_rate,2023,0.360978361088412,0.00327900295613085,"pointwise, uniform per km",effective rate gap (pp)
+eff_rate,2024,0.29603942708541,0.00261620372010895,"pointwise, uniform per km",effective rate gap (pp)
+log_eff,2012,0.560010449023479,0.00949600365360591,"pointwise, 2016 density weights",log effective rate gap
+log_eff,2013,0.548411957297131,0.00804029474195803,"pointwise, 2016 density weights",log effective rate gap
+log_eff,2014,0.551585751500276,0.00537865276374143,"pointwise, 2016 density weights",log effective rate gap
+log_eff,2015,0.500822797377691,0.00282943824125289,"pointwise, 2016 density weights",log effective rate gap
+log_eff,2016,0.50274298032643,0.00434086964540245,"pointwise, 2016 density weights",log effective rate gap
+log_eff,2017,0.539231190418307,0.00443889816071052,"pointwise, 2016 density weights",log effective rate gap
+log_eff,2018,0.460190846493359,0.00494681894768668,"pointwise, 2016 density weights",log effective rate gap
+log_eff,2019,0.435619259140315,0.00411736147820569,"pointwise, 2016 density weights",log effective rate gap
+log_eff,2020,0.461574948481174,0.00524531565026086,"pointwise, 2016 density weights",log effective rate gap
+log_eff,2021,0.407659253475515,0.0036892671772764,"pointwise, 2016 density weights",log effective rate gap
+log_eff,2022,0.388580905933835,0.00483372391408299,"pointwise, 2016 density weights",log effective rate gap
+log_eff,2023,0.416934899273891,0.00578081610448935,"pointwise, 2016 density weights",log effective rate gap
+log_eff,2024,0.351230712412653,0.0047524949700868,"pointwise, 2016 density weights",log effective rate gap
+log_eff,2012,0.228986991417035,0.005040051566461,"pointwise, uniform per km",log effective rate gap
+log_eff,2013,0.393211565851356,0.00397508923748598,"pointwise, uniform per km",log effective rate gap
+log_eff,2014,0.398901175838371,0.00309174508426794,"pointwise, uniform per km",log effective rate gap
+log_eff,2015,0.390433173169321,0.00236003183747145,"pointwise, uniform per km",log effective rate gap
+log_eff,2016,0.362572539445898,0.00233344045073023,"pointwise, uniform per km",log effective rate gap
+log_eff,2017,0.429441069960706,0.00250359325690613,"pointwise, uniform per km",log effective rate gap
+log_eff,2018,0.369254752416503,0.00232318275267635,"pointwise, uniform per km",log effective rate gap
+log_eff,2019,0.343482126283055,0.00244050047451721,"pointwise, uniform per km",log effective rate gap
+log_eff,2020,0.341163885704349,0.0028060786209445,"pointwise, uniform per km",log effective rate gap
+log_eff,2021,0.343868907261021,0.00219558632559346,"pointwise, uniform per km",log effective rate gap
+log_eff,2022,0.330644876757744,0.00305087947069925,"pointwise, uniform per km",log effective rate gap
+log_eff,2023,0.345191695980949,0.00281531412998458,"pointwise, uniform per km",log effective rate gap
+log_eff,2024,0.291600581921477,0.00267681423749353,"pointwise, uniform per km",log effective rate gap
+eff_rate,2012,0.699900548593455,0.169933659745376,pooled by distance,effective rate gap (pp)
+eff_rate,2013,0.638942667327258,0.148560576684294,pooled by distance,effective rate gap (pp)
+eff_rate,2014,0.70261347028816,0.162927484191117,pooled by distance,effective rate gap (pp)
+eff_rate,2015,0.498443846276796,0.114213845091429,pooled by distance,effective rate gap (pp)
+eff_rate,2016,0.593682566966734,0.116013939245448,pooled by distance,effective rate gap (pp)
+eff_rate,2017,0.619962580991159,0.119497782955021,pooled by distance,effective rate gap (pp)
+eff_rate,2018,0.579978130747939,0.117820927531897,pooled by distance,effective rate gap (pp)
+eff_rate,2019,0.548463803331269,0.106383289061108,pooled by distance,effective rate gap (pp)
+eff_rate,2020,0.491407322166918,0.0894491936600179,pooled by distance,effective rate gap (pp)
+eff_rate,2021,0.44486229978444,0.0800640799128055,pooled by distance,effective rate gap (pp)
+eff_rate,2022,0.422070180279906,0.069574138565925,pooled by distance,effective rate gap (pp)
+eff_rate,2023,0.369186381977171,0.0555169733763998,pooled by distance,effective rate gap (pp)
+eff_rate,2024,0.30805797692654,0.0408081698734831,pooled by distance,effective rate gap (pp)
+log_eff,2012,0.516718410748615,0.115928919365909,pooled by distance,log effective rate gap
+log_eff,2013,0.490272068711097,0.109486646797722,pooled by distance,log effective rate gap
+log_eff,2014,0.570466403881983,0.129375936129602,pooled by distance,log effective rate gap
+log_eff,2015,0.392622242178871,0.0710266626753938,pooled by distance,log effective rate gap
+log_eff,2016,0.444469129159481,0.0757287374583991,pooled by distance,log effective rate gap
+log_eff,2017,0.48083727125307,0.0769354323940419,pooled by distance,log effective rate gap
+log_eff,2018,0.435580372693839,0.0742188351258231,pooled by distance,log effective rate gap
+log_eff,2019,0.406827711215323,0.0760125796429811,pooled by distance,log effective rate gap
+log_eff,2020,0.390358914724684,0.0644276660463927,pooled by distance,log effective rate gap
+log_eff,2021,0.365283345649447,0.0565866810615327,pooled by distance,log effective rate gap
+log_eff,2022,0.367627319498936,0.0561353625884751,pooled by distance,log effective rate gap
+log_eff,2023,0.343316666375742,0.0480636087014726,pooled by distance,log effective rate gap
+log_eff,2024,0.309515885830419,0.0410468132560776,pooled by distance,log effective rate gap
