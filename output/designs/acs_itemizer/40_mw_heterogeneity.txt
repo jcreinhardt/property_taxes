@@ -1,0 +1,79 @@
+Moretti & Wilson dyad design by sample split: log odds of out-migration on Post x (DR_o - DR_d), pair + year FE, Diop & Green controls,
+three-way clustered SE, pre 2015-17. b in log points per pp; flow elasticity = b / 0.0125 with 95% CI.
+
+              source                   split          group    post       b
+         SOI returns               all dyads            all 2018-20  0.0395
+         SOI returns         adjacent states       adjacent 2018-20  0.0222
+         SOI returns         adjacent states   not adjacent 2018-20  0.0408
+         SOI returns                  origin CA, NY, FL, TX 2018-20  0.0287
+         SOI returns                  origin  other 46 + DC 2018-20  0.0333
+         SOI returns  destination income tax  no income tax 2018-20  0.0671
+         SOI returns  destination income tax     income tax 2018-20  0.0366
+         SOI returns        origin 2017 rate   above median 2018-20  0.0499
+         SOI returns        origin 2017 rate   below median 2018-20  0.0270
+ ACS household heads               all dyads            all 2018-20  0.0313
+ ACS household heads         adjacent states       adjacent 2018-20  0.0884
+ ACS household heads         adjacent states   not adjacent 2018-20  0.0253
+ ACS household heads                  origin CA, NY, FL, TX 2018-20  0.0171
+ ACS household heads                  origin  other 46 + DC 2018-20  0.0475
+ ACS household heads  destination income tax  no income tax 2018-20 -0.0455
+ ACS household heads  destination income tax     income tax 2018-20  0.0290
+ ACS household heads        origin 2017 rate   above median 2018-20  0.0375
+ ACS household heads        origin 2017 rate   below median 2018-20  0.0737
+ ACS household heads itemiser 2017 (imputed)       itemiser 2018-20  0.0200
+ ACS household heads itemiser 2017 (imputed)   non-itemiser 2018-20  0.0118
+ ACS household heads                     AGI       >= $100k 2018-20  0.0485
+ ACS household heads                     AGI        < $100k 2018-20  0.0259
+ ACS household heads               AGI class         < $25k 2018-20 -0.0405
+ ACS household heads               AGI class        $25-50k 2018-20 -0.0125
+ ACS household heads               AGI class        $50-75k 2018-20  0.0689
+ ACS household heads               AGI class       $75-100k 2018-20 -0.0344
+ ACS household heads               AGI class      $100-200k 2018-20  0.0529
+ ACS household heads               AGI class       >= $200k 2018-20  0.0066
+ ACS household heads                  tenure          owner 2018-20  0.0234
+ ACS household heads                  tenure         renter 2018-20 -0.0088
+ ACS household heads             age of head           < 45 2018-20  0.0021
+ ACS household heads             age of head          45-64 2018-20 -0.0276
+ ACS household heads             age of head            65+ 2018-20  0.0689
+ ACS household heads                 married        married 2018-20  0.0043
+ ACS household heads                 married    not married 2018-20  0.0074
+ ACS household heads                children       children 2018-20  0.0161
+ ACS household heads                children    no children 2018-20  0.0289
+     se             elasticity     n dyads
+ 0.0077   +3.16 [+1.96, +4.37] 14675  2450
+ 0.0098   +1.77 [+0.24, +3.31]  1260   210
+ 0.0080   +3.27 [+2.01, +4.53] 13415  2240
+ 0.0202   +2.30 [-0.87, +5.47]  1176   196
+ 0.0080   +2.66 [+1.42, +3.91] 13499  2254
+ 0.0169   +5.37 [+2.73, +8.02]  2641   441
+ 0.0089   +2.93 [+1.53, +4.33] 12034  2009
+ 0.0111   +3.99 [+2.25, +5.73]  7346  1225
+ 0.0084   +2.16 [+0.85, +3.48]  7329  1225
+ 0.0271   +2.50 [-1.75, +6.75]  9452  2351
+ 0.0459  +7.07 [-0.12, +14.27]  1046   210
+ 0.0295   +2.02 [-2.61, +6.65]  8406  2141
+ 0.0535   +1.37 [-7.01, +9.76]   963   196
+ 0.0319   +3.80 [-1.21, +8.80]  8489  2155
+ 0.0886 -3.64 [-17.53, +10.26]  1687   418
+ 0.0324   +2.32 [-2.76, +7.40]  7765  1933
+ 0.0401   +3.00 [-3.29, +9.28]  4714  1178
+ 0.0402  +5.90 [-0.41, +12.20]  4738  1173
+ 0.0371   +1.60 [-4.21, +7.42]  6569  2059
+ 0.0264   +0.95 [-3.19, +5.08]  8697  2288
+ 0.0387   +3.88 [-2.19, +9.95]  5643  1959
+ 0.0266   +2.07 [-2.10, +6.25]  8932  2321
+ 0.0384   -3.24 [-9.27, +2.78]  6437  2049
+ 0.0324   -1.00 [-6.09, +4.09]  6045  2043
+ 0.0438  +5.51 [-1.36, +12.38]  5000  1853
+ 0.0434   -2.75 [-9.56, +4.06]  4007  1649
+ 0.0424  +4.23 [-2.42, +10.87]  4744  1801
+ 0.0440   +0.53 [-6.36, +7.43]  2508  1282
+ 0.0332   +1.88 [-3.33, +7.08]  6747  2118
+ 0.0298   -0.70 [-5.37, +3.97]  8538  2266
+ 0.0327   +0.17 [-4.95, +5.29]  8323  2270
+ 0.0406   -2.21 [-8.57, +4.15]  6007  1997
+ 0.0432  +5.51 [-1.26, +12.28]  4342  1695
+ 0.0317   +0.34 [-4.62, +5.31]  7507  2187
+ 0.0293   +0.59 [-4.00, +5.19]  8199  2258
+ 0.0377   +1.29 [-4.63, +7.21]  6408  2052
+ 0.0275   +2.31 [-2.00, +6.62]  8690  2304

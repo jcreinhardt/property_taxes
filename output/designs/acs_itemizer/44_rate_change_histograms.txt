@@ -1,0 +1,11 @@
+Year-to-year changes in pp; 51 areas
+== states (51 x 26): 1,326 changes; 2017 -> 2018 share of the sum of squared changes 52.7%; 2017 -> 2018 changes beyond the other years' 99th percentile of |change| (0.56): 69%
+              g     n   mean    sd    p05   p50   p95
+         <fctr> <int>  <num> <num>  <num> <num> <num>
+1:  Other years  1275 -0.006 0.161 -0.245 0.000 0.192
+2: 2017 to 2018    51  0.713 0.466  0.000 0.706 1.471
+== ordered pairs (2,550 x 26): 66,300 changes; 2017 -> 2018 share of the sum of squared changes 30.0%; 2017 -> 2018 changes beyond the other years' 99th percentile of |change| (0.77): 24%
+              g     n  mean    sd    p05   p50   p95
+         <fctr> <int> <num> <num>  <num> <num> <num>
+1:  Other years 63750     0 0.202 -0.282     0 0.282
+2: 2017 to 2018  2550     0 0.659 -1.097     0 1.097

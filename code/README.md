@@ -21,7 +21,9 @@ code/
 │   ├── border_rd/        RD at state borders, yearly RDs, difference in discontinuities (varies the rate)
 │   ├── border_iv/        near x high-side instrument for a cheaper cross-border option (varies the choice set)
 │   ├── border_twfe/      pair x year gap panels
-│   └── district_border/  adjacent school districts within states, placebo, randomisation inference
+│   ├── district_border/  adjacent school districts within states, placebo, randomisation inference
+│   ├── assessment_lag/   how much effective-rate variation is assessment ratio vs nominal rate; levy offset; tracking
+│   └── border_parcel/    parcel-level border event studies: local fits at 5-km boundary points, fixed bandwidth, CTY aggregation
 ├── validation/   data checks that belong to no design: dataaxle/, corelogic/, coverage/
 ├── paper/        figures for text/
 └── archive/      retired code by date: 2026-10-gen1 (2025 designs), 2026-10-household-salt-cap, 2026-10-superseded

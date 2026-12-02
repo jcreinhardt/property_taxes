@@ -1,0 +1,78 @@
+source,outcome,estimator,delta2024,se,contrast2024,se_c,label,sd_base
+acs,lhval,39 pooled h = 15 (county-cluster SE),-0.00930891212053982,0.0171297781233748,,,log median home value,0.699468078844396
+acs,lhval,"adaptive b30, population (between-pair SE)",-0.015244950967395,0.0131353418705625,,,log median home value,0.699468078844396
+acs,lhval,"adaptive b30, DL (between-pair SE)",-0.00916556079217645,0.00811171665361173,,,log median home value,0.699468078844396
+acs,lhval,"40 contrast h = 15, equal pairs (county-cluster SE)",,,-0.00921425158113419,0.0209548744236398,log median home value,0.699468078844396
+acs,lhval,"adaptive pair blocks (40's groups), DL (between-pair SE)",,,0.00513359560566769,0.0163216883132276,log median home value,0.699468078844396
+acs,lhval,"adaptive pair blocks (local D), DL (between-pair SE)",,,-0.00109462703543329,0.0162572073750826,log median home value,0.699468078844396
+acs,lhval,"adaptive segment blocks, DL (SE clustered by pair)",,,9.87728096148574e-05,0.0168879502660783,log median home value,0.699468078844396
+acs,linc,39 pooled h = 15 (county-cluster SE),-0.0160576579017205,0.0145556735924099,,,log median HH income,0.498036851374679
+acs,linc,"adaptive b30, population (between-pair SE)",-0.0065893186621075,0.0108274924039971,,,log median HH income,0.498036851374679
+acs,linc,"adaptive b30, DL (between-pair SE)",-0.00330323330174316,0.00867687975415299,,,log median HH income,0.498036851374679
+acs,linc,"40 contrast h = 15, equal pairs (county-cluster SE)",,,0.0161384308463395,0.0204384843808904,log median HH income,0.498036851374679
+acs,linc,"adaptive pair blocks (40's groups), DL (between-pair SE)",,,0.00435121855548811,0.017456793586674,log median HH income,0.498036851374679
+acs,linc,"adaptive pair blocks (local D), DL (between-pair SE)",,,0.00651036137381899,0.0168806990045155,log median HH income,0.498036851374679
+acs,linc,"adaptive segment blocks, DL (SE clustered by pair)",,,0.00487010355473542,0.0171678624681615,log median HH income,0.498036851374679
+acs,lpop,39 pooled h = 15 (county-cluster SE),-0.00839056144503149,0.00687637835763769,,,log population,0.479855375185757
+acs,lpop,"adaptive b30, population (between-pair SE)",-0.0177129909054068,0.00643319265788239,,,log population,0.479855375185757
+acs,lpop,"adaptive b30, DL (between-pair SE)",-0.0100339761343899,0.0049327980092632,,,log population,0.479855375185757
+acs,lpop,"40 contrast h = 15, equal pairs (county-cluster SE)",,,-0.0216919312951615,0.0360935766624766,log population,0.479855375185757
+acs,lpop,"adaptive pair blocks (40's groups), DL (between-pair SE)",,,0.00304097763726352,0.0101982597063779,log population,0.479855375185757
+acs,lpop,"adaptive pair blocks (local D), DL (between-pair SE)",,,-0.000904709694034701,0.0101568514636132,log population,0.479855375185757
+acs,lpop,"adaptive segment blocks, DL (SE clustered by pair)",,,-0.00381772420786463,0.0098549588764087,log population,0.479855375185757
+acs,sh_own,39 pooled h = 15 (county-cluster SE),-0.00266903013914616,0.00270524213612901,,,owner share,0.229203848913393
+acs,sh_own,"adaptive b30, population (between-pair SE)",0.00168192835316996,0.00290350140501831,,,owner share,0.229203848913393
+acs,sh_own,"adaptive b30, DL (between-pair SE)",-0.00174787658409975,0.00290429655089089,,,owner share,0.229203848913393
+acs,sh_own,"40 contrast h = 15, equal pairs (county-cluster SE)",,,0.0111982849276143,0.00819848306952087,owner share,0.229203848913393
+acs,sh_own,"adaptive pair blocks (40's groups), DL (between-pair SE)",,,0.0112725893185298,0.00568484597995848,owner share,0.229203848913393
+acs,sh_own,"adaptive pair blocks (local D), DL (between-pair SE)",,,0.0100998530173479,0.00600603280372345,owner share,0.229203848913393
+acs,sh_own,"adaptive segment blocks, DL (SE clustered by pair)",,,0.00954135897734613,0.00549897928580018,owner share,0.229203848913393
+corelogic,eff,39 pooled h = 15 (county-cluster SE),-0.320463114416334,0.0892227082779033,,,"effective tax rate, pp (sales)",0.945620824845461
+corelogic,eff,"adaptive b30, population (between-pair SE)",-0.222787398891072,0.0830410749251563,,,"effective tax rate, pp (sales)",0.945620824845461
+corelogic,eff,"adaptive b30, DL (between-pair SE)",-0.112561030590851,0.0261742779954844,,,"effective tax rate, pp (sales)",0.945620824845461
+corelogic,eff,"40 contrast h = 15, equal pairs (county-cluster SE)",,,-0.22681451123094,0.0663217358779427,"effective tax rate, pp (sales)",0.945620824845461
+corelogic,eff,"adaptive pair blocks (40's groups), DL (between-pair SE)",,,-0.114840380416991,0.0546727753603197,"effective tax rate, pp (sales)",0.945620824845461
+corelogic,eff,"adaptive pair blocks (local D), DL (between-pair SE)",,,-0.141244250825933,0.0521215853561729,"effective tax rate, pp (sales)",0.945620824845461
+corelogic,eff,"adaptive segment blocks, DL (SE clustered by pair)",,,-0.15117868654217,0.059936102264909,"effective tax rate, pp (sales)",0.945620824845461
+corelogic,lnom,39 pooled h = 15 (county-cluster SE),-0.00792881444536077,0.0543355759544319,,,log nominal rate (bill / AV),1.09229836531556
+corelogic,lnom,"adaptive b30, population (between-pair SE)",0.00384329373762006,0.0263745863860418,,,log nominal rate (bill / AV),1.09229836531556
+corelogic,lnom,"adaptive b30, DL (between-pair SE)",0.00106369831343639,0.0202570746600558,,,log nominal rate (bill / AV),1.09229836531556
+corelogic,lnom,"40 contrast h = 15, equal pairs (county-cluster SE)",,,0.0249867923815905,0.0721806796685112,log nominal rate (bill / AV),1.09229836531556
+corelogic,lnom,"adaptive pair blocks (40's groups), DL (between-pair SE)",,,0.00542168073534439,0.0428694767079736,log nominal rate (bill / AV),1.09229836531556
+corelogic,lnom,"adaptive pair blocks (local D), DL (between-pair SE)",,,0.000199211946252827,0.0416676869777306,log nominal rate (bill / AV),1.09229836531556
+corelogic,lnom,"adaptive segment blocks, DL (SE clustered by pair)",,,0.00572498679825104,0.0398814997940889,log nominal rate (bill / AV),1.09229836531556
+corelogic,lp50,39 pooled h = 15 (county-cluster SE),0.0567452054334042,0.0369496287035856,,,log median sale price,0.805020431576575
+corelogic,lp50,"adaptive b30, population (between-pair SE)",0.0243100204362299,0.0286652236140208,,,log median sale price,0.805020431576575
+corelogic,lp50,"adaptive b30, DL (between-pair SE)",0.0100339890252003,0.0198329059111717,,,log median sale price,0.805020431576575
+corelogic,lp50,"40 contrast h = 15, equal pairs (county-cluster SE)",,,0.0465245015504241,0.0645867424244481,log median sale price,0.805020431576575
+corelogic,lp50,"adaptive pair blocks (40's groups), DL (between-pair SE)",,,0.0358546435700692,0.0323592047581871,log median sale price,0.805020431576575
+corelogic,lp50,"adaptive pair blocks (local D), DL (between-pair SE)",,,-0.00715811942377197,0.0408867424607003,log median sale price,0.805020431576575
+corelogic,lp50,"adaptive segment blocks, DL (SE clustered by pair)",,,0.00698132566142539,0.0400188314758967,log median sale price,0.805020431576575
+corelogic,lratio,39 pooled h = 15 (county-cluster SE),-0.0933924291284753,0.0576200505279063,,,log median assessment ratio,1.06024529087224
+corelogic,lratio,"adaptive b30, population (between-pair SE)",-0.0555963193973594,0.0431717182112456,,,log median assessment ratio,1.06024529087224
+corelogic,lratio,"adaptive b30, DL (between-pair SE)",-0.0256615183520951,0.0235548738958549,,,log median assessment ratio,1.06024529087224
+corelogic,lratio,"40 contrast h = 15, equal pairs (county-cluster SE)",,,-0.0118496985525308,0.0615144772722818,log median assessment ratio,1.06024529087224
+corelogic,lratio,"adaptive pair blocks (40's groups), DL (between-pair SE)",,,-0.00853443812847395,0.0487962103711006,log median assessment ratio,1.06024529087224
+corelogic,lratio,"adaptive pair blocks (local D), DL (between-pair SE)",,,-0.0307730904684654,0.0468554932342768,log median assessment ratio,1.06024529087224
+corelogic,lratio,"adaptive segment blocks, DL (SE clustered by pair)",,,-0.0393914949132751,0.0478340910739021,log median assessment ratio,1.06024529087224
+district,lenr,39 pooled h = 15 (county-cluster SE),0.0288860884986713,0.0132036127217918,,,log pupils,1.96503264226216
+district,lenr,"adaptive b30, population (between-pair SE)",0.0118650625546343,0.0132872457288548,,,log pupils,1.96503264226216
+district,lenr,"adaptive b30, DL (between-pair SE)",-0.00186671704492032,0.00685119056443626,,,log pupils,1.96503264226216
+district,lenr,"40 contrast h = 15, equal pairs (county-cluster SE)",,,0.0210396953647632,0.0203189414200042,log pupils,1.96503264226216
+district,lenr,"adaptive pair blocks (40's groups), DL (between-pair SE)",,,-0.00493466157749953,0.0137087694785648,log pupils,1.96503264226216
+district,lenr,"adaptive pair blocks (local D), DL (between-pair SE)",,,-0.0080388540167947,0.0136925274731601,log pupils,1.96503264226216
+district,lenr,"adaptive segment blocks, DL (SE clustered by pair)",,,-0.00290452310067894,0.0141916965993466,log pupils,1.96503264226216
+district,lspend,39 pooled h = 15 (county-cluster SE),-0.0334751224413297,0.0169051624895936,,,log current spending per pupil,0.366206536237019
+district,lspend,"adaptive b30, population (between-pair SE)",-0.0171768794794298,0.0128640189797823,,,log current spending per pupil,0.366206536237019
+district,lspend,"adaptive b30, DL (between-pair SE)",-0.00422387866697994,0.00974032353427408,,,log current spending per pupil,0.366206536237019
+district,lspend,"40 contrast h = 15, equal pairs (county-cluster SE)",,,-0.0374262952815529,0.0205113610511393,log current spending per pupil,0.366206536237019
+district,lspend,"adaptive pair blocks (40's groups), DL (between-pair SE)",,,-0.0281494308576324,0.0191932214361658,log current spending per pupil,0.366206536237019
+district,lspend,"adaptive pair blocks (local D), DL (between-pair SE)",,,-0.0159347928243312,0.0193997398908845,log current spending per pupil,0.366206536237019
+district,lspend,"adaptive segment blocks, DL (SE clustered by pair)",,,-0.026132208824793,0.0197924585099077,log current spending per pupil,0.366206536237019
+prices,hed,39 pooled h = 15 (county-cluster SE),0.0452593584672846,0.0378700431344317,,,price index: hedonic,0.195325152472222
+prices,hed,"adaptive b30, population (between-pair SE)",0.00151203837190902,0.0254067509723635,,,price index: hedonic,0.195325152472222
+prices,hed,"adaptive b30, DL (between-pair SE)",-0.00264321403413138,0.0171922932863503,,,price index: hedonic,0.195325152472222
+prices,hed,"40 contrast h = 15, equal pairs (county-cluster SE)",,,-0.00695444681008412,0.0670752052799826,price index: hedonic,0.195325152472222
+prices,hed,"adaptive pair blocks (40's groups), DL (between-pair SE)",,,0.0305842718194975,0.0351141873439027,price index: hedonic,0.195325152472222
+prices,hed,"adaptive pair blocks (local D), DL (between-pair SE)",,,0.00973410262465975,0.0345501816744183,price index: hedonic,0.195325152472222
+prices,hed,"adaptive segment blocks, DL (SE clustered by pair)",,,0.0158582722417373,0.0339221047109222,price index: hedonic,0.195325152472222

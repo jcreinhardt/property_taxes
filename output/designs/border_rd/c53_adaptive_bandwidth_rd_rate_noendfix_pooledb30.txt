@@ -1,0 +1,107 @@
+Adaptive-bandwidth border RD (ENDFIX=0, rules pooled,b30): 77 pairs, 2754 boundary points (10 km), 38004 tracts and 5822 districts within 60 mi; 1 tract outcomes, 0 district-unit outcomes; local fits 36,803; runtime 0.2 min on 6 cores (median 0 s per pair-unit, max 7 s)
+
+== end points: units whose foot point is a line end (end_foot) and whose projection beyond the end exceeds 5 km (beyond; dropped when ENDFIX=1), pairs with any
+     unit     n n_end_foot n_beyond pop_beyond_sh pairs_beyond
+    tract 38348       2213     1690         0.040           22
+ district  5960        192      166         0.057           18
+     unit  pair   n n_end_foot n_beyond pop_beyond_sh
+ district NJ-NY 288         45       44   0.545557504
+ district MI-OH 151         27       27   0.085868516
+ district DE-NJ  22         22       20   0.657995185
+ district IL-IN 324         17       12   0.018036823
+ district CT-RI  45         13       10   0.190112292
+ district MD-VA  28         12       10   0.140917486
+ district MI-WI  59          9        9   0.108583449
+ district AZ-CA  22          8        7   0.430900931
+ district NM-TX  36          6        6   0.338948355
+ district OR-WA 122          5        5   0.007358481
+ district CT-NY 191         10        3   0.013459262
+ district MN-WI 169          3        3   0.004553696
+
+== segments: ~100 km cuts merged to Kish n >= 30 per side within 15 mi
+ segments pairs len_med  len_min  len_max kish_min_med with_D sh_group_differs_from_pair_40 sh_group_differs_from_pair_localD pairs_split
+       99    90 279.377 3.061363 1485.405      26.6199     86                    0.09638554                        0.02325581           2
+
+== bandwidths chosen (points with an estimate in 2017; outcomes pooled): h_along km and h_perp mi by unit and rule
+  unit rule points ha_med ha_q90 sh_ha_200 hp_med hp_q10 hp_q90 sh_hp_gt15    sh_met neff_med
+ tract  b30   2621    200    200 0.6837085     30     15     30  0.7222434 0.4876002 28.16595
+
+== SE types for the all-boundary aggregate, effective rate (tract units): 2017 level and the 2023 change; 39's pooled RD re-estimated with the same SE types (est39h = WLS replica of c51's est39)
+   rule wpt wpair year   est se_hc se_cl se_hac30 se_hac60 se_emp est39 est39h se39_cl se39h_hc se39h_hac30 se39h_hac60 est_rel se_rel_hc se_rel_hac30 se_rel_hac60 se_rel_emp est39_rel se39_rel_cl se39h_rel_hac30 n_pairs
+    b30  iv    iv 2017 0.314 0.009 0.011    0.008    0.007  0.047 0.828  0.828   0.135    0.023       0.145       0.167   0.000     0.000        0.000        0.000      0.000     0.000       0.000           0.000      77
+    b30  iv    iv 2023 0.224 0.008 0.009    0.006    0.005  0.036 0.472  0.472   0.056    0.015       0.055       0.060  -0.070     0.008        0.006        0.005      0.027    -0.377       0.108           0.112      77
+ pooled  iv    iv 2017 0.304 0.011 0.016    0.010    0.009  0.054 0.828  0.828   0.135    0.023       0.145       0.167   0.000     0.000        0.000        0.000      0.000     0.000       0.000           0.000      74
+ pooled  iv    iv 2023 0.196 0.012 0.012    0.008    0.007  0.053 0.472  0.472   0.056    0.015       0.055       0.060  -0.078     0.012        0.009        0.008      0.039    -0.377       0.108           0.112      74
+    b30  iv    re 2017 0.551 0.014 0.015    0.014    0.012  0.065 0.828  0.828   0.135    0.023       0.145       0.167   0.000     0.000        0.000        0.000      0.000     0.000       0.000           0.000      77
+    b30  iv    re 2023 0.398 0.011 0.011    0.011    0.010  0.053 0.472  0.472   0.056    0.015       0.055       0.060  -0.143     0.012        0.010        0.009      0.034    -0.377       0.108           0.112      77
+ pooled  iv    re 2017 0.552 0.019 0.021    0.019    0.017  0.063 0.828  0.828   0.135    0.023       0.145       0.167   0.000     0.000        0.000        0.000      0.000     0.000       0.000           0.000      74
+ pooled  iv    re 2023 0.362 0.015 0.015    0.015    0.014  0.052 0.472  0.472   0.056    0.015       0.055       0.060  -0.175     0.016        0.014        0.012      0.036    -0.377       0.108           0.112      74
+    b30 pop   pop 2017 0.757 0.022 0.066    0.045    0.043  0.120 0.828  0.828   0.135    0.023       0.145       0.167   0.000     0.000        0.000        0.000      0.000     0.000       0.000           0.000      77
+    b30 pop   pop 2023 0.486 0.016 0.031    0.024    0.019  0.058 0.472  0.472   0.056    0.015       0.055       0.060  -0.262     0.020        0.037        0.035      0.092    -0.377       0.108           0.112      77
+ pooled pop   pop 2017 0.896 0.023 0.103    0.075    0.072  0.170 0.828  0.828   0.135    0.023       0.145       0.167   0.000     0.000        0.000        0.000      0.000     0.000       0.000           0.000      74
+ pooled pop   pop 2023 0.512 0.015 0.038    0.032    0.027  0.066 0.472  0.472   0.056    0.015       0.055       0.060  -0.380     0.020        0.060        0.056      0.127    -0.377       0.108           0.112      74
+
+== SE ratios vs 39 by rule and weighting (HAC30 / HAC30 main; _hc: HC1 / HC1; _cl: county-cluster / county-cluster; _emp: between-pair empirical / 39's county-cluster): median across outcomes, 2017 level and changes (median 2018+)
+   rule wpt wpair n_out lev17 lev17_min lev17_max  chg chg_min chg_max lev17_hc chg_hc lev17_cl chg_cl lev17_emp chg_emp
+    b30  iv    iv     1  0.05      0.05      0.05 0.07    0.07    0.07     0.37   0.39     0.08   0.08      0.35    0.24
+ pooled  iv    iv     1  0.07      0.07      0.07 0.09    0.09    0.09     0.49   0.56     0.12   0.11      0.40    0.32
+    b30 pop   pop     1  0.31      0.31      0.31 0.45    0.45    0.45     0.96   1.09     0.49   0.64      0.89    0.92
+ pooled pop   pop     1  0.52      0.52      0.52 0.67    0.67    0.67     0.99   1.17     0.77   0.89      1.26    1.39
+
+== per outcome, population weights within and across pairs (like-for-like with 39): estimates and SEs of the 2017 level, ratios HAC30 / HAC30
+   rule outcome est39 se39_cl se39_hac30 se39_hac60   est se_hc se_hac30 se_hac60 se_emp r_lev17 r_lev17_hc r_chg r_chg_hc d_lev17_t d_chg_t_max
+    b30     eff 0.828   0.135      0.145      0.167 0.757 0.022    0.045    0.043   0.12    0.31       0.96  0.45     1.09      -0.5         1.2
+ pooled     eff 0.828   0.135      0.145      0.167 0.896 0.023    0.075    0.072   0.17    0.52       0.99  0.67     1.17       0.5         0.9
+
+== per outcome, inverse-variance within and across pairs (HAC30 weights): ratios and point differences
+   rule outcome r_lev17 r_lev17_hc r_chg r_chg_hc est39   est d_lev17_t d_chg_t_max
+    b30     eff    0.05       0.37  0.07     0.39 0.828 0.314      -3.8         3.4
+ pooled     eff    0.07       0.49  0.09     0.56 0.828 0.304      -3.9         2.8
+
+== per pair: HAC30 SE of the adaptive pair aggregate / HAC30 SE of the pooled per-pair fit (h = 15), median across pairs (_hc: HC1 / HC1); share of pairs with a ratio < 1
+ wpt outcome n_pairs lev17 lev17_hc  chg chg_hc sh_gain_lev sh_gain_chg
+  iv     eff      77  0.72     0.77 0.74   0.76        0.88        0.87
+ pop     eff      77  0.81     0.84 0.82   0.86        0.80        0.79
+
+== the rate discontinuity and its narrowing, population weights within and across pairs (tract units), with and without NJ-NY
+  drop   rule year   est se_hac30 se_emp est_rel se_rel_hac30 se_rel_emp est39 est39_rel n_pairs
+ NJ-NY    b30 2017 0.763    0.032  0.146   0.000        0.000      0.000 0.828     0.000      76
+ NJ-NY    b30 2020 0.608    0.024  0.109  -0.124        0.020      0.057 0.609    -0.194      73
+ NJ-NY    b30 2023 0.478    0.021  0.070  -0.270        0.021      0.111 0.472    -0.377      76
+ NJ-NY pooled 2017 0.845    0.044  0.203   0.000        0.000      0.000 0.828     0.000      73
+ NJ-NY pooled 2020 0.666    0.034  0.148  -0.142        0.022      0.069 0.609    -0.194      71
+ NJ-NY pooled 2023 0.484    0.032  0.076  -0.343        0.032      0.152 0.472    -0.377      73
+  none    b30 2017 0.757    0.045  0.120   0.000        0.000      0.000 0.828     0.000      77
+  none    b30 2020 0.588    0.029  0.092  -0.140        0.031      0.048 0.609    -0.194      74
+  none    b30 2023 0.486    0.024  0.058  -0.262        0.037      0.092 0.472    -0.377      77
+  none pooled 2017 0.896    0.075  0.170   0.000        0.000      0.000 0.828     0.000      74
+  none pooled 2020 0.666    0.042  0.122  -0.198        0.048      0.072 0.609    -0.194      72
+  none pooled 2023 0.512    0.032  0.066  -0.380        0.060      0.127 0.472    -0.377      74
+
+== along-boundary variation of D(beta, 2017) (effective rate, pp): length-weighted between-pair SD of the pair means vs within-pair SD of the local estimates (raw; net of HC1 noise; net of HAC30 noise); share of boundary length where the local sign differs from the pair's (sig: |D| > 2 HAC30 SE)
+ rule                points pairs points   len_km sd_between sd_within sd_within_adj sd_within_adj_hac sh_len_disagree sh_len_disagree_sig sh_pairs_any_disagree
+  b30                   all    77   2621 26120.44      0.548     0.428         0.340             0.321           0.048               0.008                 0.182
+  b30 Kish n >= 10 per side    68   2183 21759.55      0.512     0.269         0.226             0.201           0.033               0.006                 0.147
+
+== grouped contrast (above minus below-median gap) of the change vs 2017, b30: pair blocks (40's groups; pairs grouped by local D) and segment blocks; mean 2020-24 [SE from HAC30 pair SEs | between-block | clustered by pair], 2018-19, pre mean 2013-16 and pre slope; 40's contrasts
+
+-- pairs (40's groups), tract units
+ outcome weighting     n            pre        pre_slope       post1819                   post2024        c40_h15        c40_opt
+     eff     equal 35/35 +0.008 (0.071) -0.0228 (0.0281) -0.022 (0.041) -0.125 [0.034 | 0.077 | -] -0.227 (0.066) -0.151 (0.079)
+     eff        iv 35/35 +0.075 (0.040) -0.0315 (0.0100) +0.000 (0.019) -0.128 [0.013 | 0.036 | -] -0.227 (0.066) -0.151 (0.079)
+     eff       pop 35/35 -0.000 (0.066) +0.0054 (0.0311) -0.050 (0.037) -0.200 [0.052 | 0.116 | -] -0.227 (0.066) -0.151 (0.079)
+     eff        re 35/35 +0.021 (0.053) -0.0131 (0.0175) -0.012 (0.031) -0.138 [0.019 | 0.060 | -] -0.227 (0.066) -0.151 (0.079)
+
+-- pairs (local D), tract units
+ outcome weighting     n            pre        pre_slope       post1819                   post2024        c40_h15        c40_opt
+     eff     equal 38/35 -0.020 (0.067) -0.0370 (0.0131) -0.043 (0.039) -0.196 [0.032 | 0.071 | -] -0.227 (0.066) -0.151 (0.079)
+     eff        iv 38/35 +0.042 (0.047) -0.0290 (0.0127) -0.003 (0.018) -0.141 [0.013 | 0.035 | -] -0.227 (0.066) -0.151 (0.079)
+     eff       pop 38/35 -0.056 (0.077) +0.0241 (0.0124) -0.008 (0.044) -0.239 [0.069 | 0.136 | -] -0.227 (0.066) -0.151 (0.079)
+     eff        re 38/35 +0.021 (0.052) -0.0191 (0.0115) -0.008 (0.030) -0.160 [0.019 | 0.057 | -] -0.227 (0.066) -0.151 (0.079)
+
+-- segments, tract units
+ outcome weighting     n            pre        pre_slope       post1819                       post2024        c40_h15        c40_opt
+     eff     equal 42/40 -0.020 (0.063) -0.0314 (0.0124) -0.047 (0.038) -0.205 [0.031 | 0.072 | 0.075] -0.227 (0.066) -0.151 (0.079)
+     eff        iv 42/40 +0.077 (0.039) -0.0298 (0.0141) -0.002 (0.019) -0.134 [0.013 | 0.039 | 0.038] -0.227 (0.066) -0.151 (0.079)
+     eff       pop 42/40 -0.030 (0.077) +0.0249 (0.0116) -0.035 (0.060) -0.300 [0.070 | 0.162 | 0.167] -0.227 (0.066) -0.151 (0.079)
+     eff        re 42/40 +0.029 (0.050) -0.0156 (0.0134) -0.014 (0.031) -0.170 [0.019 | 0.061 | 0.064] -0.227 (0.066) -0.151 (0.079)

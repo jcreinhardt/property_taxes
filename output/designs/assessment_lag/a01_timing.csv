@@ -1,0 +1,10 @@
+model,term,estimate,se,n
+"d log(bill/AV) on d log(AV/parcel): lead, same year, lag","f(dlav, 1)",0.0111617008943549,0.00758478001033654,75482
+"d log(bill/AV) on d log(AV/parcel): lead, same year, lag",dlav,-0.841468098309537,0.0291899440730941,75482
+"d log(bill/AV) on d log(AV/parcel): lead, same year, lag","l(dlav, 1)",0.000137812375702887,0.0190973546113453,75482
+"d log(AV/parcel) on d log(bill/AV): lead, same year, lag","f(dlnom_roll, 1)",-0.121750129826973,0.0208487000388247,75482
+"d log(AV/parcel) on d log(bill/AV): lead, same year, lag",dlnom_roll,-0.662298049545313,0.0514320937000994,75482
+"d log(AV/parcel) on d log(bill/AV): lead, same year, lag","l(dlnom_roll, 1)",-0.107317437726075,0.0127063127454422,75482
+"d log(bill/parcel) on d log(AV/parcel): lead, same year, lag","f(dlav, 1)",0.0111617008943555,0.00758478001033676,75482
+"d log(bill/parcel) on d log(AV/parcel): lead, same year, lag",dlav,0.158531901690469,0.0291899440730948,75482
+"d log(bill/parcel) on d log(AV/parcel): lead, same year, lag","l(dlav, 1)",0.000137812375703266,0.0190973546113453,75482

@@ -1,0 +1,61 @@
+sample,outcome,term,estimate,se,n
+non-annual tracts,m_le,1,0.0201827044595106,0.0333681147919179,28685
+non-annual tracts,m_le,2,0.0618034027964125,0.033052745826908,28685
+non-annual tracts,m_le,3,0.118413461618241,0.0339764057841608,28685
+non-annual tracts,m_le,4+ / none since 2013,0.0426756088424491,0.0202024974026796,28685
+non-annual tracts,m_ln,1,0.0597369015184918,0.0340260277499216,28685
+non-annual tracts,m_ln,2,-0.0388554924169615,0.0676671922942276,28685
+non-annual tracts,m_ln,3,-0.0109890721985669,0.0568086321007807,28685
+non-annual tracts,m_ln,4+ / none since 2013,0.0241049112916707,0.039832932780016,28685
+non-annual tracts,m_la,1,-0.0395541970589814,0.030903261385003,28685
+non-annual tracts,m_la,2,0.100658895213373,0.0454318515396095,28685
+non-annual tracts,m_la,3,0.129402533816807,0.0427305188443918,28685
+non-annual tracts,m_la,4+ / none since 2013,0.0185706975507784,0.0290249362199988,28685
+"rare-revaluation tracts (>= 5 y, one step, none)",m_le,1,0.0580315119083242,0.0414719756679531,10252
+"rare-revaluation tracts (>= 5 y, one step, none)",m_le,2,0.0585758521584482,0.0385078161043491,10252
+"rare-revaluation tracts (>= 5 y, one step, none)",m_le,3,0.107067674621252,0.0383722972579468,10252
+"rare-revaluation tracts (>= 5 y, one step, none)",m_le,4+ / none since 2013,0.076094645836446,0.0307208213659547,10252
+"rare-revaluation tracts (>= 5 y, one step, none)",m_ln,1,0.0837783144802948,0.0462883234947757,10252
+"rare-revaluation tracts (>= 5 y, one step, none)",m_ln,2,-0.0050495092836646,0.0654520909660617,10252
+"rare-revaluation tracts (>= 5 y, one step, none)",m_ln,3,-0.0106530808918065,0.0738693110086824,10252
+"rare-revaluation tracts (>= 5 y, one step, none)",m_ln,4+ / none since 2013,0.194269834852506,0.0425030569863997,10252
+"rare-revaluation tracts (>= 5 y, one step, none)",m_la,1,-0.0257468025719702,0.0345305833247114,10252
+"rare-revaluation tracts (>= 5 y, one step, none)",m_la,2,0.0636253614421126,0.0483667826258842,10252
+"rare-revaluation tracts (>= 5 y, one step, none)",m_la,3,0.117720755513058,0.0716675222489261,10252
+"rare-revaluation tracts (>= 5 y, one step, none)",m_la,4+ / none since 2013,-0.11817518901606,0.0335561651055358,10252
+cyclical 2-4 year tracts,m_le,1,0.0110251671681074,0.0367307638540606,18433
+cyclical 2-4 year tracts,m_le,2,0.097531365836343,0.0328778024390547,18433
+cyclical 2-4 year tracts,m_le,3,0.120275807554421,0.0397159184249699,18433
+cyclical 2-4 year tracts,m_le,4+ / none since 2013,0.0196207819628106,0.015076044517187,18433
+cyclical 2-4 year tracts,m_ln,1,0.0565455802446943,0.0369624332643018,18433
+cyclical 2-4 year tracts,m_ln,2,0.0312217212925302,0.0545798954668839,18433
+cyclical 2-4 year tracts,m_ln,3,0.0442991352326825,0.0387309928147969,18433
+cyclical 2-4 year tracts,m_ln,4+ / none since 2013,-0.0589720665855419,0.0315519402487919,18433
+cyclical 2-4 year tracts,m_la,1,-0.0455204130765864,0.0339379339316481,18433
+cyclical 2-4 year tracts,m_la,2,0.0663096445438134,0.0371261600424991,18433
+cyclical 2-4 year tracts,m_la,3,0.0759766723217388,0.0242916450893217,18433
+cyclical 2-4 year tracts,m_la,4+ / none since 2013,0.0785928485483537,0.0290841517558547,18433
+non-annual tracts | county FE,m_le,1,-0.0113345318549967,0.0339951951101621,28358
+non-annual tracts | county FE,m_le,2,0.0645999744902475,0.0319389504691196,28358
+non-annual tracts | county FE,m_le,3,0.021095964035467,0.0129364978715195,28358
+non-annual tracts | county FE,m_le,4+ / none since 2013,0.0113639614845119,0.0091007226843927,28358
+non-annual tracts | county FE,m_ln,1,0.000849784331530601,0.0301160570969823,28358
+non-annual tracts | county FE,m_ln,2,0.0528459794492074,0.034067935420169,28358
+non-annual tracts | county FE,m_ln,3,0.0359561394207643,0.0146200721983368,28358
+non-annual tracts | county FE,m_ln,4+ / none since 2013,0.022171979236089,0.0126959423636572,28358
+non-annual tracts | county FE,m_la,1,-0.0121843161865268,0.00910627323061783,28358
+non-annual tracts | county FE,m_la,2,0.0117539950410408,0.0118640299742586,28358
+non-annual tracts | county FE,m_la,3,-0.0148601753852966,0.0141002323256415,28358
+non-annual tracts | county FE,m_la,4+ / none since 2013,-0.0108080177515767,0.0120050414599875,28358
+"rare-revaluation tracts (>= 5 y, one step, none) | county FE",m_le,1,0.0399712566421168,0.0302845602031221,9889
+"rare-revaluation tracts (>= 5 y, one step, none) | county FE",m_le,2,0.0230289657553073,0.0324416083864807,9889
+"rare-revaluation tracts (>= 5 y, one step, none) | county FE",m_le,3,0.0270369276881446,0.0290884130203467,9889
+"rare-revaluation tracts (>= 5 y, one step, none) | county FE",m_le,4+ / none since 2013,0.0279958339300044,0.0250069388414619,9889
+"rare-revaluation tracts (>= 5 y, one step, none) | county FE",m_ln,1,0.0811855655476926,0.0383540885510979,9889
+"rare-revaluation tracts (>= 5 y, one step, none) | county FE",m_ln,2,0.0652745627450064,0.0426004204681525,9889
+"rare-revaluation tracts (>= 5 y, one step, none) | county FE",m_ln,3,0.110063150599482,0.0371289878356879,9889
+"rare-revaluation tracts (>= 5 y, one step, none) | county FE",m_ln,4+ / none since 2013,0.109784292799629,0.0340036372846133,9889
+"rare-revaluation tracts (>= 5 y, one step, none) | county FE",m_la,1,-0.0412143089055757,0.0330188264635758,9889
+"rare-revaluation tracts (>= 5 y, one step, none) | county FE",m_la,2,-0.042245596989699,0.0312281229651021,9889
+"rare-revaluation tracts (>= 5 y, one step, none) | county FE",m_la,3,-0.0830262229113368,0.0299680783220054,9889
+"rare-revaluation tracts (>= 5 y, one step, none) | county FE",m_la,4+ / none since 2013,-0.0817884588696248,0.0273493782666713,9889
