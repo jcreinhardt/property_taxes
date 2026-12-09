@@ -1,0 +1,57 @@
+y,r2,spec
+2012,0.610577530124272,1 populations only
+2013,0.607431960251561,1 populations only
+2014,0.602675379691256,1 populations only
+2015,0.59370262428459,1 populations only
+2016,0.605111139458572,1 populations only
+2017,0.616694142026433,1 populations only
+2018,0.620048346478228,1 populations only
+2019,0.62169488197806,1 populations only
+2012,0.690794434609679,2 + log distance
+2013,0.687440339936765,2 + log distance
+2014,0.683688270728583,2 + log distance
+2015,0.675069860752086,2 + log distance
+2016,0.686428346415919,2 + log distance
+2017,0.696377292887545,2 + log distance
+2018,0.700343991381982,2 + log distance
+2019,0.700573724370926,2 + log distance
+2012,0.745489849180432,3 + flexible distance (cubic in log)
+2013,0.742261464208351,3 + flexible distance (cubic in log)
+2014,0.740519537760882,3 + flexible distance (cubic in log)
+2015,0.734649662942141,3 + flexible distance (cubic in log)
+2016,0.743003450476459,3 + flexible distance (cubic in log)
+2017,0.75116300598475,3 + flexible distance (cubic in log)
+2018,0.755991268971897,3 + flexible distance (cubic in log)
+2019,0.755817934003789,3 + flexible distance (cubic in log)
+2012,0.745533905001356,"4 = 3, distance coefficients by year"
+2013,0.742301186181211,"4 = 3, distance coefficients by year"
+2014,0.740536622707573,"4 = 3, distance coefficients by year"
+2015,0.734752176213309,"4 = 3, distance coefficients by year"
+2016,0.743022004241516,"4 = 3, distance coefficients by year"
+2017,0.751174921577115,"4 = 3, distance coefficients by year"
+2018,0.756029142427025,"4 = 3, distance coefficients by year"
+2019,0.755869065480733,"4 = 3, distance coefficients by year"
+2012,0.745674640310202,"5 = 3, population coefficients by year"
+2013,0.742451709475598,"5 = 3, population coefficients by year"
+2014,0.740640301635042,"5 = 3, population coefficients by year"
+2015,0.734751480249188,"5 = 3, population coefficients by year"
+2016,0.743026410186428,"5 = 3, population coefficients by year"
+2017,0.751347318785276,"5 = 3, population coefficients by year"
+2018,0.756261666767999,"5 = 3, population coefficients by year"
+2019,0.756042483393969,"5 = 3, population coefficients by year"
+2012,0.74572479033374,"6 = 3, all coefficients by year"
+2013,0.742495289553284,"6 = 3, all coefficients by year"
+2014,0.740653160773563,"6 = 3, all coefficients by year"
+2015,0.734840967329958,"6 = 3, all coefficients by year"
+2016,0.743044636337205,"6 = 3, all coefficients by year"
+2017,0.751351671971881,"6 = 3, all coefficients by year"
+2018,0.756291120086934,"6 = 3, all coefficients by year"
+2019,0.756091908547806,"6 = 3, all coefficients by year"
+2012,0.990261037825658,benchmark: pair + year fixed effects
+2013,0.993309519812198,benchmark: pair + year fixed effects
+2014,0.995867578711126,benchmark: pair + year fixed effects
+2015,0.992148189092421,benchmark: pair + year fixed effects
+2016,0.995033374013711,benchmark: pair + year fixed effects
+2017,0.993973822104252,benchmark: pair + year fixed effects
+2018,0.994845750424326,benchmark: pair + year fixed effects
+2019,0.993915421878163,benchmark: pair + year fixed effects

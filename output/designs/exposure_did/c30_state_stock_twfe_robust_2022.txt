@@ -1,0 +1,183 @@
+Robustness of the event study of the stock of filers on year x dN (log change of the net-of-tax rate), reference year 2016, with FL x (year >= 2017) and TX x (year >= 2017);
+50 states, TY2012-2022; SE clustered by state. Regions: Census (4). Controls: unemployment rate, real GDP growth.
+SD of dN: 0.0034 overall, 0.0032 within region (weighted by 2016 returns: 0.0038, 0.0031).
+
+Event study, relative to 2016: b (se), elasticity for a, b, d; pp of returns per 1% change of the net-of-tax rate for c
+Key: <outcome, weight, spec>
+                                           outcome                   weight
+                                            <char>                   <char>
+ 1:                           (a) Log returns, all               unweighted
+ 2:                           (a) Log returns, all               unweighted
+ 3:                           (a) Log returns, all               unweighted
+ 4:                           (a) Log returns, all               unweighted
+ 5:                           (a) Log returns, all weighted by 2016 returns
+ 6:                           (a) Log returns, all weighted by 2016 returns
+ 7:                           (a) Log returns, all weighted by 2016 returns
+ 8:                           (a) Log returns, all weighted by 2016 returns
+ 9:               (b) Log returns, AGI $1m or more               unweighted
+10:               (b) Log returns, AGI $1m or more               unweighted
+11:               (b) Log returns, AGI $1m or more               unweighted
+12:               (b) Log returns, AGI $1m or more               unweighted
+13:               (b) Log returns, AGI $1m or more weighted by 2016 returns
+14:               (b) Log returns, AGI $1m or more weighted by 2016 returns
+15:               (b) Log returns, AGI $1m or more weighted by 2016 returns
+16:               (b) Log returns, AGI $1m or more weighted by 2016 returns
+17: (c) Share of returns with AGI $1m or more (pp)               unweighted
+18: (c) Share of returns with AGI $1m or more (pp)               unweighted
+19: (c) Share of returns with AGI $1m or more (pp)               unweighted
+20: (c) Share of returns with AGI $1m or more (pp)               unweighted
+21: (c) Share of returns with AGI $1m or more (pp) weighted by 2016 returns
+22: (c) Share of returns with AGI $1m or more (pp) weighted by 2016 returns
+23: (c) Share of returns with AGI $1m or more (pp) weighted by 2016 returns
+24: (c) Share of returns with AGI $1m or more (pp) weighted by 2016 returns
+25:             (d) Log returns, AGI $500k or more               unweighted
+26:             (d) Log returns, AGI $500k or more               unweighted
+27:             (d) Log returns, AGI $500k or more               unweighted
+28:             (d) Log returns, AGI $500k or more               unweighted
+29:             (d) Log returns, AGI $500k or more weighted by 2016 returns
+30:             (d) Log returns, AGI $500k or more weighted by 2016 returns
+31:             (d) Log returns, AGI $500k or more weighted by 2016 returns
+32:             (d) Log returns, AGI $500k or more weighted by 2016 returns
+                                           outcome                   weight
+                                            <char>                   <char>
+                                spec         2012         2013         2014
+                              <fctr>       <char>       <char>       <char>
+ 1:                         baseline  1.43 (1.77)  0.69 (1.18)  0.41 (1.00)
+ 2:            region x year effects  1.74 (1.81)  0.90 (1.24)  0.57 (1.06)
+ 3:                         controls  0.44 (1.55) -0.03 (1.02)  0.14 (0.95)
+ 4: region x year effects + controls  0.77 (1.56)  0.27 (1.06)  0.28 (1.02)
+ 5:                         baseline -0.73 (1.06) -0.36 (0.84) -0.53 (0.66)
+ 6:            region x year effects -1.14 (0.73) -0.93 (0.59) -0.92 (0.50)
+ 7:                         controls -1.49 (1.08) -1.34 (0.78) -0.91 (0.48)
+ 8: region x year effects + controls -1.77 (0.91) -1.61 (0.55) -1.16 (0.46)
+ 9:                         baseline 10.76 (6.95)  8.82 (6.90)  9.12 (6.60)
+10:            region x year effects 11.17 (6.82) 10.11 (7.12) 10.46 (6.88)
+11:                         controls  4.30 (4.47)  4.55 (5.43)  7.94 (4.84)
+12: region x year effects + controls  4.24 (4.12)  6.12 (5.37)  9.13 (4.92)
+13:                         baseline 12.45 (6.51)  7.67 (7.58)  9.67 (7.51)
+14:            region x year effects  8.41 (5.64)  4.81 (6.31)  7.85 (6.66)
+15:                         controls  7.96 (4.33)  2.32 (6.41)  7.34 (6.24)
+16: region x year effects + controls  3.94 (4.50)  0.29 (5.44)  5.79 (5.56)
+17:                         baseline  0.03 (0.02)  0.03 (0.01)  0.03 (0.02)
+18:            region x year effects  0.03 (0.02)  0.02 (0.01)  0.03 (0.02)
+19:                         controls  0.02 (0.01)  0.02 (0.01)  0.03 (0.01)
+20: region x year effects + controls  0.01 (0.01)  0.02 (0.01)  0.03 (0.01)
+21:                         baseline  0.05 (0.02)  0.04 (0.01)  0.03 (0.02)
+22:            region x year effects  0.04 (0.01)  0.03 (0.01)  0.03 (0.02)
+23:                         controls  0.05 (0.01)  0.04 (0.01)  0.03 (0.02)
+24: region x year effects + controls  0.03 (0.01)  0.02 (0.01)  0.03 (0.01)
+25:                         baseline  8.44 (6.03)  6.51 (5.35)  8.29 (5.11)
+26:            region x year effects  9.39 (5.66)  7.95 (5.19)  9.42 (5.20)
+27:                         controls  3.22 (4.09)  3.14 (4.31)  7.44 (3.73)
+28: region x year effects + controls  3.92 (3.46)  4.76 (3.94)  8.32 (3.63)
+29:                         baseline  9.69 (5.99)  6.63 (5.95)  8.38 (5.62)
+30:            region x year effects  6.12 (4.23)  3.75 (4.51)  6.29 (4.91)
+31:                         controls  6.16 (3.97)  2.49 (5.06)  6.55 (4.60)
+32: region x year effects + controls  2.63 (3.40)  0.29 (3.96)  4.62 (4.15)
+                                spec         2012         2013         2014
+                              <fctr>       <char>       <char>       <char>
+            2015        2016         2017         2018         2019
+          <char>      <char>       <char>       <char>       <char>
+ 1:  0.36 (0.66) 0.00 (0.00) -0.41 (0.65) -0.23 (0.87)  1.44 (1.24)
+ 2:  0.38 (0.69) 0.00 (0.00) -0.63 (0.62) -0.58 (0.83)  0.38 (1.13)
+ 3:  0.06 (0.61) 0.00 (0.00) -0.71 (0.61) -0.36 (0.86)  1.16 (1.18)
+ 4:  0.09 (0.65) 0.00 (0.00) -0.84 (0.65) -0.65 (0.85)  0.17 (1.13)
+ 5: -0.25 (0.31) 0.00 (0.00) -0.47 (0.90) -0.11 (0.99)  2.51 (1.30)
+ 6: -0.54 (0.29) 0.00 (0.00) -0.16 (0.57)  0.38 (0.76)  2.33 (1.04)
+ 7: -0.78 (0.34) 0.00 (0.00) -0.76 (0.84) -0.53 (1.03)  2.05 (1.14)
+ 8: -1.02 (0.25) 0.00 (0.00) -0.42 (0.60)  0.01 (0.83)  1.93 (0.99)
+ 9:  5.11 (3.80) 0.00 (0.00)  3.62 (4.56)  9.37 (4.16) 11.34 (4.87)
+10:  5.02 (3.89) 0.00 (0.00)  1.43 (3.72)  6.91 (3.80)  8.59 (4.68)
+11:  3.33 (3.67) 0.00 (0.00)  1.36 (4.56)  8.47 (3.64)  9.40 (4.38)
+12:  3.25 (3.77) 0.00 (0.00) -0.27 (3.55)  6.39 (3.25)  6.98 (4.09)
+13:  6.10 (5.09) 0.00 (0.00) 17.07 (8.55) 16.66 (7.23) 20.01 (7.81)
+14:  3.64 (4.54) 0.00 (0.00) 12.67 (6.32) 15.49 (4.96) 17.94 (5.01)
+15:  3.34 (4.10) 0.00 (0.00) 15.48 (7.34) 14.48 (5.39) 17.55 (6.21)
+16:  0.69 (3.58) 0.00 (0.00) 11.02 (5.10) 13.47 (3.15) 15.73 (3.70)
+17:  0.01 (0.01) 0.00 (0.00)  0.00 (0.01)  0.01 (0.02)  0.02 (0.02)
+18:  0.01 (0.01) 0.00 (0.00) -0.00 (0.01)  0.01 (0.01)  0.02 (0.02)
+19:  0.01 (0.01) 0.00 (0.00) -0.00 (0.01)  0.01 (0.02)  0.01 (0.02)
+20:  0.01 (0.01) 0.00 (0.00) -0.01 (0.01)  0.01 (0.01)  0.01 (0.01)
+21:  0.02 (0.01) 0.00 (0.00) -0.00 (0.03) -0.01 (0.03) -0.01 (0.03)
+22:  0.01 (0.01) 0.00 (0.00) -0.00 (0.01) -0.00 (0.02)  0.00 (0.02)
+23:  0.01 (0.01) 0.00 (0.00) -0.00 (0.03) -0.02 (0.03) -0.01 (0.03)
+24:  0.01 (0.01) 0.00 (0.00) -0.01 (0.01) -0.01 (0.02) -0.00 (0.02)
+25:  5.74 (3.06) 0.00 (0.00)  3.21 (3.25)  6.46 (3.47)  8.61 (3.86)
+26:  5.91 (3.07) 0.00 (0.00)  1.34 (2.46)  4.25 (2.79)  6.76 (3.32)
+27:  4.33 (2.93) 0.00 (0.00)  1.33 (3.48)  5.73 (3.30)  7.02 (3.86)
+28:  4.49 (2.85) 0.00 (0.00)  0.01 (2.65)  3.85 (2.56)  5.49 (3.13)
+29:  5.98 (3.82) 0.00 (0.00) 12.69 (6.89) 11.08 (7.04) 13.95 (8.04)
+30:  3.92 (3.41) 0.00 (0.00)  9.59 (4.41) 10.22 (3.75) 13.54 (3.96)
+31:  3.88 (3.03) 0.00 (0.00) 11.47 (6.01)  9.43 (5.96) 12.07 (7.06)
+32:  1.69 (2.61) 0.00 (0.00)  8.34 (3.48)  8.74 (2.58) 11.91 (3.05)
+            2015        2016         2017         2018         2019
+          <char>      <char>       <char>       <char>       <char>
+             2020          2021         2022
+           <char>        <char>       <char>
+ 1:   1.41 (1.60)   1.48 (1.65)  1.60 (1.74)
+ 2:   0.16 (1.54)   0.39 (1.74)  0.53 (1.90)
+ 3:   0.54 (1.85)   0.70 (1.56)  1.34 (1.70)
+ 4:  -0.65 (1.73)  -0.36 (1.63)  0.27 (1.87)
+ 5:   2.71 (1.41)   3.12 (1.32)  4.71 (1.12)
+ 6:   1.59 (1.06)   2.64 (1.28)  3.77 (1.50)
+ 7:   1.58 (1.60)   1.85 (1.26)  3.49 (1.14)
+ 8:   1.13 (1.08)   2.00 (1.16)  3.02 (1.32)
+ 9:  14.40 (5.99)  16.95 (6.86) 21.45 (6.31)
+10:  11.46 (6.09)  13.02 (6.99) 17.17 (6.95)
+11:   9.28 (7.75)  12.80 (6.39) 20.27 (5.89)
+12:   6.24 (7.43)   8.86 (6.18) 15.92 (6.58)
+13:  22.07 (9.52)  25.02 (9.77) 34.93 (7.73)
+14:  21.74 (4.41)  24.38 (4.57) 28.34 (6.34)
+15: 15.47 (10.24)  17.68 (9.24) 28.75 (7.74)
+16:  18.98 (4.61)  19.87 (3.32) 24.30 (5.48)
+17:   0.03 (0.02)   0.04 (0.04)  0.06 (0.03)
+18:   0.03 (0.02)   0.05 (0.04)  0.06 (0.03)
+19:   0.03 (0.02)   0.04 (0.04)  0.06 (0.03)
+20:   0.02 (0.02)   0.04 (0.04)  0.06 (0.03)
+21:  -0.00 (0.05)  -0.04 (0.08)  0.02 (0.05)
+22:   0.02 (0.02)   0.01 (0.04)  0.04 (0.03)
+23:  -0.01 (0.05)  -0.05 (0.08)  0.01 (0.06)
+24:   0.01 (0.02)   0.00 (0.04)  0.03 (0.03)
+25:  12.04 (5.23)  13.32 (6.23) 16.28 (4.95)
+26:   9.97 (4.90)  10.38 (5.81) 13.37 (5.03)
+27:   8.01 (6.75)  10.13 (6.18) 15.42 (5.29)
+28:   5.81 (5.95)   7.01 (5.32) 12.34 (5.05)
+29: 15.61 (10.31) 17.70 (10.40) 24.32 (8.83)
+30:  16.74 (4.03)  19.02 (3.71) 21.58 (4.07)
+31: 10.43 (11.15) 11.97 (10.62) 19.65 (9.13)
+32:  14.68 (4.09)  15.52 (3.12) 18.65 (3.72)
+             2020          2021         2022
+           <char>        <char>       <char>
+
+Pooled: coefficient on dN x (year >= 2018)
+Key: <outcome, weight>
+                                          outcome                   weight
+                                           <char>                   <char>
+1:                           (a) Log returns, all               unweighted
+2:                           (a) Log returns, all weighted by 2016 returns
+3:               (b) Log returns, AGI $1m or more               unweighted
+4:               (b) Log returns, AGI $1m or more weighted by 2016 returns
+5: (c) Share of returns with AGI $1m or more (pp)               unweighted
+6: (c) Share of returns with AGI $1m or more (pp) weighted by 2016 returns
+7:             (d) Log returns, AGI $500k or more               unweighted
+8:             (d) Log returns, AGI $500k or more weighted by 2016 returns
+       baseline region x year effects     controls
+         <char>                <char>       <char>
+1:  0.76 (1.86)          -0.28 (1.89)  0.72 (1.73)
+2:  2.99 (1.18)           2.72 (1.08)  2.53 (1.18)
+3:  8.56 (6.56)           5.22 (6.21)  8.52 (5.98)
+4: 13.55 (7.65)          14.82 (3.49) 11.05 (7.61)
+5:  0.02 (0.03)           0.02 (0.02)  0.02 (0.03)
+6: -0.03 (0.04)          -0.00 (0.02) -0.03 (0.04)
+7:  6.06 (6.33)           3.42 (5.64)  6.07 (5.98)
+8:  8.40 (8.73)          10.89 (3.53)  6.48 (8.79)
+   region x year effects + controls
+                             <char>
+1:                     -0.31 (1.76)
+2:                      2.56 (0.95)
+3:                      5.24 (5.55)
+4:                     14.22 (3.24)
+5:                      0.02 (0.02)
+6:                     -0.00 (0.02)
+7:                      3.41 (5.14)
+8:                     10.50 (3.51)
