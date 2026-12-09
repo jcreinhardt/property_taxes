@@ -1,0 +1,101 @@
+Elderly returns (primary taxpayer 60 or older, TY2015 on) and itemised charitable contributions by state on state + year fixed effects and year x dN
+(log change of the net-of-tax rate, TY2017 -> TY2018); reference year 2016, TY2012-2022, SE clustered by state. b (se): elasticity with respect to the net-of-tax rate.
+TY2016, 50 states: elderly returns are 23.8% of all returns and 33.0% of returns with AGI of $500k or more.
+Itemisers, 50 states: all classes 31.0% of returns in 2017, 11.5% in 2018 (contributions $255bn -> $196bn); AGI $500k or more 93.8% -> 70.4% ($100bn -> $101bn).
+
+Key: <outcome, weight, sample>
+                                                outcome
+                                                 <char>
+ 1:                        (a) Log elderly returns, all
+ 2:                        (a) Log elderly returns, all
+ 3:                        (a) Log elderly returns, all
+ 4:                        (a) Log elderly returns, all
+ 5:          (b) Log elderly returns, AGI $500k or more
+ 6:          (b) Log elderly returns, AGI $500k or more
+ 7:          (b) Log elderly returns, AGI $500k or more
+ 8:          (b) Log elderly returns, AGI $500k or more
+ 9:               (c) Log charitable contributions, all
+10:               (c) Log charitable contributions, all
+11:               (c) Log charitable contributions, all
+12:               (c) Log charitable contributions, all
+13: (d) Log charitable contributions, AGI $500k or more
+14: (d) Log charitable contributions, AGI $500k or more
+15: (d) Log charitable contributions, AGI $500k or more
+16: (d) Log charitable contributions, AGI $500k or more
+                      weight            sample        2012         2013
+                      <char>            <char>      <char>       <char>
+ 1:               unweighted     all 50 states        <NA>         <NA>
+ 2:               unweighted without FL and TX        <NA>         <NA>
+ 3: weighted by 2016 returns     all 50 states        <NA>         <NA>
+ 4: weighted by 2016 returns without FL and TX        <NA>         <NA>
+ 5:               unweighted     all 50 states        <NA>         <NA>
+ 6:               unweighted without FL and TX        <NA>         <NA>
+ 7: weighted by 2016 returns     all 50 states        <NA>         <NA>
+ 8: weighted by 2016 returns without FL and TX        <NA>         <NA>
+ 9:               unweighted     all 50 states 15.0 (19.0)   -1.2 (5.3)
+10:               unweighted without FL and TX 16.5 (22.3)   -2.7 (5.9)
+11: weighted by 2016 returns     all 50 states   9.1 (7.3)    4.1 (7.9)
+12: weighted by 2016 returns without FL and TX   5.4 (9.9)   -3.0 (8.8)
+13:               unweighted     all 50 states 19.9 (26.0)   1.1 (12.6)
+14:               unweighted without FL and TX 17.0 (30.4)  -5.9 (13.2)
+15: weighted by 2016 returns     all 50 states 22.5 (16.9)  11.0 (20.5)
+16: weighted by 2016 returns without FL and TX -0.3 (16.5) -19.8 (15.1)
+           2014        2015      2016        2017        2018        2019
+         <char>      <char>    <char>      <char>      <char>      <char>
+ 1:        <NA>  -0.2 (0.4) 0.0 (0.0)   0.9 (0.5)   1.2 (0.6)   2.5 (0.9)
+ 2:        <NA>  -0.4 (0.4) 0.0 (0.0)   0.3 (0.2)   0.6 (0.5)   1.8 (0.8)
+ 3:        <NA>  -0.2 (0.3) 0.0 (0.0)   2.2 (0.8)   2.4 (0.6)   4.2 (1.1)
+ 4:        <NA>  -0.8 (0.3) 0.0 (0.0)   0.4 (0.2)   0.9 (0.3)   1.9 (0.7)
+ 5:        <NA>   6.4 (3.0) 0.0 (0.0)   4.3 (2.6)   6.1 (2.4)   8.0 (3.0)
+ 6:        <NA>   4.6 (3.2) 0.0 (0.0)   0.9 (1.4)   4.1 (2.2)   5.7 (2.8)
+ 7:        <NA>   6.5 (3.7) 0.0 (0.0)  11.3 (3.9)  10.6 (2.4)  14.4 (2.8)
+ 8:        <NA>  -1.4 (1.3) 0.0 (0.0)   2.1 (1.1)   5.2 (1.7)   8.2 (2.1)
+ 9:   1.1 (4.7)  -0.3 (3.2) 0.0 (0.0)   2.6 (4.6)   3.7 (5.6)  11.7 (7.0)
+10:  -0.1 (5.3)  -2.5 (3.4) 0.0 (0.0)  -2.1 (4.0)  -1.2 (5.1)   6.7 (7.4)
+11:   5.7 (6.1)   5.7 (4.7) 0.0 (0.0)  14.0 (7.5)   2.9 (9.1)  15.4 (8.7)
+12:   0.2 (6.6)  -1.1 (5.0) 0.0 (0.0)  -0.5 (6.2) -15.2 (5.9)  -4.3 (4.2)
+13:  2.3 (10.1)   0.1 (7.7) 0.0 (0.0)  1.0 (10.5)   8.7 (7.8) 17.9 (10.1)
+14: -2.8 (11.0)  -5.9 (7.8) 0.0 (0.0)  -9.3 (9.3)   3.0 (7.8) 11.8 (10.5)
+15: 15.2 (14.4) 14.7 (10.8) 0.0 (0.0) 30.1 (16.3) 20.3 (11.2) 40.4 (11.9)
+16: -5.1 (11.5)  -4.3 (8.9) 0.0 (0.0) -0.7 (13.4)  2.4 (12.5) 19.6 (11.5)
+           2020        2021        2022
+         <char>      <char>      <char>
+ 1:   2.6 (1.2)   2.5 (1.3)   2.9 (1.6)
+ 2:   1.6 (1.2)   1.8 (1.3)   1.8 (1.6)
+ 3:   4.2 (1.5)   4.1 (1.2)   6.2 (1.4)
+ 4:   1.3 (1.1)   1.8 (1.1)   2.8 (1.0)
+ 5:  12.4 (3.6)  12.1 (4.4)  15.1 (4.4)
+ 6:  11.4 (3.9)  12.1 (4.9)  13.6 (4.7)
+ 7:  17.7 (3.8)  18.5 (3.8)  23.9 (4.0)
+ 8:  15.7 (4.9)  19.8 (5.1)  19.7 (5.4)
+ 9:  19.5 (9.6) 17.4 (11.3) 25.9 (10.1)
+10: 16.0 (10.9) 14.1 (12.9) 21.0 (11.1)
+11: 14.8 (10.4)  3.1 (11.7) 18.7 (12.8)
+12: -1.2 (11.0) -19.6 (9.4)  -6.8 (8.7)
+13: 27.1 (10.1) 18.4 (10.0)  37.3 (9.8)
+14: 23.7 (11.4) 15.2 (11.2) 32.4 (10.6)
+15:  37.4 (7.6) 22.6 (11.2) 44.4 (12.8)
+16:  24.5 (9.0)   2.8 (9.3)  20.0 (9.9)
+
+Pooled: coefficient on dN x (year >= 2018)
+Key: <outcome, weight>
+                                               outcome                   weight
+                                                <char>                   <char>
+1:                        (a) Log elderly returns, all               unweighted
+2:                        (a) Log elderly returns, all weighted by 2016 returns
+3:          (b) Log elderly returns, AGI $500k or more               unweighted
+4:          (b) Log elderly returns, AGI $500k or more weighted by 2016 returns
+5:               (c) Log charitable contributions, all               unweighted
+6:               (c) Log charitable contributions, all weighted by 2016 returns
+7: (d) Log charitable contributions, AGI $500k or more               unweighted
+8: (d) Log charitable contributions, AGI $500k or more weighted by 2016 returns
+   all 50 states without FL and TX
+          <char>            <char>
+1:   2.12 (1.05)       1.58 (1.09)
+2:   3.56 (0.84)       1.87 (0.81)
+3:   7.18 (3.25)       7.52 (3.66)
+4:  11.09 (3.00)      13.50 (3.52)
+5:  12.77 (6.57)       9.78 (7.18)
+6:   4.53 (9.87)     -9.59 (10.76)
+7:  17.82 (6.26)      18.39 (6.96)
+8:  17.42 (5.80)      18.91 (5.38)

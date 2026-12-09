@@ -1,0 +1,1585 @@
+class,source,weight,spec,y,b,se
+all,total,weighted by 2016 returns,baseline,2012,0.361812340242877,3.83202757694859
+all,total,weighted by 2016 returns,baseline,2013,-0.145403108659451,3.51087751324064
+all,total,weighted by 2016 returns,baseline,2014,-1.51955721469719,2.6834209702822
+all,total,weighted by 2016 returns,baseline,2015,-2.36962692637892,1.33578372313684
+all,total,weighted by 2016 returns,baseline,2016,0,0
+all,total,weighted by 2016 returns,baseline,2017,-1.72801038483005,0.944677595215196
+all,total,weighted by 2016 returns,baseline,2018,0.467907245798413,1.40861895264154
+all,total,weighted by 2016 returns,baseline,2019,4.07595170604898,1.86513512987045
+all,total,weighted by 2016 returns,baseline,2020,5.35168590771799,3.24967252974791
+all,total,weighted by 2016 returns,baseline,2021,2.78357719028801,4.04458386207155
+all,total,weighted by 2016 returns,baseline,2022,8.07928878983323,2.40469249960793
+all,total,weighted by 2016 returns,region x year effects,2012,-0.217403222137187,2.04005024227264
+all,total,weighted by 2016 returns,region x year effects,2013,-0.834193456596374,1.52357664977936
+all,total,weighted by 2016 returns,region x year effects,2014,-1.71340546746293,1.19966871683392
+all,total,weighted by 2016 returns,region x year effects,2015,-2.29945430602512,0.81383445389391
+all,total,weighted by 2016 returns,region x year effects,2016,0,0
+all,total,weighted by 2016 returns,region x year effects,2017,-1.10461363782704,0.607773914633625
+all,total,weighted by 2016 returns,region x year effects,2018,1.19071785711418,0.758134962491552
+all,total,weighted by 2016 returns,region x year effects,2019,4.59614361472901,1.05572103200974
+all,total,weighted by 2016 returns,region x year effects,2020,6.00889888087477,1.14178111513056
+all,total,weighted by 2016 returns,region x year effects,2021,5.01584851856932,1.80647377201052
+all,total,weighted by 2016 returns,region x year effects,2022,8.23095909826888,2.3423013912825
+all,total,weighted by 2016 returns,controls,2012,-0.779644687634551,2.70617149401996
+all,total,weighted by 2016 returns,controls,2013,-1.45568429502512,3.26881097602786
+all,total,weighted by 2016 returns,controls,2014,-1.82927477907442,2.27947296254143
+all,total,weighted by 2016 returns,controls,2015,-2.54076546603697,1.34301671982609
+all,total,weighted by 2016 returns,controls,2016,0,0
+all,total,weighted by 2016 returns,controls,2017,-1.99078787023156,0.897427627079468
+all,total,weighted by 2016 returns,controls,2018,0.609015091935664,1.26976979134545
+all,total,weighted by 2016 returns,controls,2019,3.90236534400439,1.69651191664564
+all,total,weighted by 2016 returns,controls,2020,2.85245369494931,4.08537615687679
+all,total,weighted by 2016 returns,controls,2021,0.314712057471359,4.93083524105465
+all,total,weighted by 2016 returns,controls,2022,6.37391014898448,2.89497810949459
+all,total,weighted by 2016 returns,region x year effects + controls,2012,-1.6465452904146,1.97976564957881
+all,total,weighted by 2016 returns,region x year effects + controls,2013,-2.11429320814124,1.64074777077973
+all,total,weighted by 2016 returns,region x year effects + controls,2014,-2.00973009523544,1.12780891168648
+all,total,weighted by 2016 returns,region x year effects + controls,2015,-2.67149317005997,0.623804974900921
+all,total,weighted by 2016 returns,region x year effects + controls,2016,0,0
+all,total,weighted by 2016 returns,region x year effects + controls,2017,-1.27498585908853,0.621588409697169
+all,total,weighted by 2016 returns,region x year effects + controls,2018,1.37251654579386,0.777096726942159
+all,total,weighted by 2016 returns,region x year effects + controls,2019,4.46449835996738,1.30714698144455
+all,total,weighted by 2016 returns,region x year effects + controls,2020,4.54947834230155,1.46415875505644
+all,total,weighted by 2016 returns,region x year effects + controls,2021,3.24582812419426,1.84251441075019
+all,total,weighted by 2016 returns,region x year effects + controls,2022,7.07018072555527,2.05960178374701
+all,total,unweighted,baseline,2012,6.34148072005043,6.42725378085906
+all,total,unweighted,baseline,2013,2.23876635547557,3.43704014294718
+all,total,unweighted,baseline,2014,2.17152860435868,3.34353281752287
+all,total,unweighted,baseline,2015,0.651494653453541,2.09928686690722
+all,total,unweighted,baseline,2016,0,0
+all,total,unweighted,baseline,2017,-0.926671646067771,1.10697958987922
+all,total,unweighted,baseline,2018,1.43810313873172,1.37361639547757
+all,total,unweighted,baseline,2019,3.25692312847297,1.80579228929683
+all,total,unweighted,baseline,2020,5.31064123232994,2.73451020468443
+all,total,unweighted,baseline,2021,6.97845877393392,3.89056492803585
+all,total,unweighted,baseline,2022,7.97753833862395,3.11523830259648
+all,total,unweighted,region x year effects,2012,6.84147949975315,6.09352803172936
+all,total,unweighted,region x year effects,2013,2.94721952620177,3.35949029187354
+all,total,unweighted,region x year effects,2014,2.81343035440728,3.25216350730459
+all,total,unweighted,region x year effects,2015,0.923384475896091,2.03222608176023
+all,total,unweighted,region x year effects,2016,0,0
+all,total,unweighted,region x year effects,2017,-1.17605247417454,0.896974154256815
+all,total,unweighted,region x year effects,2018,0.774297855937073,1.28158561646929
+all,total,unweighted,region x year effects,2019,2.08311013723829,1.73410169914776
+all,total,unweighted,region x year effects,2020,4.00143798769275,2.85078806268804
+all,total,unweighted,region x year effects,2021,5.68446177714547,3.99706605397477
+all,total,unweighted,region x year effects,2022,6.3562288432603,3.51942697228359
+all,total,unweighted,controls,2012,3.5454360996368,5.79815863107553
+all,total,unweighted,controls,2013,0.590407491370175,2.68384588330047
+all,total,unweighted,controls,2014,1.61899191914884,2.52227605954214
+all,total,unweighted,controls,2015,0.152504354767792,1.71341730505239
+all,total,unweighted,controls,2016,0,0
+all,total,unweighted,controls,2017,-1.8752445595475,1.13457914921379
+all,total,unweighted,controls,2018,1.2357285876772,1.33374376312741
+all,total,unweighted,controls,2019,2.57948249093758,1.65472239222956
+all,total,unweighted,controls,2020,2.92014731648064,3.38884096961075
+all,total,unweighted,controls,2021,5.2303893925481,3.7698915111638
+all,total,unweighted,controls,2022,7.6814795928795,3.07522981176857
+all,total,unweighted,region x year effects + controls,2012,3.77680366841309,5.22968739913665
+all,total,unweighted,region x year effects + controls,2013,1.2119303396884,2.48204608983328
+all,total,unweighted,region x year effects + controls,2014,2.10837951138738,2.39005805307956
+all,total,unweighted,region x year effects + controls,2015,0.372068172021658,1.62404912028558
+all,total,unweighted,region x year effects + controls,2016,0,0
+all,total,unweighted,region x year effects + controls,2017,-1.74879702932056,0.936852963294869
+all,total,unweighted,region x year effects + controls,2018,0.800110959824465,1.19146011162999
+all,total,unweighted,region x year effects + controls,2019,1.6262366315327,1.56272370307807
+all,total,unweighted,region x year effects + controls,2020,1.27258817702389,3.366410859537
+all,total,unweighted,region x year effects + controls,2021,3.53898487040075,3.63872141023679
+all,total,unweighted,region x year effects + controls,2022,5.83444792491521,3.42876648372744
+all,wages,weighted by 2016 returns,baseline,2012,1.2255281186238,3.14662506036772
+all,wages,weighted by 2016 returns,baseline,2013,1.28599735577794,2.59309602015152
+all,wages,weighted by 2016 returns,baseline,2014,0.284327931383487,1.98167778788596
+all,wages,weighted by 2016 returns,baseline,2015,-0.825830757821854,0.944624030902918
+all,wages,weighted by 2016 returns,baseline,2016,0,0
+all,wages,weighted by 2016 returns,baseline,2017,-0.702624133528283,0.904894084414459
+all,wages,weighted by 2016 returns,baseline,2018,0.319321140193929,1.80064513386135
+all,wages,weighted by 2016 returns,baseline,2019,2.35144474929473,2.5325901513364
+all,wages,weighted by 2016 returns,baseline,2020,3.69344569146909,3.69255127391951
+all,wages,weighted by 2016 returns,baseline,2021,2.14381507568061,4.89143991384414
+all,wages,weighted by 2016 returns,baseline,2022,3.92650030357054,3.42095770687025
+all,wages,weighted by 2016 returns,region x year effects,2012,0.0288437694575301,1.46533940379755
+all,wages,weighted by 2016 returns,region x year effects,2013,0.331494554417928,1.30398933774983
+all,wages,weighted by 2016 returns,region x year effects,2014,-0.122547135392257,0.94528906684441
+all,wages,weighted by 2016 returns,region x year effects,2015,-1.01405804785735,0.574796095659557
+all,wages,weighted by 2016 returns,region x year effects,2016,0,0
+all,wages,weighted by 2016 returns,region x year effects,2017,-0.336321285359886,0.50992267289951
+all,wages,weighted by 2016 returns,region x year effects,2018,0.903286050283791,0.964237535922943
+all,wages,weighted by 2016 returns,region x year effects,2019,2.89183651210322,1.05149315861146
+all,wages,weighted by 2016 returns,region x year effects,2020,3.79792772680837,1.46191788815819
+all,wages,weighted by 2016 returns,region x year effects,2021,3.10172645853964,1.63064630997922
+all,wages,weighted by 2016 returns,region x year effects,2022,4.2931398963749,1.62986917956831
+all,wages,weighted by 2016 returns,controls,2012,-0.0316460357520505,2.11063278023814
+all,wages,weighted by 2016 returns,controls,2013,0.0443700044068129,2.21782295225265
+all,wages,weighted by 2016 returns,controls,2014,-0.174072148045204,1.57152017507558
+all,wages,weighted by 2016 returns,controls,2015,-1.00310990107787,0.88293281027817
+all,wages,weighted by 2016 returns,controls,2016,0,0
+all,wages,weighted by 2016 returns,controls,2017,-0.907657873551575,0.760669708858384
+all,wages,weighted by 2016 returns,controls,2018,0.403261078009018,1.64854636202222
+all,wages,weighted by 2016 returns,controls,2019,2.26677079868485,2.36924540108458
+all,wages,weighted by 2016 returns,controls,2020,1.36911511580159,4.3857261155785
+all,wages,weighted by 2016 returns,controls,2021,-0.335655358742404,5.61831576241988
+all,wages,weighted by 2016 returns,controls,2022,2.72004193178725,3.79710323610077
+all,wages,weighted by 2016 returns,region x year effects + controls,2012,-1.25436780750974,1.4321460194672
+all,wages,weighted by 2016 returns,region x year effects + controls,2013,-0.786103686387255,1.32335199093413
+all,wages,weighted by 2016 returns,region x year effects + controls,2014,-0.544701920644825,0.90301973611957
+all,wages,weighted by 2016 returns,region x year effects + controls,2015,-1.3116804786174,0.493613920369177
+all,wages,weighted by 2016 returns,region x year effects + controls,2016,0,0
+all,wages,weighted by 2016 returns,region x year effects + controls,2017,-0.419308278622483,0.498435152159555
+all,wages,weighted by 2016 returns,region x year effects + controls,2018,1.09572945003177,0.928872623679233
+all,wages,weighted by 2016 returns,region x year effects + controls,2019,2.91599553168423,1.21407195245193
+all,wages,weighted by 2016 returns,region x year effects + controls,2020,2.64424459040621,1.39709807600343
+all,wages,weighted by 2016 returns,region x year effects + controls,2021,1.46564871336128,1.65932821209061
+all,wages,weighted by 2016 returns,region x year effects + controls,2022,3.60451945472297,1.66446885271609
+all,wages,unweighted,baseline,2012,1.1259606712646,2.70867656696576
+all,wages,unweighted,baseline,2013,1.70210109293643,2.43338613067949
+all,wages,unweighted,baseline,2014,1.86575158138337,2.22572330163383
+all,wages,unweighted,baseline,2015,0.950453961141634,1.51379478565688
+all,wages,unweighted,baseline,2016,0,0
+all,wages,unweighted,baseline,2017,-0.218360277672449,0.796631767758783
+all,wages,unweighted,baseline,2018,0.79733023558682,1.3336353227082
+all,wages,unweighted,baseline,2019,2.0966310385625,1.80797040889476
+all,wages,unweighted,baseline,2020,2.88080703477759,2.45002078031664
+all,wages,unweighted,baseline,2021,3.0410325642079,3.13161127048068
+all,wages,unweighted,baseline,2022,2.60995471821742,3.12317705191057
+all,wages,unweighted,region x year effects,2012,1.44487891724803,2.66613194740444
+all,wages,unweighted,region x year effects,2013,1.9134237745228,2.43287612832876
+all,wages,unweighted,region x year effects,2014,2.0611068231798,2.24279869431013
+all,wages,unweighted,region x year effects,2015,1.02289761190989,1.50316581754894
+all,wages,unweighted,region x year effects,2016,0,0
+all,wages,unweighted,region x year effects,2017,-0.491948688447263,0.754085958782545
+all,wages,unweighted,region x year effects,2018,0.128937306014746,1.22230178341753
+all,wages,unweighted,region x year effects,2019,0.866963597423348,1.61627113884099
+all,wages,unweighted,region x year effects,2020,1.76151988020742,2.66325194871663
+all,wages,unweighted,region x year effects,2021,1.90634013863906,3.3646880986911
+all,wages,unweighted,region x year effects,2022,1.34101891898229,3.34261197122231
+all,wages,unweighted,controls,2012,-0.830014438369425,2.19856026922509
+all,wages,unweighted,controls,2013,0.388079468918835,1.91388892292854
+all,wages,unweighted,controls,2014,1.30119999365544,1.6928071875185
+all,wages,unweighted,controls,2015,0.539298727791107,1.19342818837281
+all,wages,unweighted,controls,2016,0,0
+all,wages,unweighted,controls,2017,-0.790415460703364,0.746516152730477
+all,wages,unweighted,controls,2018,0.673319252902794,1.32421323755584
+all,wages,unweighted,controls,2019,1.69702478950803,1.84018537866215
+all,wages,unweighted,controls,2020,1.024925000131,2.92049778223477
+all,wages,unweighted,controls,2021,1.49062353739549,3.31460469692902
+all,wages,unweighted,controls,2022,2.20843847844675,3.44335375564096
+all,wages,unweighted,region x year effects + controls,2012,-0.671586362699325,2.06185208842552
+all,wages,unweighted,region x year effects + controls,2013,0.557026867601207,1.86221295691233
+all,wages,unweighted,region x year effects + controls,2014,1.40206990917347,1.70068296867951
+all,wages,unweighted,region x year effects + controls,2015,0.569738130995208,1.19727582802199
+all,wages,unweighted,region x year effects + controls,2016,0,0
+all,wages,unweighted,region x year effects + controls,2017,-0.805863410745912,0.754868000807774
+all,wages,unweighted,region x year effects + controls,2018,0.160789426817578,1.2213172538346
+all,wages,unweighted,region x year effects + controls,2019,0.61818937048868,1.70787567602121
+all,wages,unweighted,region x year effects + controls,2020,-0.310420866416223,2.98570186789634
+all,wages,unweighted,region x year effects + controls,2021,0.0688876412344835,3.34630925011771
+all,wages,unweighted,region x year effects + controls,2022,0.792340192888899,3.5642990478162
+all,capgain,weighted by 2016 returns,baseline,2012,-10.6989868087368,10.0315534667349
+all,capgain,weighted by 2016 returns,baseline,2013,-18.9672812694631,11.6168321754402
+all,capgain,weighted by 2016 returns,baseline,2014,-14.4243313928623,9.17611816781888
+all,capgain,weighted by 2016 returns,baseline,2015,-13.0816818562165,6.56122654345144
+all,capgain,weighted by 2016 returns,baseline,2016,0,0
+all,capgain,weighted by 2016 returns,baseline,2017,-0.0959089903578878,5.15628000526037
+all,capgain,weighted by 2016 returns,baseline,2018,10.416239157556,6.68322218031467
+all,capgain,weighted by 2016 returns,baseline,2019,16.4329300790923,7.03716153617253
+all,capgain,weighted by 2016 returns,baseline,2020,12.8405801824535,6.08751576833524
+all,capgain,weighted by 2016 returns,baseline,2021,16.3954766666238,7.27645289928161
+all,capgain,weighted by 2016 returns,baseline,2022,28.5105513523948,10.6533509268894
+all,capgain,weighted by 2016 returns,region x year effects,2012,-9.38003773669823,5.72969874220975
+all,capgain,weighted by 2016 returns,region x year effects,2013,-14.8604263800268,7.17657141588985
+all,capgain,weighted by 2016 returns,region x year effects,2014,-15.3141826511187,5.61355253320596
+all,capgain,weighted by 2016 returns,region x year effects,2015,-12.7812279802922,4.48037697588838
+all,capgain,weighted by 2016 returns,region x year effects,2016,0,0
+all,capgain,weighted by 2016 returns,region x year effects,2017,-0.682469866993769,4.5855058681456
+all,capgain,weighted by 2016 returns,region x year effects,2018,7.95166291005051,5.66458166016119
+all,capgain,weighted by 2016 returns,region x year effects,2019,13.3193235704975,6.68940778589214
+all,capgain,weighted by 2016 returns,region x year effects,2020,12.9192846280346,6.49017831634614
+all,capgain,weighted by 2016 returns,region x year effects,2021,12.5297794740018,6.6827835382362
+all,capgain,weighted by 2016 returns,region x year effects,2022,20.8067552252412,11.0157184031477
+all,capgain,weighted by 2016 returns,controls,2012,-14.0501775305747,7.7987164684657
+all,capgain,weighted by 2016 returns,controls,2013,-22.5975024600458,12.0588267491188
+all,capgain,weighted by 2016 returns,controls,2014,-15.459720734667,8.52227380414529
+all,capgain,weighted by 2016 returns,controls,2015,-13.5720748518437,6.47851057027963
+all,capgain,weighted by 2016 returns,controls,2016,0,0
+all,capgain,weighted by 2016 returns,controls,2017,-0.776673533828677,6.06001700479217
+all,capgain,weighted by 2016 returns,controls,2018,10.7536751236423,7.25612484832635
+all,capgain,weighted by 2016 returns,controls,2019,16.0378093464159,7.52586996574096
+all,capgain,weighted by 2016 returns,controls,2020,5.96354326686835,5.84619827691839
+all,capgain,weighted by 2016 returns,controls,2021,9.4048448827613,5.86750608975533
+all,capgain,weighted by 2016 returns,controls,2022,24.2260117034501,9.34035814822441
+all,capgain,weighted by 2016 returns,region x year effects + controls,2012,-12.9472738640461,5.14449974231378
+all,capgain,weighted by 2016 returns,region x year effects + controls,2013,-18.0765097573336,8.17100508023534
+all,capgain,weighted by 2016 returns,region x year effects + controls,2014,-15.9513719304303,5.58059386804737
+all,capgain,weighted by 2016 returns,region x year effects + controls,2015,-13.7337735179492,3.712501275109
+all,capgain,weighted by 2016 returns,region x year effects + controls,2016,0,0
+all,capgain,weighted by 2016 returns,region x year effects + controls,2017,-1.15367142198089,5.05475870998719
+all,capgain,weighted by 2016 returns,region x year effects + controls,2018,8.38627233769836,6.29223839611241
+all,capgain,weighted by 2016 returns,region x year effects + controls,2019,12.8972807378248,6.90312764961399
+all,capgain,weighted by 2016 returns,region x year effects + controls,2020,9.17360250787295,6.51044095015257
+all,capgain,weighted by 2016 returns,region x year effects + controls,2021,8.14240440705289,6.26068296645214
+all,capgain,weighted by 2016 returns,region x year effects + controls,2022,17.6772479945648,10.2478559889035
+all,capgain,unweighted,baseline,2012,9.7253848560615,11.5228386795306
+all,capgain,unweighted,baseline,2013,0.277880329083371,11.2659463927481
+all,capgain,unweighted,baseline,2014,-8.06497994194049,8.74336359918228
+all,capgain,unweighted,baseline,2015,-9.09499863567943,6.77803733551306
+all,capgain,unweighted,baseline,2016,0,0
+all,capgain,unweighted,baseline,2017,-5.30985058095413,5.03911956617282
+all,capgain,unweighted,baseline,2018,0.918913761232434,5.14487345340544
+all,capgain,unweighted,baseline,2019,3.82312795402808,6.9914912303794
+all,capgain,unweighted,baseline,2020,8.67741901923724,7.55767151560797
+all,capgain,unweighted,baseline,2021,12.2155133674053,6.47411732930183
+all,capgain,unweighted,baseline,2022,19.3563757054036,9.33434870053339
+all,capgain,unweighted,region x year effects,2012,13.0614349932338,10.578070868069
+all,capgain,unweighted,region x year effects,2013,4.24312698709374,10.3468499680139
+all,capgain,unweighted,region x year effects,2014,-3.2726318805104,7.64043527492223
+all,capgain,unweighted,region x year effects,2015,-6.36463566069203,6.35810919703324
+all,capgain,unweighted,region x year effects,2016,0,0
+all,capgain,unweighted,region x year effects,2017,-3.95627966903883,4.77077145836533
+all,capgain,unweighted,region x year effects,2018,1.69781951563553,5.0944274926836
+all,capgain,unweighted,region x year effects,2019,4.06912725832822,7.97848768709922
+all,capgain,unweighted,region x year effects,2020,7.85037304319779,8.78769942639266
+all,capgain,unweighted,region x year effects,2021,11.2066257881937,7.25537591227059
+all,capgain,unweighted,region x year effects,2022,16.2892980575036,10.4587655066669
+all,capgain,unweighted,controls,2012,2.18749162873049,8.8465143970332
+all,capgain,unweighted,controls,2013,-4.25810349973942,10.2291705402261
+all,capgain,unweighted,controls,2014,-9.65652294374624,7.41838179744778
+all,capgain,unweighted,controls,2015,-10.4757890678209,5.7005916209676
+all,capgain,unweighted,controls,2016,0,0
+all,capgain,unweighted,controls,2017,-7.81470853284133,5.56309457271185
+all,capgain,unweighted,controls,2018,0.383386114665456,6.14599291597217
+all,capgain,unweighted,controls,2019,2.03935631408393,6.52959892731228
+all,capgain,unweighted,controls,2020,2.12770402205619,7.85563628510417
+all,capgain,unweighted,controls,2021,7.31528902533761,5.48300975184811
+all,capgain,unweighted,controls,2022,18.4468920334499,8.45424114837822
+all,capgain,unweighted,region x year effects + controls,2012,4.8415163855518,8.01615763554946
+all,capgain,unweighted,region x year effects + controls,2013,-0.097243225119199,8.85636082973501
+all,capgain,unweighted,region x year effects + controls,2014,-4.82168925334438,6.16447007251103
+all,capgain,unweighted,region x year effects + controls,2015,-7.69945974932451,5.10007551416503
+all,capgain,unweighted,region x year effects + controls,2016,0,0
+all,capgain,unweighted,region x year effects + controls,2017,-5.65463836946947,5.34537730158913
+all,capgain,unweighted,region x year effects + controls,2018,1.73918734860259,6.12923895350026
+all,capgain,unweighted,region x year effects + controls,2019,2.71111649895148,7.15422222256978
+all,capgain,unweighted,region x year effects + controls,2020,0.903519958210996,8.43698041443164
+all,capgain,unweighted,region x year effects + controls,2021,6.15903022897185,6.02702672841127
+all,capgain,unweighted,region x year effects + controls,2022,15.2640009697521,9.91477576031348
+all,partner,weighted by 2016 returns,baseline,2012,-1.5018345153296,7.13206808982092
+all,partner,weighted by 2016 returns,baseline,2013,-1.98057194549071,4.89809370407359
+all,partner,weighted by 2016 returns,baseline,2014,-2.82314758987109,4.77448319031574
+all,partner,weighted by 2016 returns,baseline,2015,-3.3307960290903,2.92796992456073
+all,partner,weighted by 2016 returns,baseline,2016,0,0
+all,partner,weighted by 2016 returns,baseline,2017,-5.0307920003862,4.30731705472462
+all,partner,weighted by 2016 returns,baseline,2018,2.10862564829253,3.31099401844372
+all,partner,weighted by 2016 returns,baseline,2019,8.60369197011588,3.40332477909052
+all,partner,weighted by 2016 returns,baseline,2020,19.0514915569878,7.27042374619538
+all,partner,weighted by 2016 returns,baseline,2021,26.8891318837879,7.38187784577837
+all,partner,weighted by 2016 returns,baseline,2022,26.7809777167477,7.06112522079479
+all,partner,weighted by 2016 returns,region x year effects,2012,-1.56590477339995,4.3445932045974
+all,partner,weighted by 2016 returns,region x year effects,2013,-1.4962333811647,2.95727424584947
+all,partner,weighted by 2016 returns,region x year effects,2014,-1.72791545489903,2.93914825830961
+all,partner,weighted by 2016 returns,region x year effects,2015,-1.78247878979206,2.08541902498491
+all,partner,weighted by 2016 returns,region x year effects,2016,0,0
+all,partner,weighted by 2016 returns,region x year effects,2017,-3.49161822866427,2.72458913814683
+all,partner,weighted by 2016 returns,region x year effects,2018,1.34426680142464,2.73379195556234
+all,partner,weighted by 2016 returns,region x year effects,2019,7.94936537179558,4.38569204414843
+all,partner,weighted by 2016 returns,region x year effects,2020,13.2981617679893,6.85260610713899
+all,partner,weighted by 2016 returns,region x year effects,2021,22.926213770482,7.27912987098338
+all,partner,weighted by 2016 returns,region x year effects,2022,22.2256339788912,7.96219275909428
+all,partner,weighted by 2016 returns,controls,2012,-5.97105878850218,4.45157330906095
+all,partner,weighted by 2016 returns,controls,2013,-6.83765723053589,4.59802871754596
+all,partner,weighted by 2016 returns,controls,2014,-4.1948044026468,3.90074990629011
+all,partner,weighted by 2016 returns,controls,2015,-3.98567090802787,3.13736397111374
+all,partner,weighted by 2016 returns,controls,2016,0,0
+all,partner,weighted by 2016 returns,controls,2017,-5.94526693341676,4.8172392539195
+all,partner,weighted by 2016 returns,controls,2018,2.56422124676632,3.42892239446088
+all,partner,weighted by 2016 returns,controls,2019,8.06842963507321,3.27812698244784
+all,partner,weighted by 2016 returns,controls,2020,9.8466633434174,7.67515498908209
+all,partner,weighted by 2016 returns,controls,2021,17.5475428441044,5.47791622549347
+all,partner,weighted by 2016 returns,controls,2022,21.0145380691622,6.03659647576927
+all,partner,weighted by 2016 returns,region x year effects + controls,2012,-5.46885579105843,4.01339163570092
+all,partner,weighted by 2016 returns,region x year effects + controls,2013,-5.03297641404099,2.67143551155427
+all,partner,weighted by 2016 returns,region x year effects + controls,2014,-2.33673039516528,2.66600280138292
+all,partner,weighted by 2016 returns,region x year effects + controls,2015,-2.84528566325372,2.31637878875883
+all,partner,weighted by 2016 returns,region x year effects + controls,2016,0,0
+all,partner,weighted by 2016 returns,region x year effects + controls,2017,-4.04677598636958,2.56678133850847
+all,partner,weighted by 2016 returns,region x year effects + controls,2018,1.80324668958418,3.10774720256524
+all,partner,weighted by 2016 returns,region x year effects + controls,2019,7.40703171417174,4.82811085351671
+all,partner,weighted by 2016 returns,region x year effects + controls,2020,9.11127552310945,7.39039311629506
+all,partner,weighted by 2016 returns,region x year effects + controls,2021,18.1524244890788,6.37229530470495
+all,partner,weighted by 2016 returns,region x year effects + controls,2022,18.6014638734628,7.37988255408767
+all,partner,unweighted,baseline,2012,11.2901181685205,13.1398832646927
+all,partner,unweighted,baseline,2013,9.30062684334393,9.13659171448818
+all,partner,unweighted,baseline,2014,11.7349044768271,9.93865577914211
+all,partner,unweighted,baseline,2015,5.91105421914911,5.66474400305651
+all,partner,unweighted,baseline,2016,0,0
+all,partner,unweighted,baseline,2017,-0.920850746593301,5.04739998998321
+all,partner,unweighted,baseline,2018,6.10713612043436,6.5558687267423
+all,partner,unweighted,baseline,2019,7.41543983692135,5.250518523199
+all,partner,unweighted,baseline,2020,15.4263967854624,7.0428060491379
+all,partner,unweighted,baseline,2021,18.3033504014854,7.21185006872748
+all,partner,unweighted,baseline,2022,22.9117597687229,7.30192151050524
+all,partner,unweighted,region x year effects,2012,12.3738479173281,13.1981915498978
+all,partner,unweighted,region x year effects,2013,10.1906025694653,9.22535338099713
+all,partner,unweighted,region x year effects,2014,11.9573359853255,9.57141569082078
+all,partner,unweighted,region x year effects,2015,5.68042366613189,5.38460023511649
+all,partner,unweighted,region x year effects,2016,0,0
+all,partner,unweighted,region x year effects,2017,-2.23962369542263,4.40533948140895
+all,partner,unweighted,region x year effects,2018,3.34253603304103,5.80605732452908
+all,partner,unweighted,region x year effects,2019,4.44907084378386,4.66012471636792
+all,partner,unweighted,region x year effects,2020,12.4165799203681,7.25888869367825
+all,partner,unweighted,region x year effects,2021,15.7236237700802,6.88310634588008
+all,partner,unweighted,region x year effects,2022,20.3874893048659,7.18452595613049
+all,partner,unweighted,controls,2012,2.0392187965719,10.1774484566225
+all,partner,unweighted,controls,2013,3.78517244535935,6.14591105101769
+all,partner,unweighted,controls,2014,9.83848336613376,7.33356196409739
+all,partner,unweighted,controls,2015,4.23628608267396,4.41668923071309
+all,partner,unweighted,controls,2016,0,0
+all,partner,unweighted,controls,2017,-4.02414654719681,4.17162714707116
+all,partner,unweighted,controls,2018,5.4443052360118,5.3534504566998
+all,partner,unweighted,controls,2019,5.20259429503716,4.81390120649029
+all,partner,unweighted,controls,2020,7.44682841682087,8.28761251000149
+all,partner,unweighted,controls,2021,12.3940509963713,5.75282779054274
+all,partner,unweighted,controls,2022,21.8576256021885,6.63250590516599
+all,partner,unweighted,region x year effects + controls,2012,2.63025047565685,10.0500736737721
+all,partner,unweighted,region x year effects + controls,2013,5.37624533477834,6.27204993690075
+all,partner,unweighted,region x year effects + controls,2014,10.4812469399105,6.98624564434532
+all,partner,unweighted,region x year effects + controls,2015,4.24968066481731,4.24609649541551
+all,partner,unweighted,region x year effects + controls,2016,0,0
+all,partner,unweighted,region x year effects + controls,2017,-4.4235590189966,3.44638668538519
+all,partner,unweighted,region x year effects + controls,2018,3.36222924495689,4.60181646445477
+all,partner,unweighted,region x year effects + controls,2019,2.69970214900525,4.58495221194692
+all,partner,unweighted,region x year effects + controls,2020,4.57407926217507,8.07453623160193
+all,partner,unweighted,region x year effects + controls,2021,10.4847194904661,5.63131028683951
+all,partner,unweighted,region x year effects + controls,2022,19.5661555546221,6.62053064358398
+all,business,weighted by 2016 returns,baseline,2012,-1.12710502145456,3.30314369887717
+all,business,weighted by 2016 returns,baseline,2013,-0.26062115851393,2.46156246711523
+all,business,weighted by 2016 returns,baseline,2014,-0.0166099172036418,2.70752299770368
+all,business,weighted by 2016 returns,baseline,2015,-0.776395977006628,1.06786133262055
+all,business,weighted by 2016 returns,baseline,2016,0,0
+all,business,weighted by 2016 returns,baseline,2017,-1.32264029568486,1.86573619178515
+all,business,weighted by 2016 returns,baseline,2018,1.47404523830062,1.44123585651799
+all,business,weighted by 2016 returns,baseline,2019,5.15125925100427,1.99865314907421
+all,business,weighted by 2016 returns,baseline,2020,14.8460185928678,4.2176957480042
+all,business,weighted by 2016 returns,baseline,2021,17.7831639443536,4.14007850055276
+all,business,weighted by 2016 returns,baseline,2022,16.5080552116141,7.25034653429552
+all,business,weighted by 2016 returns,region x year effects,2012,-3.16037176406492,2.93882926786648
+all,business,weighted by 2016 returns,region x year effects,2013,-1.80321102205547,2.261946606018
+all,business,weighted by 2016 returns,region x year effects,2014,-1.37324314444764,2.13430167787186
+all,business,weighted by 2016 returns,region x year effects,2015,-0.841243523946955,1.10613741969151
+all,business,weighted by 2016 returns,region x year effects,2016,0,0
+all,business,weighted by 2016 returns,region x year effects,2017,-0.572838808984168,1.41404959617061
+all,business,weighted by 2016 returns,region x year effects,2018,3.03915316144109,1.53968115564289
+all,business,weighted by 2016 returns,region x year effects,2019,6.49505639530907,2.53140909061772
+all,business,weighted by 2016 returns,region x year effects,2020,14.0566033750436,4.519698615897
+all,business,weighted by 2016 returns,region x year effects,2021,17.4171644902729,4.94094545681287
+all,business,weighted by 2016 returns,region x year effects,2022,17.6541043522115,6.14993936643203
+all,business,weighted by 2016 returns,controls,2012,-2.56877114032238,3.24908462176017
+all,business,weighted by 2016 returns,controls,2013,-2.29203805921498,2.41024988953456
+all,business,weighted by 2016 returns,controls,2014,-0.18861054240001,2.42961260388846
+all,business,weighted by 2016 returns,controls,2015,-1.01349129363871,1.26227397996098
+all,business,weighted by 2016 returns,controls,2016,0,0
+all,business,weighted by 2016 returns,controls,2017,-1.81222016224299,2.1256503718764
+all,business,weighted by 2016 returns,controls,2018,1.78582969784532,1.7755391769553
+all,business,weighted by 2016 returns,controls,2019,4.7329790135178,2.47708086835449
+all,business,weighted by 2016 returns,controls,2020,10.8891575989456,3.85388167385928
+all,business,weighted by 2016 returns,controls,2021,14.2170743142866,4.2564384585843
+all,business,weighted by 2016 returns,controls,2022,13.0987211826673,5.54792923193333
+all,business,weighted by 2016 returns,region x year effects + controls,2012,-5.22995975488538,3.38462158702611
+all,business,weighted by 2016 returns,region x year effects + controls,2013,-3.73456939400574,2.39412067952183
+all,business,weighted by 2016 returns,region x year effects + controls,2014,-1.42132736244757,2.31952687195176
+all,business,weighted by 2016 returns,region x year effects + controls,2015,-1.46892969534998,1.37742019283465
+all,business,weighted by 2016 returns,region x year effects + controls,2016,0,0
+all,business,weighted by 2016 returns,region x year effects + controls,2017,-0.990412266395134,1.28602427566163
+all,business,weighted by 2016 returns,region x year effects + controls,2018,3.23112027061848,1.83846389899426
+all,business,weighted by 2016 returns,region x year effects + controls,2019,5.95689068773229,2.84047724002485
+all,business,weighted by 2016 returns,region x year effects + controls,2020,11.5606039193189,4.21285062124457
+all,business,weighted by 2016 returns,region x year effects + controls,2021,14.9681729004973,4.51421382751286
+all,business,weighted by 2016 returns,region x year effects + controls,2022,15.1098806080743,5.40830777559403
+all,business,unweighted,baseline,2012,7.80374803324616,5.3866543281514
+all,business,unweighted,baseline,2013,7.93797708151166,4.67468180158016
+all,business,unweighted,baseline,2014,6.01280331600629,4.34574403089056
+all,business,unweighted,baseline,2015,3.21762331416207,2.59315275494037
+all,business,unweighted,baseline,2016,0,0
+all,business,unweighted,baseline,2017,1.6561960231773,1.56533332618457
+all,business,unweighted,baseline,2018,2.27031342983483,1.94687944768099
+all,business,unweighted,baseline,2019,3.41939973637095,2.91635670517039
+all,business,unweighted,baseline,2020,5.42087513854119,5.28793252717674
+all,business,unweighted,baseline,2021,8.32669374330984,4.63755299309718
+all,business,unweighted,baseline,2022,8.5477057971887,4.84818328563104
+all,business,unweighted,region x year effects,2012,7.76085350760438,5.55582974003642
+all,business,unweighted,region x year effects,2013,7.74269853426289,4.84331949853909
+all,business,unweighted,region x year effects,2014,5.54261599365073,4.29438006687133
+all,business,unweighted,region x year effects,2015,2.96870467555217,2.45184810410012
+all,business,unweighted,region x year effects,2016,0,0
+all,business,unweighted,region x year effects,2017,1.14765073179427,1.3531789335902
+all,business,unweighted,region x year effects,2018,1.6331837876419,2.05628926139287
+all,business,unweighted,region x year effects,2019,2.81107106865168,3.28427867972251
+all,business,unweighted,region x year effects,2020,4.8453712716286,5.80493498618584
+all,business,unweighted,region x year effects,2021,6.78708610008728,5.35817897145827
+all,business,unweighted,region x year effects,2022,8.04725790173593,5.78967464768152
+all,business,unweighted,controls,2012,2.93358468525998,4.07987577856378
+all,business,unweighted,controls,2013,5.22999296879567,4.1730292890264
+all,business,unweighted,controls,2014,5.23087701621879,3.87959930011943
+all,business,unweighted,controls,2015,2.41142402104929,2.173017155211
+all,business,unweighted,controls,2016,0,0
+all,business,unweighted,controls,2017,-0.0888172465174553,1.62672574327078
+all,business,unweighted,controls,2018,1.9000135188266,2.08772393920517
+all,business,unweighted,controls,2019,2.1641057875012,2.61405899655018
+all,business,unweighted,controls,2020,1.44324979692426,5.28176411191091
+all,business,unweighted,controls,2021,5.6139713146519,3.84493709170945
+all,business,unweighted,controls,2022,8.22912438139554,3.96107543259218
+all,business,unweighted,region x year effects + controls,2012,2.44122005861641,4.37278597392271
+all,business,unweighted,region x year effects + controls,2013,5.18844932680483,4.3485929353388
+all,business,unweighted,region x year effects + controls,2014,4.81756681709992,4.06116140044865
+all,business,unweighted,region x year effects + controls,2015,2.22158526497953,2.15084670879204
+all,business,unweighted,region x year effects + controls,2016,0,0
+all,business,unweighted,region x year effects + controls,2017,-0.0830284786710482,1.53070822477934
+all,business,unweighted,region x year effects + controls,2018,1.63734849514395,2.1838358274302
+all,business,unweighted,region x year effects + controls,2019,1.82463703415312,2.97818966167444
+all,business,unweighted,region x year effects + controls,2020,0.65167420862426,5.75465046855274
+all,business,unweighted,region x year effects + controls,2021,4.09393655602031,4.61027393249461
+all,business,unweighted,region x year effects + controls,2022,7.68729220985849,4.85886770884314
+all,dividends,weighted by 2016 returns,baseline,2012,12.1612289876967,6.05480509505713
+all,dividends,weighted by 2016 returns,baseline,2013,-2.16493485967408,5.87564629649702
+all,dividends,weighted by 2016 returns,baseline,2014,0.84760888781023,3.41840821818518
+all,dividends,weighted by 2016 returns,baseline,2015,-1.21915341071285,1.22948260598825
+all,dividends,weighted by 2016 returns,baseline,2016,0,0
+all,dividends,weighted by 2016 returns,baseline,2017,-1.47588356479773,1.93984190197018
+all,dividends,weighted by 2016 returns,baseline,2018,0.990735637478143,2.50182733420647
+all,dividends,weighted by 2016 returns,baseline,2019,8.82476598051047,2.91131503202754
+all,dividends,weighted by 2016 returns,baseline,2020,13.2811335893722,4.76022648544264
+all,dividends,weighted by 2016 returns,baseline,2021,12.9080332442513,4.68805181054823
+all,dividends,weighted by 2016 returns,baseline,2022,13.0373998410692,3.54840192294549
+all,dividends,weighted by 2016 returns,region x year effects,2012,10.2325256118716,6.07130166614872
+all,dividends,weighted by 2016 returns,region x year effects,2013,-2.55863190911356,2.98549959205295
+all,dividends,weighted by 2016 returns,region x year effects,2014,0.0455766132997897,1.7348705897422
+all,dividends,weighted by 2016 returns,region x year effects,2015,-1.32453609573562,1.20140019420678
+all,dividends,weighted by 2016 returns,region x year effects,2016,0,0
+all,dividends,weighted by 2016 returns,region x year effects,2017,-2.15359005880279,1.47395075222496
+all,dividends,weighted by 2016 returns,region x year effects,2018,-0.864753000684054,2.46379511524689
+all,dividends,weighted by 2016 returns,region x year effects,2019,8.2776745453242,3.00019032311887
+all,dividends,weighted by 2016 returns,region x year effects,2020,10.8913322171323,3.36283955809182
+all,dividends,weighted by 2016 returns,region x year effects,2021,10.2156615800781,4.55174620415723
+all,dividends,weighted by 2016 returns,region x year effects,2022,11.6500024791372,4.20214622228628
+all,dividends,weighted by 2016 returns,controls,2012,10.3478419899462,5.5890396907086
+all,dividends,weighted by 2016 returns,controls,2013,-3.77040411536251,5.6706167016691
+all,dividends,weighted by 2016 returns,controls,2014,0.0784236446833777,2.97307999911448
+all,dividends,weighted by 2016 returns,controls,2015,-1.46454721229481,1.21275701659064
+all,dividends,weighted by 2016 returns,controls,2016,0,0
+all,dividends,weighted by 2016 returns,controls,2017,-1.69394538657014,1.87393841980027
+all,dividends,weighted by 2016 returns,controls,2018,1.04601352910386,2.44496194117636
+all,dividends,weighted by 2016 returns,controls,2019,8.80068527250189,2.87037384718772
+all,dividends,weighted by 2016 returns,controls,2020,10.3227183432661,4.63453184809659
+all,dividends,weighted by 2016 returns,controls,2021,9.55222325994857,4.56642759113862
+all,dividends,weighted by 2016 returns,controls,2022,11.9156471374034,3.38956805369612
+all,dividends,weighted by 2016 returns,region x year effects + controls,2012,9.12531487712583,6.24219368092728
+all,dividends,weighted by 2016 returns,region x year effects + controls,2013,-3.51188208960996,3.33196311767424
+all,dividends,weighted by 2016 returns,region x year effects + controls,2014,-0.372992149094086,1.77746818992421
+all,dividends,weighted by 2016 returns,region x year effects + controls,2015,-1.56866174145366,1.27302320626243
+all,dividends,weighted by 2016 returns,region x year effects + controls,2016,0,0
+all,dividends,weighted by 2016 returns,region x year effects + controls,2017,-2.20084038481929,1.44697097925633
+all,dividends,weighted by 2016 returns,region x year effects + controls,2018,-0.688540620251537,2.48048121007753
+all,dividends,weighted by 2016 returns,region x year effects + controls,2019,8.34805886355886,3.09300869851461
+all,dividends,weighted by 2016 returns,region x year effects + controls,2020,9.95041774047642,2.78792323222597
+all,dividends,weighted by 2016 returns,region x year effects + controls,2021,8.78769888540482,4.60231396881897
+all,dividends,weighted by 2016 returns,region x year effects + controls,2022,11.1788864939339,4.076101301049
+all,dividends,unweighted,baseline,2012,18.1291405423868,6.95360630537399
+all,dividends,unweighted,baseline,2013,-4.76260665140085,4.13180184163814
+all,dividends,unweighted,baseline,2014,-1.97264658871551,3.15861115601438
+all,dividends,unweighted,baseline,2015,-0.282438635900663,1.93962931678123
+all,dividends,unweighted,baseline,2016,0,0
+all,dividends,unweighted,baseline,2017,0.826347839612201,1.89414971335018
+all,dividends,unweighted,baseline,2018,0.794278344614254,2.35742732995882
+all,dividends,unweighted,baseline,2019,6.76470883177624,2.98478775407447
+all,dividends,unweighted,baseline,2020,6.15943522040387,7.28241061303063
+all,dividends,unweighted,baseline,2021,7.23245817640039,5.24475720182956
+all,dividends,unweighted,baseline,2022,9.30256978539907,7.97130730671398
+all,dividends,unweighted,region x year effects,2012,18.0085561803758,6.44837508514402
+all,dividends,unweighted,region x year effects,2013,-3.21201429956466,4.04100969016468
+all,dividends,unweighted,region x year effects,2014,-1.23374651165007,3.12107388520302
+all,dividends,unweighted,region x year effects,2015,-0.174213136542402,2.06861150047584
+all,dividends,unweighted,region x year effects,2016,0,0
+all,dividends,unweighted,region x year effects,2017,0.546446410326992,2.25936113771539
+all,dividends,unweighted,region x year effects,2018,0.453707995685887,2.32822224409683
+all,dividends,unweighted,region x year effects,2019,5.71015981425249,3.34279055367642
+all,dividends,unweighted,region x year effects,2020,2.07810535063513,7.98206861760686
+all,dividends,unweighted,region x year effects,2021,5.7841389960412,5.27936552940653
+all,dividends,unweighted,region x year effects,2022,5.96774249232511,9.25527034449328
+all,dividends,unweighted,controls,2012,17.5865817779134,7.09321854235554
+all,dividends,unweighted,controls,2013,-5.08982192198657,4.19096179889423
+all,dividends,unweighted,controls,2014,-2.08800560890554,3.10719829482845
+all,dividends,unweighted,controls,2015,-0.382104788635711,1.84385279261312
+all,dividends,unweighted,controls,2016,0,0
+all,dividends,unweighted,controls,2017,0.646467590519157,1.84454437162885
+all,dividends,unweighted,controls,2018,0.755811678641924,2.33037318306875
+all,dividends,unweighted,controls,2019,6.6366528267578,2.90748946213736
+all,dividends,unweighted,controls,2020,5.68717412002437,6.09502042054988
+all,dividends,unweighted,controls,2021,6.87827347845998,5.31914669840295
+all,dividends,unweighted,controls,2022,9.2362297270951,7.3804676839228
+all,dividends,unweighted,region x year effects + controls,2012,17.5248786993446,6.4233197577641
+all,dividends,unweighted,region x year effects + controls,2013,-3.50997939174479,3.90767932980764
+all,dividends,unweighted,region x year effects + controls,2014,-1.37126961430193,3.00883322712715
+all,dividends,unweighted,region x year effects + controls,2015,-0.272267833378367,1.97109058279908
+all,dividends,unweighted,region x year effects + controls,2016,0,0
+all,dividends,unweighted,region x year effects + controls,2017,0.468501375304454,2.25726219469638
+all,dividends,unweighted,region x year effects + controls,2018,0.459920806263609,2.30716834956729
+all,dividends,unweighted,region x year effects + controls,2019,5.64823273377839,3.31947123875222
+all,dividends,unweighted,region x year effects + controls,2020,1.61885107389163,7.20777069948135
+all,dividends,unweighted,region x year effects + controls,2021,5.39127529736102,5.38164565415016
+all,dividends,unweighted,region x year effects + controls,2022,5.85667194639285,8.94352701887816
+all,interest,weighted by 2016 returns,baseline,2012,6.12776628485077,4.42867118013981
+all,interest,weighted by 2016 returns,baseline,2013,0.380537970922837,4.95876418444509
+all,interest,weighted by 2016 returns,baseline,2014,0.890123032246836,2.17685772123281
+all,interest,weighted by 2016 returns,baseline,2015,2.15051618479678,2.04034849434308
+all,interest,weighted by 2016 returns,baseline,2016,0,0
+all,interest,weighted by 2016 returns,baseline,2017,-4.14634698873992,2.60244910937263
+all,interest,weighted by 2016 returns,baseline,2018,0.0775409816838599,3.4123781190984
+all,interest,weighted by 2016 returns,baseline,2019,7.22691653699486,2.6366053309524
+all,interest,weighted by 2016 returns,baseline,2020,14.6363442117595,7.67178427577036
+all,interest,weighted by 2016 returns,baseline,2021,7.57119973635558,4.92019098633905
+all,interest,weighted by 2016 returns,baseline,2022,9.87415947131585,5.0005447340086
+all,interest,weighted by 2016 returns,region x year effects,2012,1.99728103097626,3.98696853702412
+all,interest,weighted by 2016 returns,region x year effects,2013,-0.743103730016061,3.60890661329084
+all,interest,weighted by 2016 returns,region x year effects,2014,-2.34983112246104,1.98280807963896
+all,interest,weighted by 2016 returns,region x year effects,2015,-0.4252927861085,1.93616574493436
+all,interest,weighted by 2016 returns,region x year effects,2016,0,0
+all,interest,weighted by 2016 returns,region x year effects,2017,-5.1706719365607,2.71764843101509
+all,interest,weighted by 2016 returns,region x year effects,2018,0.43823403748812,4.31454358273217
+all,interest,weighted by 2016 returns,region x year effects,2019,4.3055718859113,2.39818891105235
+all,interest,weighted by 2016 returns,region x year effects,2020,12.0970324491666,7.5188681412126
+all,interest,weighted by 2016 returns,region x year effects,2021,7.89524680059725,5.82396749259033
+all,interest,weighted by 2016 returns,region x year effects,2022,6.76354039901432,5.24481324484757
+all,interest,weighted by 2016 returns,controls,2012,3.72890338336685,3.80552163454182
+all,interest,weighted by 2016 returns,controls,2013,-1.48384594354842,4.86098728275482
+all,interest,weighted by 2016 returns,controls,2014,-0.278418677530924,2.25014601934121
+all,interest,weighted by 2016 returns,controls,2015,1.84032623148063,2.2143464681744
+all,interest,weighted by 2016 returns,controls,2016,0,0
+all,interest,weighted by 2016 returns,controls,2017,-4.32616142135161,2.76679234788843
+all,interest,weighted by 2016 returns,controls,2018,0.0586377955415802,3.25548737740076
+all,interest,weighted by 2016 returns,controls,2019,7.33220290911241,2.43975602422021
+all,interest,weighted by 2016 returns,controls,2020,11.2741984563782,7.05151593838538
+all,interest,weighted by 2016 returns,controls,2021,3.44053327724184,4.75982978176778
+all,interest,weighted by 2016 returns,controls,2022,9.25524855959621,5.09892206057517
+all,interest,weighted by 2016 returns,region x year effects + controls,2012,-0.170108002489128,4.02214271737621
+all,interest,weighted by 2016 returns,region x year effects + controls,2013,-2.52122720587559,4.18920114560224
+all,interest,weighted by 2016 returns,region x year effects + controls,2014,-3.6007012489396,2.23684983713278
+all,interest,weighted by 2016 returns,region x year effects + controls,2015,-0.802468946165263,2.04597456935247
+all,interest,weighted by 2016 returns,region x year effects + controls,2016,0,0
+all,interest,weighted by 2016 returns,region x year effects + controls,2017,-5.06967918307205,2.78648553644729
+all,interest,weighted by 2016 returns,region x year effects + controls,2018,0.863921247224936,4.11157787671272
+all,interest,weighted by 2016 returns,region x year effects + controls,2019,4.83691688947363,2.38188055337783
+all,interest,weighted by 2016 returns,region x year effects + controls,2020,10.6884183708694,7.26128961171382
+all,interest,weighted by 2016 returns,region x year effects + controls,2021,4.97061154571063,5.99036056799376
+all,interest,weighted by 2016 returns,region x year effects + controls,2022,6.81894795883683,5.60655407026055
+all,interest,unweighted,baseline,2012,4.39123114384644,6.0057799018422
+all,interest,unweighted,baseline,2013,3.23582873463498,4.58326346819089
+all,interest,unweighted,baseline,2014,0.347106088123343,2.21661439627298
+all,interest,unweighted,baseline,2015,2.6662857766057,2.11818844095492
+all,interest,unweighted,baseline,2016,0,0
+all,interest,unweighted,baseline,2017,1.08138261930303,1.99360395866008
+all,interest,unweighted,baseline,2018,-4.13093455006174,3.2930547242915
+all,interest,unweighted,baseline,2019,7.38095166662689,5.99218549296448
+all,interest,unweighted,baseline,2020,9.52518816583022,4.43991677834342
+all,interest,unweighted,baseline,2021,10.2319752088465,7.51443905230905
+all,interest,unweighted,baseline,2022,10.911098181985,5.88404979552625
+all,interest,unweighted,region x year effects,2012,6.25627311772636,7.11256006700346
+all,interest,unweighted,region x year effects,2013,5.1649500875092,5.27038188401649
+all,interest,unweighted,region x year effects,2014,0.0938324539391342,2.15516930000244
+all,interest,unweighted,region x year effects,2015,1.88261767395932,2.06883627659704
+all,interest,unweighted,region x year effects,2016,0,0
+all,interest,unweighted,region x year effects,2017,0.542396938380889,2.13679695588903
+all,interest,unweighted,region x year effects,2018,-2.73773782259343,2.9874379905746
+all,interest,unweighted,region x year effects,2019,6.42269351968745,5.6882363527105
+all,interest,unweighted,region x year effects,2020,8.08540339857976,4.18137577319909
+all,interest,unweighted,region x year effects,2021,8.79619140363035,7.09847788707011
+all,interest,unweighted,region x year effects,2022,9.64398594438995,6.15815385893111
+all,interest,unweighted,controls,2012,3.56391449554423,6.13667506771101
+all,interest,unweighted,controls,2013,2.48360955784229,4.71719634394489
+all,interest,unweighted,controls,2014,-0.109001161232524,2.32965278921882
+all,interest,unweighted,controls,2015,2.41658938827011,2.1551999668759
+all,interest,unweighted,controls,2016,0,0
+all,interest,unweighted,controls,2017,0.951141961672988,1.98097147144113
+all,interest,unweighted,controls,2018,-4.16195096344619,3.26601174919766
+all,interest,unweighted,controls,2019,7.30262830540517,5.82474929302081
+all,interest,unweighted,controls,2020,8.51606918397266,4.34324357742488
+all,interest,unweighted,controls,2021,9.17635529338945,7.8123858676074
+all,interest,unweighted,controls,2022,10.5039493834732,5.99522596254258
+all,interest,unweighted,region x year effects + controls,2012,5.56440379458715,7.165403393155
+all,interest,unweighted,region x year effects + controls,2013,4.35680555026067,5.34273860930003
+all,interest,unweighted,region x year effects + controls,2014,-0.518946813145904,2.19465019327838
+all,interest,unweighted,region x year effects + controls,2015,1.56730563801681,2.05989482544276
+all,interest,unweighted,region x year effects + controls,2016,0,0
+all,interest,unweighted,region x year effects + controls,2017,0.628196063794383,2.26039669646059
+all,interest,unweighted,region x year effects + controls,2018,-2.69494881815613,2.88821249662734
+all,interest,unweighted,region x year effects + controls,2019,6.49543793420976,5.67690832418359
+all,interest,unweighted,region x year effects + controls,2020,6.97550303999645,4.25404668684358
+all,interest,unweighted,region x year effects + controls,2021,7.37423642337844,7.27629416508666
+all,interest,unweighted,region x year effects + controls,2022,9.02986807442453,6.35968324926942
+all,retire,weighted by 2016 returns,baseline,2012,-1.26850544029568,1.31496300640005
+all,retire,weighted by 2016 returns,baseline,2013,-0.776181635267905,1.19949486769452
+all,retire,weighted by 2016 returns,baseline,2014,-1.1683157811349,0.903859639017534
+all,retire,weighted by 2016 returns,baseline,2015,-1.1363029205659,0.432096817546432
+all,retire,weighted by 2016 returns,baseline,2016,0,0
+all,retire,weighted by 2016 returns,baseline,2017,-0.451297899353658,0.56896798474019
+all,retire,weighted by 2016 returns,baseline,2018,0.326541626194377,0.917484594460729
+all,retire,weighted by 2016 returns,baseline,2019,1.43842459042615,1.3196006109421
+all,retire,weighted by 2016 returns,baseline,2020,6.05589923885257,1.63426362368931
+all,retire,weighted by 2016 returns,baseline,2021,2.36233381236784,1.96574541413938
+all,retire,weighted by 2016 returns,baseline,2022,2.39332694093381,1.94368532830677
+all,retire,weighted by 2016 returns,region x year effects,2012,-0.472980670555089,1.11195545596924
+all,retire,weighted by 2016 returns,region x year effects,2013,-0.875859349721918,0.909009390330429
+all,retire,weighted by 2016 returns,region x year effects,2014,-1.01991383737934,0.670103868417414
+all,retire,weighted by 2016 returns,region x year effects,2015,-0.991503907903772,0.416871064014999
+all,retire,weighted by 2016 returns,region x year effects,2016,0,0
+all,retire,weighted by 2016 returns,region x year effects,2017,-0.032512463197738,0.437861277913198
+all,retire,weighted by 2016 returns,region x year effects,2018,1.03351125517065,0.686254698122084
+all,retire,weighted by 2016 returns,region x year effects,2019,2.04907308992273,0.88581872900711
+all,retire,weighted by 2016 returns,region x year effects,2020,5.04528671503065,1.47717477425719
+all,retire,weighted by 2016 returns,region x year effects,2021,3.37338542549817,1.37226254746833
+all,retire,weighted by 2016 returns,region x year effects,2022,3.28839018023573,1.59415725577227
+all,retire,weighted by 2016 returns,controls,2012,-1.12641999968011,1.3512532045499
+all,retire,weighted by 2016 returns,controls,2013,-0.782577603480404,1.24681506908976
+all,retire,weighted by 2016 returns,controls,2014,-1.03109968827255,0.943572320327592
+all,retire,weighted by 2016 returns,controls,2015,-1.12442930421455,0.5232372847227
+all,retire,weighted by 2016 returns,controls,2016,0,0
+all,retire,weighted by 2016 returns,controls,2017,-0.48957392238096,0.49504690407986
+all,retire,weighted by 2016 returns,controls,2018,0.369102201317929,0.86552330105126
+all,retire,weighted by 2016 returns,controls,2019,1.37043257070837,1.29507219886731
+all,retire,weighted by 2016 returns,controls,2020,6.00672641875586,1.73180207970768
+all,retire,weighted by 2016 returns,controls,2021,2.46802498573681,2.06744185492064
+all,retire,weighted by 2016 returns,controls,2022,2.0404635813794,2.18349187909055
+all,retire,weighted by 2016 returns,region x year effects + controls,2012,-0.203356504242351,1.14037023751947
+all,retire,weighted by 2016 returns,region x year effects + controls,2013,-0.681092512261979,0.916388979914007
+all,retire,weighted by 2016 returns,region x year effects + controls,2014,-0.734521325412353,0.742119009577229
+all,retire,weighted by 2016 returns,region x year effects + controls,2015,-0.974871542011838,0.464872796028364
+all,retire,weighted by 2016 returns,region x year effects + controls,2016,0,0
+all,retire,weighted by 2016 returns,region x year effects + controls,2017,-0.103269818595343,0.404033660761623
+all,retire,weighted by 2016 returns,region x year effects + controls,2018,0.956269546802172,0.620568161852789
+all,retire,weighted by 2016 returns,region x year effects + controls,2019,1.86460279227041,0.88836206394871
+all,retire,weighted by 2016 returns,region x year effects + controls,2020,5.09021378495124,1.49589840395489
+all,retire,weighted by 2016 returns,region x year effects + controls,2021,3.77612045513312,1.31193365940356
+all,retire,weighted by 2016 returns,region x year effects + controls,2022,2.98746184301931,1.57289390418674
+all,retire,unweighted,baseline,2012,-1.39353199888412,1.3766485606338
+all,retire,unweighted,baseline,2013,-2.02685593775763,1.12668395322544
+all,retire,unweighted,baseline,2014,-1.9515281640988,1.0008157662655
+all,retire,unweighted,baseline,2015,-1.35012878482188,0.569105218153233
+all,retire,unweighted,baseline,2016,0,0
+all,retire,unweighted,baseline,2017,0.0360788571711002,0.42310350657734
+all,retire,unweighted,baseline,2018,0.989102301644866,0.797329256865511
+all,retire,unweighted,baseline,2019,2.26430002729579,1.25321792453946
+all,retire,unweighted,baseline,2020,7.07664306034031,1.897883848533
+all,retire,unweighted,baseline,2021,4.80576996696385,1.9908707426832
+all,retire,unweighted,baseline,2022,4.13380074829339,2.08734960241812
+all,retire,unweighted,region x year effects,2012,-0.656590882284421,1.39895036898737
+all,retire,unweighted,region x year effects,2013,-1.54282469038209,1.23970896116365
+all,retire,unweighted,region x year effects,2014,-1.2809247873935,1.02494302137753
+all,retire,unweighted,region x year effects,2015,-1.02258235256344,0.618794538480886
+all,retire,unweighted,region x year effects,2016,0,0
+all,retire,unweighted,region x year effects,2017,0.0175518248610147,0.440982947440836
+all,retire,unweighted,region x year effects,2018,1.01095103562441,0.934241434304579
+all,retire,unweighted,region x year effects,2019,2.02416726724957,1.47719431170616
+all,retire,unweighted,region x year effects,2020,5.98446581232529,2.00467066820411
+all,retire,unweighted,region x year effects,2021,4.50688988770111,2.37976771867239
+all,retire,unweighted,region x year effects,2022,4.17172463234241,2.59536385185412
+all,retire,unweighted,controls,2012,-1.26513317830195,1.3120499782543
+all,retire,unweighted,controls,2013,-1.60383240651404,1.12500599875236
+all,retire,unweighted,controls,2014,-1.54188749905687,1.21612077640369
+all,retire,unweighted,controls,2015,-1.19320053315886,0.702532770540371
+all,retire,unweighted,controls,2016,0,0
+all,retire,unweighted,controls,2017,-0.117907590499924,0.398369185664409
+all,retire,unweighted,controls,2018,0.960491568103826,0.690894764490433
+all,retire,unweighted,controls,2019,2.13503633646366,1.13067855235769
+all,retire,unweighted,controls,2020,7.58274328951824,1.96750155143051
+all,retire,unweighted,controls,2021,5.59305572003136,1.82398134268178
+all,retire,unweighted,controls,2022,4.56702857639994,1.75852756573498
+all,retire,unweighted,region x year effects + controls,2012,-0.628487302124131,1.24697242182509
+all,retire,unweighted,region x year effects + controls,2013,-1.29977851762299,1.24043731530184
+all,retire,unweighted,region x year effects + controls,2014,-1.02702479299667,1.25914728311512
+all,retire,unweighted,region x year effects + controls,2015,-0.913422573309828,0.73102946728999
+all,retire,unweighted,region x year effects + controls,2016,0,0
+all,retire,unweighted,region x year effects + controls,2017,-0.0945283824553602,0.448468859717312
+all,retire,unweighted,region x year effects + controls,2018,0.990552583639535,0.813602810485174
+all,retire,unweighted,region x year effects + controls,2019,1.93241453875361,1.35858076091698
+all,retire,unweighted,region x year effects + controls,2020,6.2788723159254,1.99782897215289
+all,retire,unweighted,region x year effects + controls,2021,5.03800557879294,2.11722770971848
+all,retire,unweighted,region x year effects + controls,2022,4.44724300528041,2.23110106993832
+all,socsec,weighted by 2016 returns,baseline,2012,-2.17817713461523,1.20829707920221
+all,socsec,weighted by 2016 returns,baseline,2013,-2.12364644804332,0.90386921950973
+all,socsec,weighted by 2016 returns,baseline,2014,-1.27891239760384,0.761777362112591
+all,socsec,weighted by 2016 returns,baseline,2015,-0.841961629313161,0.415585734810386
+all,socsec,weighted by 2016 returns,baseline,2016,0,0
+all,socsec,weighted by 2016 returns,baseline,2017,1.18211170271076,0.302479692125045
+all,socsec,weighted by 2016 returns,baseline,2018,2.59595606687873,0.570715999626376
+all,socsec,weighted by 2016 returns,baseline,2019,3.84018876024917,0.922157092448819
+all,socsec,weighted by 2016 returns,baseline,2020,4.66044841202391,1.03426024762339
+all,socsec,weighted by 2016 returns,baseline,2021,5.71075872422583,1.49992475892485
+all,socsec,weighted by 2016 returns,baseline,2022,7.2716551406789,1.72808923687735
+all,socsec,weighted by 2016 returns,region x year effects,2012,-1.66071367998076,0.894148749798418
+all,socsec,weighted by 2016 returns,region x year effects,2013,-1.76361307830755,0.610250084749311
+all,socsec,weighted by 2016 returns,region x year effects,2014,-1.02157454116429,0.442893242471851
+all,socsec,weighted by 2016 returns,region x year effects,2015,-0.624741967499623,0.318305261753379
+all,socsec,weighted by 2016 returns,region x year effects,2016,0,0
+all,socsec,weighted by 2016 returns,region x year effects,2017,1.13930553798623,0.335573365998339
+all,socsec,weighted by 2016 returns,region x year effects,2018,2.54071645907928,0.668060980464308
+all,socsec,weighted by 2016 returns,region x year effects,2019,3.84421133261616,0.996198220537867
+all,socsec,weighted by 2016 returns,region x year effects,2020,4.65186745348115,1.13001585391012
+all,socsec,weighted by 2016 returns,region x year effects,2021,5.88623548208535,1.50427150520006
+all,socsec,weighted by 2016 returns,region x year effects,2022,6.52447073321109,1.82723934255721
+all,socsec,weighted by 2016 returns,controls,2012,-2.21934605772634,1.07118616811398
+all,socsec,weighted by 2016 returns,controls,2013,-2.37269800897528,1.10073944710634
+all,socsec,weighted by 2016 returns,controls,2014,-1.17261939650949,0.781242265519296
+all,socsec,weighted by 2016 returns,controls,2015,-0.859360062413199,0.541044564314132
+all,socsec,weighted by 2016 returns,controls,2016,0,0
+all,socsec,weighted by 2016 returns,controls,2017,1.08812191909783,0.357308196060662
+all,socsec,weighted by 2016 returns,controls,2018,2.67262756448843,0.571496645834398
+all,socsec,weighted by 2016 returns,controls,2019,3.72725525747255,0.960487574617551
+all,socsec,weighted by 2016 returns,controls,2020,4.14138873796591,1.01081309283458
+all,socsec,weighted by 2016 returns,controls,2021,5.38166790411386,1.25690308444434
+all,socsec,weighted by 2016 returns,controls,2022,6.5373148661577,1.74783942252808
+all,socsec,weighted by 2016 returns,region x year effects + controls,2012,-1.72767036425771,0.901079710064453
+all,socsec,weighted by 2016 returns,region x year effects + controls,2013,-1.87390657841635,0.712948361553429
+all,socsec,weighted by 2016 returns,region x year effects + controls,2014,-0.788388364322294,0.504365666362173
+all,socsec,weighted by 2016 returns,region x year effects + controls,2015,-0.699832603669306,0.360332793533734
+all,socsec,weighted by 2016 returns,region x year effects + controls,2016,0,0
+all,socsec,weighted by 2016 returns,region x year effects + controls,2017,1.02053986406803,0.3684436555576
+all,socsec,weighted by 2016 returns,region x year effects + controls,2018,2.50300058492185,0.662400413856082
+all,socsec,weighted by 2016 returns,region x year effects + controls,2019,3.61270122126699,1.00842128690645
+all,socsec,weighted by 2016 returns,region x year effects + controls,2020,4.33543024898667,1.09646908138572
+all,socsec,weighted by 2016 returns,region x year effects + controls,2021,5.87737957014982,1.48846792256333
+all,socsec,weighted by 2016 returns,region x year effects + controls,2022,5.91033149271735,1.6161197458263
+all,socsec,unweighted,baseline,2012,0.911452363593435,1.8143532969486
+all,socsec,unweighted,baseline,2013,-1.1660008201928,1.06226813543159
+all,socsec,unweighted,baseline,2014,-0.481094520417042,0.943253353771465
+all,socsec,unweighted,baseline,2015,0.0673925552552946,0.58069904654571
+all,socsec,unweighted,baseline,2016,0,0
+all,socsec,unweighted,baseline,2017,0.591595469948537,0.372241856850782
+all,socsec,unweighted,baseline,2018,1.69359552944146,0.684882100376235
+all,socsec,unweighted,baseline,2019,2.7478906548981,1.03412907417945
+all,socsec,unweighted,baseline,2020,3.63456178061312,1.35756878034262
+all,socsec,unweighted,baseline,2021,4.15906763588118,1.74891340988814
+all,socsec,unweighted,baseline,2022,5.21617303401194,2.00387371846033
+all,socsec,unweighted,region x year effects,2012,1.44575022172507,1.72833894964632
+all,socsec,unweighted,region x year effects,2013,-0.567483914884881,1.02722632224438
+all,socsec,unweighted,region x year effects,2014,0.020723376015986,0.858402662818726
+all,socsec,unweighted,region x year effects,2015,0.283581303239506,0.581555678840778
+all,socsec,unweighted,region x year effects,2016,0,0
+all,socsec,unweighted,region x year effects,2017,0.468381223405657,0.407649662556036
+all,socsec,unweighted,region x year effects,2018,1.40614424074944,0.767904022030967
+all,socsec,unweighted,region x year effects,2019,2.29412204226123,1.17077677740271
+all,socsec,unweighted,region x year effects,2020,3.31453615830164,1.6351175021918
+all,socsec,unweighted,region x year effects,2021,3.73016080482941,2.08355690040028
+all,socsec,unweighted,region x year effects,2022,4.73053469144651,2.347168823651
+all,socsec,unweighted,controls,2012,-0.0218942790051484,1.92966401597221
+all,socsec,unweighted,controls,2013,-1.45728478083781,1.17996827047147
+all,socsec,unweighted,controls,2014,-0.379042205314617,1.27670363957775
+all,socsec,unweighted,controls,2015,0.000740149890477788,0.833800475065108
+all,socsec,unweighted,controls,2016,0,0
+all,socsec,unweighted,controls,2017,0.127669946218399,0.372577441209944
+all,socsec,unweighted,controls,2018,1.59778117100305,0.578869033462757
+all,socsec,unweighted,controls,2019,2.40218683984996,0.848124929390866
+all,socsec,unweighted,controls,2020,3.1320759551498,1.08514669533116
+all,socsec,unweighted,controls,2021,4.10266492011144,1.48623535852085
+all,socsec,unweighted,controls,2022,5.4302069205306,1.67617271493179
+all,socsec,unweighted,region x year effects + controls,2012,0.412272513941651,1.8457195430163
+all,socsec,unweighted,region x year effects + controls,2013,-0.949550428439876,1.15444236394547
+all,socsec,unweighted,region x year effects + controls,2014,0.00423068306744989,1.24575763843343
+all,socsec,unweighted,region x year effects + controls,2015,0.190759284201489,0.809149662597901
+all,socsec,unweighted,region x year effects + controls,2016,0,0
+all,socsec,unweighted,region x year effects + controls,2017,0.170315351957157,0.401791904586444
+all,socsec,unweighted,region x year effects + controls,2018,1.39681952855143,0.641546922792327
+all,socsec,unweighted,region x year effects + controls,2019,2.05425836191616,0.928104202566199
+all,socsec,unweighted,region x year effects + controls,2020,2.63519964289435,1.3238240995605
+all,socsec,unweighted,region x year effects + controls,2021,3.46400987948252,1.72687520812037
+all,socsec,unweighted,region x year effects + controls,2022,4.79667967863278,1.95938832836386
+top2,total,weighted by 2016 returns,baseline,2012,1.02058956354905,7.23836079569017
+top2,total,weighted by 2016 returns,baseline,2013,-9.87419547809059,7.1767109683524
+top2,total,weighted by 2016 returns,baseline,2014,-8.47064893351911,5.46869230764996
+top2,total,weighted by 2016 returns,baseline,2015,-8.5481698875324,2.94253781142671
+top2,total,weighted by 2016 returns,baseline,2016,0,0
+top2,total,weighted by 2016 returns,baseline,2017,-5.72593442292535,2.05105609089728
+top2,total,weighted by 2016 returns,baseline,2018,3.64834108434479,2.1148964707921
+top2,total,weighted by 2016 returns,baseline,2019,9.80060181538885,3.91580231151112
+top2,total,weighted by 2016 returns,baseline,2020,12.7605815944564,7.67084742823413
+top2,total,weighted by 2016 returns,baseline,2021,16.9258397707986,6.4890958795118
+top2,total,weighted by 2016 returns,baseline,2022,22.9922850792836,5.86906629577924
+top2,total,weighted by 2016 returns,region x year effects,2012,0.611128274826008,5.57584334256889
+top2,total,weighted by 2016 returns,region x year effects,2013,-8.43512060093572,4.31175971571711
+top2,total,weighted by 2016 returns,region x year effects,2014,-8.0381907908283,3.65469987524423
+top2,total,weighted by 2016 returns,region x year effects,2015,-8.12502216379231,2.67259377598369
+top2,total,weighted by 2016 returns,region x year effects,2016,0,0
+top2,total,weighted by 2016 returns,region x year effects,2017,-5.17980917805324,1.70228600505634
+top2,total,weighted by 2016 returns,region x year effects,2018,3.03425290700253,1.57390951958723
+top2,total,weighted by 2016 returns,region x year effects,2019,9.42668654503324,3.04276048009424
+top2,total,weighted by 2016 returns,region x year effects,2020,13.0302484816599,3.42508156449609
+top2,total,weighted by 2016 returns,region x year effects,2021,15.9311573136616,3.98261473800954
+top2,total,weighted by 2016 returns,region x year effects,2022,19.3526512790632,6.41603402367516
+top2,total,weighted by 2016 returns,controls,2012,-2.25482438611775,4.97942757273397
+top2,total,weighted by 2016 returns,controls,2013,-13.4944743157011,7.32136747259745
+top2,total,weighted by 2016 returns,controls,2014,-9.44063141968361,4.77046367180741
+top2,total,weighted by 2016 returns,controls,2015,-9.0314876006608,2.72540728820914
+top2,total,weighted by 2016 returns,controls,2016,0,0
+top2,total,weighted by 2016 returns,controls,2017,-6.42151978438945,2.38705381264962
+top2,total,weighted by 2016 returns,controls,2018,4.00373852691002,1.92469423043721
+top2,total,weighted by 2016 returns,controls,2019,9.37627862653411,3.58201447871634
+top2,total,weighted by 2016 returns,controls,2020,5.88570314265343,8.61310323638751
+top2,total,weighted by 2016 returns,controls,2021,10.0074597875916,6.3781617796214
+top2,total,weighted by 2016 returns,controls,2022,18.5640807600067,5.91116118043884
+top2,total,weighted by 2016 returns,region x year effects + controls,2012,-3.10050609791918,5.1860073144452
+top2,total,weighted by 2016 returns,region x year effects + controls,2013,-11.761654943153,5.10338116324009
+top2,total,weighted by 2016 returns,region x year effects + controls,2014,-8.79806172979207,3.32495840834785
+top2,total,weighted by 2016 returns,region x year effects + controls,2015,-9.0935141977038,1.9224033677413
+top2,total,weighted by 2016 returns,region x year effects + controls,2016,0,0
+top2,total,weighted by 2016 returns,region x year effects + controls,2017,-5.62664044744748,1.92001677215735
+top2,total,weighted by 2016 returns,region x year effects + controls,2018,3.50458541718514,1.89053035264871
+top2,total,weighted by 2016 returns,region x year effects + controls,2019,9.07592843982497,3.48028690698283
+top2,total,weighted by 2016 returns,region x year effects + controls,2020,9.23022293342568,3.17182621386953
+top2,total,weighted by 2016 returns,region x year effects + controls,2021,11.3371383417367,3.15200894210882
+top2,total,weighted by 2016 returns,region x year effects + controls,2022,16.3159742795429,5.63087677667301
+top2,total,unweighted,baseline,2012,17.6096278225907,14.862815076789
+top2,total,unweighted,baseline,2013,4.15935301495794,9.18616281706575
+top2,total,unweighted,baseline,2014,2.05384151642964,8.24555259531545
+top2,total,unweighted,baseline,2015,-1.69456591366983,4.79049957557234
+top2,total,unweighted,baseline,2016,0,0
+top2,total,unweighted,baseline,2017,-5.43555811277373,3.17472483409302
+top2,total,unweighted,baseline,2018,1.93060755181051,2.80773726567479
+top2,total,unweighted,baseline,2019,5.9273187063012,4.32557754984292
+top2,total,unweighted,baseline,2020,11.3018642140788,6.09467908441515
+top2,total,unweighted,baseline,2021,15.9740015956268,6.40752258214189
+top2,total,unweighted,baseline,2022,16.5734071972739,6.20653827544065
+top2,total,unweighted,region x year effects,2012,17.9609248778432,14.2450845668765
+top2,total,unweighted,region x year effects,2013,6.53434854943056,9.01573844419649
+top2,total,unweighted,region x year effects,2014,3.96442039202814,8.21235201064964
+top2,total,unweighted,region x year effects,2015,-1.1124881137449,4.77338331893275
+top2,total,unweighted,region x year effects,2016,0,0
+top2,total,unweighted,region x year effects,2017,-6.12871418558268,2.60794474592563
+top2,total,unweighted,region x year effects,2018,0.489559080560261,2.91293416959904
+top2,total,unweighted,region x year effects,2019,4.08460633103798,4.83631914892633
+top2,total,unweighted,region x year effects,2020,7.78616592706557,6.23841543463083
+top2,total,unweighted,region x year effects,2021,12.5505269788228,6.89561277947969
+top2,total,unweighted,region x year effects,2022,12.8969732727751,7.09567490769383
+top2,total,unweighted,controls,2012,10.2734672529887,12.6635364148419
+top2,total,unweighted,controls,2013,-0.186594369013731,7.43382522708856
+top2,total,unweighted,controls,2014,0.580834685532416,5.93463863963471
+top2,total,unweighted,controls,2015,-3.01191789862778,3.60266343501892
+top2,total,unweighted,controls,2016,0,0
+top2,total,unweighted,controls,2017,-7.91242087026835,3.10514304298841
+top2,total,unweighted,controls,2018,1.4019209824919,2.69036786223218
+top2,total,unweighted,controls,2019,4.15959080407869,3.42302648843461
+top2,total,unweighted,controls,2020,5.00576127330986,7.31892927637016
+top2,total,unweighted,controls,2021,11.3446457085054,5.27249674377997
+top2,total,unweighted,controls,2022,15.7711952764286,5.38205362010136
+top2,total,unweighted,region x year effects + controls,2012,9.89511541712826,11.4398735514624
+top2,total,unweighted,region x year effects + controls,2013,2.21109462061995,6.89924624534896
+top2,total,unweighted,region x year effects + controls,2014,2.37440363444927,5.64074543591306
+top2,total,unweighted,region x year effects + controls,2015,-2.45173858857047,3.5194050875824
+top2,total,unweighted,region x year effects + controls,2016,0,0
+top2,total,unweighted,region x year effects + controls,2017,-7.76203721562869,2.4513572756666
+top2,total,unweighted,region x year effects + controls,2018,0.535855280653057,2.73550013941826
+top2,total,unweighted,region x year effects + controls,2019,2.7791988738807,3.70586425789312
+top2,total,unweighted,region x year effects + controls,2020,0.893343444822495,6.99841280619241
+top2,total,unweighted,region x year effects + controls,2021,7.45287359248857,5.43315064168657
+top2,total,unweighted,region x year effects + controls,2022,11.8143057084576,6.47122150822529
+top2,wages,weighted by 2016 returns,baseline,2012,-0.737724768720005,5.64770127690706
+top2,wages,weighted by 2016 returns,baseline,2013,-5.9356003001131,4.14083722936878
+top2,wages,weighted by 2016 returns,baseline,2014,-5.7344553953114,3.21188904621
+top2,wages,weighted by 2016 returns,baseline,2015,-6.14821293504477,1.68380573636343
+top2,wages,weighted by 2016 returns,baseline,2016,0,0
+top2,wages,weighted by 2016 returns,baseline,2017,-3.47949671137533,3.11237419373722
+top2,wages,weighted by 2016 returns,baseline,2018,2.57722538577793,6.90795171028304
+top2,wages,weighted by 2016 returns,baseline,2019,5.64776063285172,8.91737802743519
+top2,wages,weighted by 2016 returns,baseline,2020,5.22247018394995,13.9549968648171
+top2,wages,weighted by 2016 returns,baseline,2021,6.68950491620737,16.6570447004902
+top2,wages,weighted by 2016 returns,baseline,2022,9.71947349959872,10.0983897681449
+top2,wages,weighted by 2016 returns,region x year effects,2012,-2.44025543473754,3.73929203028904
+top2,wages,weighted by 2016 returns,region x year effects,2013,-5.83663479344723,2.63776191781042
+top2,wages,weighted by 2016 returns,region x year effects,2014,-4.26229203284194,2.27366780670048
+top2,wages,weighted by 2016 returns,region x year effects,2015,-5.95639833534093,1.87650194843877
+top2,wages,weighted by 2016 returns,region x year effects,2016,0,0
+top2,wages,weighted by 2016 returns,region x year effects,2017,-2.97443517656614,1.96357831205355
+top2,wages,weighted by 2016 returns,region x year effects,2018,3.05137516172967,4.43147618632346
+top2,wages,weighted by 2016 returns,region x year effects,2019,6.93857379367774,5.07128881759973
+top2,wages,weighted by 2016 returns,region x year effects,2020,7.26516784461847,6.16578834174003
+top2,wages,weighted by 2016 returns,region x year effects,2021,9.62239541410941,6.2459321090078
+top2,wages,weighted by 2016 returns,region x year effects,2022,9.26883655878942,5.26018930290265
+top2,wages,weighted by 2016 returns,controls,2012,-2.50137078097493,3.81700092473715
+top2,wages,weighted by 2016 returns,controls,2013,-8.06199635245136,4.02546654310709
+top2,wages,weighted by 2016 returns,controls,2014,-6.1536774893345,2.92968041778879
+top2,wages,weighted by 2016 returns,controls,2015,-6.41830515446016,1.49096593692342
+top2,wages,weighted by 2016 returns,controls,2016,0,0
+top2,wages,weighted by 2016 returns,controls,2017,-3.9281871241757,2.60293387690525
+top2,wages,weighted by 2016 returns,controls,2018,2.83139662565925,6.45253931835495
+top2,wages,weighted by 2016 returns,controls,2019,5.32568717345283,8.60637349086476
+top2,wages,weighted by 2016 returns,controls,2020,1.14435070970566,15.1666420798223
+top2,wages,weighted by 2016 returns,controls,2021,2.75368335670766,17.6137577182453
+top2,wages,weighted by 2016 returns,controls,2022,6.74475174833802,11.4261073836248
+top2,wages,weighted by 2016 returns,region x year effects + controls,2012,-4.89153821226086,3.31759930262042
+top2,wages,weighted by 2016 returns,region x year effects + controls,2013,-8.04403024794278,2.83681280017695
+top2,wages,weighted by 2016 returns,region x year effects + controls,2014,-4.71284965240045,1.98531926698151
+top2,wages,weighted by 2016 returns,region x year effects + controls,2015,-6.60799051356613,1.49766948082365
+top2,wages,weighted by 2016 returns,region x year effects + controls,2016,0,0
+top2,wages,weighted by 2016 returns,region x year effects + controls,2017,-3.29253291350677,1.91478767985529
+top2,wages,weighted by 2016 returns,region x year effects + controls,2018,3.35240096863118,4.10868643337599
+top2,wages,weighted by 2016 returns,region x year effects + controls,2019,6.66014622497128,5.34086852872365
+top2,wages,weighted by 2016 returns,region x year effects + controls,2020,4.70401703486011,6.09338818950618
+top2,wages,weighted by 2016 returns,region x year effects + controls,2021,6.60373285158532,6.42611321409974
+top2,wages,weighted by 2016 returns,region x year effects + controls,2022,7.14712562481837,5.36366205888977
+top2,wages,unweighted,baseline,2012,1.65805376124023,6.63347130676638
+top2,wages,unweighted,baseline,2013,0.597873152370021,6.13833407321922
+top2,wages,unweighted,baseline,2014,1.5565591418138,4.84859109389011
+top2,wages,unweighted,baseline,2015,-0.559143348340311,3.36466979105106
+top2,wages,unweighted,baseline,2016,0,0
+top2,wages,unweighted,baseline,2017,-1.87141423417577,2.90339291080607
+top2,wages,unweighted,baseline,2018,2.88733694633327,4.04520297961714
+top2,wages,unweighted,baseline,2019,5.50329576441122,5.0662833794663
+top2,wages,unweighted,baseline,2020,7.90031222128604,7.09501150576648
+top2,wages,unweighted,baseline,2021,12.5330598936917,8.71545922823083
+top2,wages,unweighted,baseline,2022,7.83414475630744,6.50596533807027
+top2,wages,unweighted,region x year effects,2012,1.93088815014502,6.46745330671063
+top2,wages,unweighted,region x year effects,2013,1.84198878068856,6.07819588122211
+top2,wages,unweighted,region x year effects,2014,3.05306946149426,4.94048703401427
+top2,wages,unweighted,region x year effects,2015,-0.509228497863659,3.34756628069546
+top2,wages,unweighted,region x year effects,2016,0,0
+top2,wages,unweighted,region x year effects,2017,-2.9931400148446,2.81894271182888
+top2,wages,unweighted,region x year effects,2018,0.654863117124299,3.53341934533213
+top2,wages,unweighted,region x year effects,2019,3.03998460529975,4.34270199588076
+top2,wages,unweighted,region x year effects,2020,3.73957595530424,5.88392118564249
+top2,wages,unweighted,region x year effects,2021,8.85000511402964,7.65923909106238
+top2,wages,unweighted,region x year effects,2022,4.26928730088174,6.54889136868548
+top2,wages,unweighted,controls,2012,-3.43836234830345,4.74903566634423
+top2,wages,unweighted,controls,2013,-2.04261208459222,4.69780680198613
+top2,wages,unweighted,controls,2014,0.952168617594726,3.62221244023129
+top2,wages,unweighted,controls,2015,-1.32821158469709,2.69508859515584
+top2,wages,unweighted,controls,2016,0,0
+top2,wages,unweighted,controls,2017,-3.80743871306518,2.93766777331433
+top2,wages,unweighted,controls,2018,2.47873874754389,4.22557261755651
+top2,wages,unweighted,controls,2019,4.10043018907419,5.23413980144175
+top2,wages,unweighted,controls,2020,3.95847094672201,8.34695671500675
+top2,wages,unweighted,controls,2021,10.0877958251988,9.09911020508453
+top2,wages,unweighted,controls,2022,7.73430688942243,7.16468284515634
+top2,wages,unweighted,region x year effects + controls,2012,-3.83766504264439,4.22468612122116
+top2,wages,unweighted,region x year effects + controls,2013,-1.19625910610853,4.53421043999008
+top2,wages,unweighted,region x year effects + controls,2014,1.97439241293194,3.28692156327775
+top2,wages,unweighted,region x year effects + controls,2015,-1.44243681515498,2.62673106159767
+top2,wages,unweighted,region x year effects + controls,2016,0,0
+top2,wages,unweighted,region x year effects + controls,2017,-4.18900081554368,2.88349710328436
+top2,wages,unweighted,region x year effects + controls,2018,0.683208331369436,3.71703191093797
+top2,wages,unweighted,region x year effects + controls,2019,2.08369987778712,4.4212551132351
+top2,wages,unweighted,region x year effects + controls,2020,-1.12640563553431,6.88887394358714
+top2,wages,unweighted,region x year effects + controls,2021,5.32511311907824,7.46351916510329
+top2,wages,unweighted,region x year effects + controls,2022,3.55896589803212,6.88647441575952
+top2,capgain,weighted by 2016 returns,baseline,2012,-7.08771362673208,11.1745718686123
+top2,capgain,weighted by 2016 returns,baseline,2013,-29.2828607558302,14.5293166170818
+top2,capgain,weighted by 2016 returns,baseline,2014,-20.1573456834067,10.7617633109552
+top2,capgain,weighted by 2016 returns,baseline,2015,-16.6278930829632,8.05124210911005
+top2,capgain,weighted by 2016 returns,baseline,2016,0,0
+top2,capgain,weighted by 2016 returns,baseline,2017,-1.50460874130801,6.3432817897188
+top2,capgain,weighted by 2016 returns,baseline,2018,11.5518905335961,8.29079494168774
+top2,capgain,weighted by 2016 returns,baseline,2019,19.8954221184197,8.5423876723143
+top2,capgain,weighted by 2016 returns,baseline,2020,16.5078464034519,7.99647647168003
+top2,capgain,weighted by 2016 returns,baseline,2021,21.2384064156032,9.89134574021697
+top2,capgain,weighted by 2016 returns,baseline,2022,32.832405683675,13.2183210388723
+top2,capgain,weighted by 2016 returns,region x year effects,2012,-7.118837539945,6.98853384257811
+top2,capgain,weighted by 2016 returns,region x year effects,2013,-21.5965803191793,10.378201945999
+top2,capgain,weighted by 2016 returns,region x year effects,2014,-21.2447873064991,8.33185921409265
+top2,capgain,weighted by 2016 returns,region x year effects,2015,-16.647921900155,6.15352030516382
+top2,capgain,weighted by 2016 returns,region x year effects,2016,0,0
+top2,capgain,weighted by 2016 returns,region x year effects,2017,-2.1966897596377,6.05482390042259
+top2,capgain,weighted by 2016 returns,region x year effects,2018,8.14092964388954,7.76601701051489
+top2,capgain,weighted by 2016 returns,region x year effects,2019,16.1197714525599,8.758545038242
+top2,capgain,weighted by 2016 returns,region x year effects,2020,15.9843905239447,8.72619284429456
+top2,capgain,weighted by 2016 returns,region x year effects,2021,14.684228815835,8.93564800702579
+top2,capgain,weighted by 2016 returns,region x year effects,2022,22.7622875464481,13.810797338432
+top2,capgain,weighted by 2016 returns,controls,2012,-11.8718424042405,8.06213293021262
+top2,capgain,weighted by 2016 returns,controls,2013,-34.2157236116268,15.1902256706839
+top2,capgain,weighted by 2016 returns,controls,2014,-21.7807536426368,10.0997063991174
+top2,capgain,weighted by 2016 returns,controls,2015,-17.3140876762398,7.77773042181925
+top2,capgain,weighted by 2016 returns,controls,2016,0,0
+top2,capgain,weighted by 2016 returns,controls,2017,-2.37192513458815,7.38389262964247
+top2,capgain,weighted by 2016 returns,controls,2018,11.9450679417341,8.97174985517665
+top2,capgain,weighted by 2016 returns,controls,2019,19.4632995442018,8.97044211939906
+top2,capgain,weighted by 2016 returns,controls,2020,7.2208017143858,7.25116057992642
+top2,capgain,weighted by 2016 returns,controls,2021,11.5555688850696,7.74925073294423
+top2,capgain,weighted by 2016 returns,controls,2022,27.5480918821679,11.6657909250969
+top2,capgain,weighted by 2016 returns,region x year effects + controls,2012,-11.9564659603338,6.01849921632476
+top2,capgain,weighted by 2016 returns,region x year effects + controls,2013,-25.9168026020181,11.7016193565783
+top2,capgain,weighted by 2016 returns,region x year effects + controls,2014,-22.3111801835265,8.31470290245506
+top2,capgain,weighted by 2016 returns,region x year effects + controls,2015,-17.8924873640506,5.15487817548879
+top2,capgain,weighted by 2016 returns,region x year effects + controls,2016,0,0
+top2,capgain,weighted by 2016 returns,region x year effects + controls,2017,-2.74499763557848,6.57294177584261
+top2,capgain,weighted by 2016 returns,region x year effects + controls,2018,8.76816815983163,8.45212752853561
+top2,capgain,weighted by 2016 returns,region x year effects + controls,2019,15.7319217039075,8.83823478857878
+top2,capgain,weighted by 2016 returns,region x year effects + controls,2020,11.1078619660316,8.38227521322296
+top2,capgain,weighted by 2016 returns,region x year effects + controls,2021,8.67374283763008,8.30313667339222
+top2,capgain,weighted by 2016 returns,region x year effects + controls,2022,18.9765635520606,12.7910832477292
+top2,capgain,unweighted,baseline,2012,13.7011462521502,13.9415537343663
+top2,capgain,unweighted,baseline,2013,2.09296362473992,15.9668095779304
+top2,capgain,unweighted,baseline,2014,-8.16328352364629,11.3193859791737
+top2,capgain,unweighted,baseline,2015,-11.1759127389442,9.11669303742969
+top2,capgain,unweighted,baseline,2016,0,0
+top2,capgain,unweighted,baseline,2017,-5.73146900618908,6.87564061741558
+top2,capgain,unweighted,baseline,2018,3.38721612476129,8.18744248202008
+top2,capgain,unweighted,baseline,2019,8.48394781568769,9.85014161715961
+top2,capgain,unweighted,baseline,2020,12.6568888786184,11.1586587363728
+top2,capgain,unweighted,baseline,2021,19.2875272446319,8.48344727134547
+top2,capgain,unweighted,baseline,2022,22.9649274927796,12.0609539887539
+top2,capgain,unweighted,region x year effects,2012,16.2389697709571,13.1723421043291
+top2,capgain,unweighted,region x year effects,2013,6.69727146416234,14.6088105538557
+top2,capgain,unweighted,region x year effects,2014,-2.87697953108531,10.4523939897843
+top2,capgain,unweighted,region x year effects,2015,-8.72532784497658,9.06443139734947
+top2,capgain,unweighted,region x year effects,2016,0,0
+top2,capgain,unweighted,region x year effects,2017,-4.53922956277228,6.49893234775664
+top2,capgain,unweighted,region x year effects,2018,3.96306040313336,8.56255888351896
+top2,capgain,unweighted,region x year effects,2019,8.59983404977863,11.4400960028939
+top2,capgain,unweighted,region x year effects,2020,11.0847469870781,13.0321858583164
+top2,capgain,unweighted,region x year effects,2021,17.1416064842468,9.48277625112569
+top2,capgain,unweighted,region x year effects,2022,18.2534719303088,13.9403245163704
+top2,capgain,unweighted,controls,2012,3.90031025385293,9.86223815814738
+top2,capgain,unweighted,controls,2013,-3.96133727412687,14.9131410929363
+top2,capgain,unweighted,controls,2014,-10.4058481768384,9.60108309737155
+top2,capgain,unweighted,controls,2015,-13.0316416983063,7.56466275573864
+top2,capgain,unweighted,controls,2016,0,0
+top2,capgain,unweighted,controls,2017,-8.89925447078657,7.46248174963902
+top2,capgain,unweighted,controls,2018,2.70800532577463,9.44022332217776
+top2,capgain,unweighted,controls,2019,6.23696749392009,9.24512486006586
+top2,capgain,unweighted,controls,2020,3.96222923983865,10.6927762572084
+top2,capgain,unweighted,controls,2021,12.5974936829178,7.33342172386712
+top2,capgain,unweighted,controls,2022,21.5932400371687,11.0848870171622
+top2,capgain,unweighted,region x year effects + controls,2012,5.39790159339397,9.38128949783494
+top2,capgain,unweighted,region x year effects + controls,2013,0.90737671814772,12.951577112607
+top2,capgain,unweighted,region x year effects + controls,2014,-4.99132608600192,8.53760500674111
+top2,capgain,unweighted,region x year effects + controls,2015,-10.5158083078478,7.48495612972108
+top2,capgain,unweighted,region x year effects + controls,2016,0,0
+top2,capgain,unweighted,region x year effects + controls,2017,-6.74533317413399,7.22352181298075
+top2,capgain,unweighted,region x year effects + controls,2018,4.02343164372192,9.89556995612765
+top2,capgain,unweighted,region x year effects + controls,2019,6.83644157220888,10.2884354077813
+top2,capgain,unweighted,region x year effects + controls,2020,1.84504045279236,11.9303149191219
+top2,capgain,unweighted,region x year effects + controls,2021,10.3370090593272,8.00926808728198
+top2,capgain,unweighted,region x year effects + controls,2022,16.8231846733419,13.2948089805019
+top2,partner,weighted by 2016 returns,baseline,2012,-1.10232353468857,7.74250123960114
+top2,partner,weighted by 2016 returns,baseline,2013,-3.0866336100863,5.09684198319815
+top2,partner,weighted by 2016 returns,baseline,2014,-4.00620652514867,5.40004815055915
+top2,partner,weighted by 2016 returns,baseline,2015,-4.79267241293184,3.23973125851835
+top2,partner,weighted by 2016 returns,baseline,2016,0,0
+top2,partner,weighted by 2016 returns,baseline,2017,-7.51891595319464,5.68887711632691
+top2,partner,weighted by 2016 returns,baseline,2018,2.23527638646286,4.05323673045916
+top2,partner,weighted by 2016 returns,baseline,2019,9.58133482682969,4.40892975227494
+top2,partner,weighted by 2016 returns,baseline,2020,20.1065981482126,7.34519453141486
+top2,partner,weighted by 2016 returns,baseline,2021,31.8770072634428,7.91633198762759
+top2,partner,weighted by 2016 returns,baseline,2022,32.306267379578,8.38183455102177
+top2,partner,weighted by 2016 returns,region x year effects,2012,-0.670356909569067,5.37177318802448
+top2,partner,weighted by 2016 returns,region x year effects,2013,-1.75278592028562,3.36209466139542
+top2,partner,weighted by 2016 returns,region x year effects,2014,-1.99213246544926,3.10559622459213
+top2,partner,weighted by 2016 returns,region x year effects,2015,-3.37416839310518,2.29182278754909
+top2,partner,weighted by 2016 returns,region x year effects,2016,0,0
+top2,partner,weighted by 2016 returns,region x year effects,2017,-5.73090219264274,3.69716703361733
+top2,partner,weighted by 2016 returns,region x year effects,2018,0.578527233489481,3.45398712663584
+top2,partner,weighted by 2016 returns,region x year effects,2019,7.93055223414993,5.03296221845833
+top2,partner,weighted by 2016 returns,region x year effects,2020,13.8331713960909,7.62736360907658
+top2,partner,weighted by 2016 returns,region x year effects,2021,27.0364873213798,8.2136616938867
+top2,partner,weighted by 2016 returns,region x year effects,2022,26.3450733175168,9.23322454642778
+top2,partner,weighted by 2016 returns,controls,2012,-5.92795529871199,5.65890914748475
+top2,partner,weighted by 2016 returns,controls,2013,-8.34965391155357,4.98243762035806
+top2,partner,weighted by 2016 returns,controls,2014,-5.47642381247366,4.50282409646128
+top2,partner,weighted by 2016 returns,controls,2015,-5.50080619294696,3.45081269185263
+top2,partner,weighted by 2016 returns,controls,2016,0,0
+top2,partner,weighted by 2016 returns,controls,2017,-8.51410598433669,6.07927312808597
+top2,partner,weighted by 2016 returns,controls,2018,2.73380120983013,4.17997653876329
+top2,partner,weighted by 2016 returns,controls,2019,8.99355622515954,4.35089911398752
+top2,partner,weighted by 2016 returns,controls,2020,10.128183876744,8.25961795750832
+top2,partner,weighted by 2016 returns,controls,2021,21.7683319661595,5.68990452820743
+top2,partner,weighted by 2016 returns,controls,2022,26.0179647403575,7.23034657721771
+top2,partner,weighted by 2016 returns,region x year effects + controls,2012,-4.86179235006421,5.35642776566421
+top2,partner,weighted by 2016 returns,region x year effects + controls,2013,-5.56061395726458,3.3059929080406
+top2,partner,weighted by 2016 returns,region x year effects + controls,2014,-2.59847459233249,2.68805570128858
+top2,partner,weighted by 2016 returns,region x year effects + controls,2015,-4.52661114401211,2.4579100268057
+top2,partner,weighted by 2016 returns,region x year effects + controls,2016,0,0
+top2,partner,weighted by 2016 returns,region x year effects + controls,2017,-6.34838058775755,3.37243950926589
+top2,partner,weighted by 2016 returns,region x year effects + controls,2018,1.06254887878179,3.70135797760602
+top2,partner,weighted by 2016 returns,region x year effects + controls,2019,7.30483396409889,5.52814661526162
+top2,partner,weighted by 2016 returns,region x year effects + controls,2020,9.28915005315689,8.36055057267597
+top2,partner,weighted by 2016 returns,region x year effects + controls,2021,21.924078488924,7.1601033554832
+top2,partner,weighted by 2016 returns,region x year effects + controls,2022,22.3454706970121,8.62519248840934
+top2,partner,unweighted,baseline,2012,9.87942372888313,13.1861526822223
+top2,partner,unweighted,baseline,2013,8.31124568494484,9.21701555689027
+top2,partner,unweighted,baseline,2014,9.75841811875009,9.73445930738759
+top2,partner,unweighted,baseline,2015,4.6782819669393,5.61626573587314
+top2,partner,unweighted,baseline,2016,0,0
+top2,partner,unweighted,baseline,2017,-7.41558502810073,4.332527073139
+top2,partner,unweighted,baseline,2018,1.56444862558291,6.65504330996849
+top2,partner,unweighted,baseline,2019,4.5614683779486,6.33261250025183
+top2,partner,unweighted,baseline,2020,13.5372644274204,7.67343812164926
+top2,partner,unweighted,baseline,2021,15.4973724076543,8.74550148985096
+top2,partner,unweighted,baseline,2022,20.5633998799381,8.38233935325939
+top2,partner,unweighted,region x year effects,2012,10.9126341963222,13.5389261656961
+top2,partner,unweighted,region x year effects,2013,9.8221757308584,9.72284118753159
+top2,partner,unweighted,region x year effects,2014,10.3023772732381,9.67152908928928
+top2,partner,unweighted,region x year effects,2015,4.74435544131661,5.57756530622403
+top2,partner,unweighted,region x year effects,2016,0,0
+top2,partner,unweighted,region x year effects,2017,-8.83577457952814,3.4255065430187
+top2,partner,unweighted,region x year effects,2018,-1.68085051796818,5.75914476312258
+top2,partner,unweighted,region x year effects,2019,0.767609944589765,5.60088902764044
+top2,partner,unweighted,region x year effects,2020,9.32379198285558,7.78956439109241
+top2,partner,unweighted,region x year effects,2021,12.4157500799828,8.3921897694079
+top2,partner,unweighted,region x year effects,2022,17.6604925613044,8.29782307894067
+top2,partner,unweighted,controls,2012,-0.0674283616885525,9.81053215241657
+top2,partner,unweighted,controls,2013,2.41854151130472,6.60852790409099
+top2,partner,unweighted,controls,2014,7.76101765612475,7.07181859045273
+top2,partner,unweighted,controls,2015,2.89205909315248,4.50664273622246
+top2,partner,unweighted,controls,2016,0,0
+top2,partner,unweighted,controls,2017,-10.7737765296475,3.96896300812079
+top2,partner,unweighted,controls,2018,0.847640138101808,5.63874464974999
+top2,partner,unweighted,controls,2019,2.16474947487548,6.2716321769531
+top2,partner,unweighted,controls,2020,5.00038472673395,10.0147693601001
+top2,partner,unweighted,controls,2021,9.22021673974513,7.48870541713492
+top2,partner,unweighted,controls,2022,19.4754891229961,8.09332272903129
+top2,partner,unweighted,region x year effects + controls,2012,0.381017631773557,9.69120240346052
+top2,partner,unweighted,region x year effects + controls,2013,4.63558782290054,7.14120420012986
+top2,partner,unweighted,region x year effects + controls,2014,8.72557332017257,6.90914475163858
+top2,partner,unweighted,region x year effects + controls,2015,3.2057531193117,4.50720882974053
+top2,partner,unweighted,region x year effects + controls,2016,0,0
+top2,partner,unweighted,region x year effects + controls,2017,-11.2051876415289,2.97159212458601
+top2,partner,unweighted,region x year effects + controls,2018,-1.66108546043738,4.84290940702253
+top2,partner,unweighted,region x year effects + controls,2019,-1.13047715131247,6.03582757894344
+top2,partner,unweighted,region x year effects + controls,2020,0.867344758867111,9.743940874149
+top2,partner,unweighted,region x year effects + controls,2021,6.79172575647781,7.46828251948628
+top2,partner,unweighted,region x year effects + controls,2022,16.7931551253294,8.27519446798403
+top2,business,weighted by 2016 returns,baseline,2012,-2.61980110049161,7.73302631217043
+top2,business,weighted by 2016 returns,baseline,2013,4.49842084409457,6.59553521590429
+top2,business,weighted by 2016 returns,baseline,2014,-7.30320454351789,7.03825212367896
+top2,business,weighted by 2016 returns,baseline,2015,0.572980782755106,5.32455572503112
+top2,business,weighted by 2016 returns,baseline,2016,0,0
+top2,business,weighted by 2016 returns,baseline,2017,-4.5336526461891,5.55719399668685
+top2,business,weighted by 2016 returns,baseline,2018,2.30658888714294,2.75793900762475
+top2,business,weighted by 2016 returns,baseline,2019,8.17181906709318,3.70441179486221
+top2,business,weighted by 2016 returns,baseline,2020,18.2683002381029,8.83478813737981
+top2,business,weighted by 2016 returns,baseline,2021,20.2159192010598,7.66404440424127
+top2,business,weighted by 2016 returns,baseline,2022,31.8487939452087,8.71528682490873
+top2,business,weighted by 2016 returns,region x year effects,2012,-5.68724973219413,6.59476203541715
+top2,business,weighted by 2016 returns,region x year effects,2013,4.81816562574027,7.11509715008798
+top2,business,weighted by 2016 returns,region x year effects,2014,-8.93293714382121,7.53431186014462
+top2,business,weighted by 2016 returns,region x year effects,2015,1.31295055056526,5.31690563715602
+top2,business,weighted by 2016 returns,region x year effects,2016,0,0
+top2,business,weighted by 2016 returns,region x year effects,2017,-2.65471738199965,4.32482309552514
+top2,business,weighted by 2016 returns,region x year effects,2018,3.81461930551826,2.97372572792683
+top2,business,weighted by 2016 returns,region x year effects,2019,8.14463707790589,3.81737849272256
+top2,business,weighted by 2016 returns,region x year effects,2020,16.5565753410838,6.10616224512178
+top2,business,weighted by 2016 returns,region x year effects,2021,20.6174269311485,6.67439541505342
+top2,business,weighted by 2016 returns,region x year effects,2022,28.4789851092883,9.3060960082658
+top2,business,weighted by 2016 returns,controls,2012,-5.19431774786935,6.77186713089072
+top2,business,weighted by 2016 returns,controls,2013,1.20069420642906,6.90033691568482
+top2,business,weighted by 2016 returns,controls,2014,-7.804194853396,6.45530746384765
+top2,business,weighted by 2016 returns,controls,2015,0.165123948380998,5.20519663962499
+top2,business,weighted by 2016 returns,controls,2016,0,0
+top2,business,weighted by 2016 returns,controls,2017,-5.27128242479753,5.88421885099884
+top2,business,weighted by 2016 returns,controls,2018,2.74471864065604,2.85234247587103
+top2,business,weighted by 2016 returns,controls,2019,7.59823487148288,3.67506587117973
+top2,business,weighted by 2016 returns,controls,2020,11.905160441873,8.7808531241925
+top2,business,weighted by 2016 returns,controls,2021,14.243912228096,6.11494875178712
+top2,business,weighted by 2016 returns,controls,2022,26.8595218563951,7.87536916685172
+top2,business,weighted by 2016 returns,region x year effects + controls,2012,-8.9368710264127,6.98484128660242
+top2,business,weighted by 2016 returns,region x year effects + controls,2013,1.82859013498957,7.7185390757092
+top2,business,weighted by 2016 returns,region x year effects + controls,2014,-9.22431058893391,7.65840604957703
+top2,business,weighted by 2016 returns,region x year effects + controls,2015,0.387407863448573,5.54839086135989
+top2,business,weighted by 2016 returns,region x year effects + controls,2016,0,0
+top2,business,weighted by 2016 returns,region x year effects + controls,2017,-3.20617860655124,4.08676973100242
+top2,business,weighted by 2016 returns,region x year effects + controls,2018,4.16538787691523,3.50816980626493
+top2,business,weighted by 2016 returns,region x year effects + controls,2019,7.50766619098573,4.03192182725437
+top2,business,weighted by 2016 returns,region x year effects + controls,2020,12.8681001133543,6.07521879596948
+top2,business,weighted by 2016 returns,region x year effects + controls,2021,16.6929052169839,5.43514652817804
+top2,business,weighted by 2016 returns,region x year effects + controls,2022,25.003003155191,8.63486712132134
+top2,business,unweighted,baseline,2012,12.3970582122974,11.938587130958
+top2,business,unweighted,baseline,2013,31.4072618522736,23.1123961982231
+top2,business,unweighted,baseline,2014,-1.25679733021909,11.1588315905653
+top2,business,unweighted,baseline,2015,15.5693752796837,9.94622788574247
+top2,business,unweighted,baseline,2016,0,0
+top2,business,unweighted,baseline,2017,4.45318710658889,7.86053436563618
+top2,business,unweighted,baseline,2018,10.7376474781038,7.61229221756999
+top2,business,unweighted,baseline,2019,10.3324638694656,8.17358507621724
+top2,business,unweighted,baseline,2020,7.88473366017673,10.9399298410697
+top2,business,unweighted,baseline,2021,10.6905960963178,11.6346164399973
+top2,business,unweighted,baseline,2022,25.2326530398454,11.4192497997216
+top2,business,unweighted,region x year effects,2012,13.4971226011669,11.8783044307047
+top2,business,unweighted,region x year effects,2013,35.584198041005,23.9953456971519
+top2,business,unweighted,region x year effects,2014,0.468996164651735,10.5485624690831
+top2,business,unweighted,region x year effects,2015,14.6154691225913,10.0545754819617
+top2,business,unweighted,region x year effects,2016,0,0
+top2,business,unweighted,region x year effects,2017,4.01579733222828,7.2582199652821
+top2,business,unweighted,region x year effects,2018,10.9206198059938,7.94750265019989
+top2,business,unweighted,region x year effects,2019,11.5772409892516,9.42679282754018
+top2,business,unweighted,region x year effects,2020,8.02018271243478,11.4069918602229
+top2,business,unweighted,region x year effects,2021,10.0992029863877,12.710271582325
+top2,business,unweighted,region x year effects,2022,25.0886966148655,12.0092243388971
+top2,business,unweighted,controls,2012,4.17419259019223,9.03290664030425
+top2,business,unweighted,controls,2013,27.5503146645299,24.4970177197243
+top2,business,unweighted,controls,2014,-1.80016891405649,12.543582921308
+top2,business,unweighted,controls,2015,14.3382988009346,8.88101367656976
+top2,business,unweighted,controls,2016,0,0
+top2,business,unweighted,controls,2017,0.934135763336318,7.71624810158964
+top2,business,unweighted,controls,2018,9.93247053289168,9.14385591529084
+top2,business,unweighted,controls,2019,7.78485924454882,7.25983436390468
+top2,business,unweighted,controls,2020,1.96067059944389,11.0398230153881
+top2,business,unweighted,controls,2021,7.6613991426587,10.1017168312299
+top2,business,unweighted,controls,2022,25.4309832983241,8.69029354537527
+top2,business,unweighted,region x year effects + controls,2012,4.27186490600708,9.48506339094733
+top2,business,unweighted,region x year effects + controls,2013,31.8003820528942,25.53727154063
+top2,business,unweighted,region x year effects + controls,2014,-0.189928073116427,12.5708516209345
+top2,business,unweighted,region x year effects + controls,2015,13.3986165489918,9.08638921286247
+top2,business,unweighted,region x year effects + controls,2016,0,0
+top2,business,unweighted,region x year effects + controls,2017,1.34651721872345,7.47014826686668
+top2,business,unweighted,region x year effects + controls,2018,10.7157224760418,9.6909599320321
+top2,business,unweighted,region x year effects + controls,2019,9.48853483882225,8.29562533257578
+top2,business,unweighted,region x year effects + controls,2020,1.4560371303111,11.1001479531829
+top2,business,unweighted,region x year effects + controls,2021,7.09943209720411,11.0668844887981
+top2,business,unweighted,region x year effects + controls,2022,24.942495846343,9.15575379356808
+top2,dividends,weighted by 2016 returns,baseline,2012,23.7290409487061,12.5852900333691
+top2,dividends,weighted by 2016 returns,baseline,2013,-8.19157258843276,10.298511523165
+top2,dividends,weighted by 2016 returns,baseline,2014,2.73426573556876,6.15872562673853
+top2,dividends,weighted by 2016 returns,baseline,2015,-1.99616948248202,2.50638579219341
+top2,dividends,weighted by 2016 returns,baseline,2016,0,0
+top2,dividends,weighted by 2016 returns,baseline,2017,-2.94641966703755,4.24003909005098
+top2,dividends,weighted by 2016 returns,baseline,2018,3.08801131160863,5.71946084794165
+top2,dividends,weighted by 2016 returns,baseline,2019,15.7292360351481,5.77698750926913
+top2,dividends,weighted by 2016 returns,baseline,2020,23.3627142892096,8.03264479940062
+top2,dividends,weighted by 2016 returns,baseline,2021,25.6496796279537,10.2615711990562
+top2,dividends,weighted by 2016 returns,baseline,2022,21.52267147669,6.96813125033331
+top2,dividends,weighted by 2016 returns,region x year effects,2012,16.3694467487243,11.9162908722575
+top2,dividends,weighted by 2016 returns,region x year effects,2013,-8.85766150396048,5.8861523406589
+top2,dividends,weighted by 2016 returns,region x year effects,2014,-0.949307605586588,3.40588115465865
+top2,dividends,weighted by 2016 returns,region x year effects,2015,-3.20187673580922,2.76372039075305
+top2,dividends,weighted by 2016 returns,region x year effects,2016,0,0
+top2,dividends,weighted by 2016 returns,region x year effects,2017,-4.58641082177774,3.47632376117248
+top2,dividends,weighted by 2016 returns,region x year effects,2018,-1.76951200444009,5.02797415755519
+top2,dividends,weighted by 2016 returns,region x year effects,2019,13.6705192035337,5.99041673660626
+top2,dividends,weighted by 2016 returns,region x year effects,2020,18.6403248178023,6.77761236810001
+top2,dividends,weighted by 2016 returns,region x year effects,2021,18.8429260524383,9.25128533774338
+top2,dividends,weighted by 2016 returns,region x year effects,2022,17.8944852910333,7.83140199743219
+top2,dividends,weighted by 2016 returns,controls,2012,20.6570692220408,11.8465788803761
+top2,dividends,weighted by 2016 returns,controls,2013,-10.947660481226,10.4083546085436
+top2,dividends,weighted by 2016 returns,controls,2014,1.45237919663652,5.57650624133633
+top2,dividends,weighted by 2016 returns,controls,2015,-2.41390093215727,2.58461453810168
+top2,dividends,weighted by 2016 returns,controls,2016,0,0
+top2,dividends,weighted by 2016 returns,controls,2017,-3.33104692755126,4.14687421084966
+top2,dividends,weighted by 2016 returns,controls,2018,3.19454566378143,5.70358895195415
+top2,dividends,weighted by 2016 returns,controls,2019,15.6692321092049,5.84617549620555
+top2,dividends,weighted by 2016 returns,controls,2020,18.2737640605207,6.84091655165924
+top2,dividends,weighted by 2016 returns,controls,2021,19.921535013598,9.48606284812749
+top2,dividends,weighted by 2016 returns,controls,2022,19.5011984479327,6.46140380526995
+top2,dividends,weighted by 2016 returns,region x year effects + controls,2012,14.4396002829459,12.0859729325973
+top2,dividends,weighted by 2016 returns,region x year effects + controls,2013,-10.5253303733537,6.77304936118282
+top2,dividends,weighted by 2016 returns,region x year effects + controls,2014,-1.64855716579819,3.43077924662163
+top2,dividends,weighted by 2016 returns,region x year effects + controls,2015,-3.63445599771028,2.91555232089543
+top2,dividends,weighted by 2016 returns,region x year effects + controls,2016,0,0
+top2,dividends,weighted by 2016 returns,region x year effects + controls,2017,-4.68235682528253,3.47017041151026
+top2,dividends,weighted by 2016 returns,region x year effects + controls,2018,-1.46804865829407,5.09798281800965
+top2,dividends,weighted by 2016 returns,region x year effects + controls,2019,13.7655553420953,6.17904236055049
+top2,dividends,weighted by 2016 returns,region x year effects + controls,2020,16.9699001450782,5.5182098443811
+top2,dividends,weighted by 2016 returns,region x year effects + controls,2021,16.3631014333127,9.23826891858466
+top2,dividends,weighted by 2016 returns,region x year effects + controls,2022,17.0046752242255,7.52381522971753
+top2,dividends,unweighted,baseline,2012,24.0980276859267,9.79532840010062
+top2,dividends,unweighted,baseline,2013,-7.09383125303139,9.53845987175144
+top2,dividends,unweighted,baseline,2014,-3.42191751828641,6.06664861009508
+top2,dividends,unweighted,baseline,2015,-1.98228904029541,4.40621646757642
+top2,dividends,unweighted,baseline,2016,0,0
+top2,dividends,unweighted,baseline,2017,3.25253021014442,4.68629577622722
+top2,dividends,unweighted,baseline,2018,2.990722659266,5.52571910678272
+top2,dividends,unweighted,baseline,2019,11.3096004626437,4.97821380669683
+top2,dividends,unweighted,baseline,2020,9.9234160445602,13.5614407960939
+top2,dividends,unweighted,baseline,2021,12.3233099746741,9.35679528742422
+top2,dividends,unweighted,baseline,2022,14.099223039621,14.148621326921
+top2,dividends,unweighted,region x year effects,2012,23.1352265608531,8.69285958654387
+top2,dividends,unweighted,region x year effects,2013,-4.74771884077525,9.7483776868327
+top2,dividends,unweighted,region x year effects,2014,-2.70420836481321,5.95259004982751
+top2,dividends,unweighted,region x year effects,2015,-2.09340658069258,5.14428070918839
+top2,dividends,unweighted,region x year effects,2016,0,0
+top2,dividends,unweighted,region x year effects,2017,3.32047843787929,5.71853615450673
+top2,dividends,unweighted,region x year effects,2018,2.99757691058736,5.22824588667012
+top2,dividends,unweighted,region x year effects,2019,11.0582809509922,5.94122160574428
+top2,dividends,unweighted,region x year effects,2020,3.10358149212433,15.6081157178105
+top2,dividends,unweighted,region x year effects,2021,10.9478140436714,9.03628637426486
+top2,dividends,unweighted,region x year effects,2022,9.38074643693823,17.1147712794064
+top2,dividends,unweighted,controls,2012,22.8375360668368,9.94402931894454
+top2,dividends,unweighted,controls,2013,-7.54298713907838,9.78602887410439
+top2,dividends,unweighted,controls,2014,-3.34580157237761,6.13920448784873
+top2,dividends,unweighted,controls,2015,-2.09382383961261,4.20707714639804
+top2,dividends,unweighted,controls,2016,0,0
+top2,dividends,unweighted,controls,2017,2.6577177512332,4.57458408676851
+top2,dividends,unweighted,controls,2018,2.86741137285072,5.42372778241521
+top2,dividends,unweighted,controls,2019,10.8684778914499,4.7472307285192
+top2,dividends,unweighted,controls,2020,9.18116246971007,10.99942422548
+top2,dividends,unweighted,controls,2021,12.1336042399443,9.80003998156488
+top2,dividends,unweighted,controls,2022,14.3208919411335,12.9408063647596
+top2,dividends,unweighted,region x year effects + controls,2012,21.9088299484507,8.70683313683381
+top2,dividends,unweighted,region x year effects + controls,2013,-5.1184084259144,9.6981409406947
+top2,dividends,unweighted,region x year effects + controls,2014,-2.63369109003432,5.91798618983316
+top2,dividends,unweighted,region x year effects + controls,2015,-2.16565229821521,4.94656694813753
+top2,dividends,unweighted,region x year effects + controls,2016,0,0
+top2,dividends,unweighted,region x year effects + controls,2017,2.92405308119493,5.59730555085098
+top2,dividends,unweighted,region x year effects + controls,2018,2.97917085276356,5.09513221713
+top2,dividends,unweighted,region x year effects + controls,2019,10.7387102825795,5.69589897017433
+top2,dividends,unweighted,region x year effects + controls,2020,2.39551317494604,13.7226043452815
+top2,dividends,unweighted,region x year effects + controls,2021,10.8181919106192,9.38331083941785
+top2,dividends,unweighted,region x year effects + controls,2022,9.55781028704627,16.303815107026
+top2,interest,weighted by 2016 returns,baseline,2012,-1.88690079297817,6.75894303061215
+top2,interest,weighted by 2016 returns,baseline,2013,-7.77477509457468,10.9940219275464
+top2,interest,weighted by 2016 returns,baseline,2014,-2.92992940477342,4.75236323797249
+top2,interest,weighted by 2016 returns,baseline,2015,2.00233824964774,4.2047332847101
+top2,interest,weighted by 2016 returns,baseline,2016,0,0
+top2,interest,weighted by 2016 returns,baseline,2017,-5.48175350844547,4.8783770933855
+top2,interest,weighted by 2016 returns,baseline,2018,5.20531831381864,8.70203545882151
+top2,interest,weighted by 2016 returns,baseline,2019,14.7476920503647,5.431034156637
+top2,interest,weighted by 2016 returns,baseline,2020,24.6880218825079,12.7610338881482
+top2,interest,weighted by 2016 returns,baseline,2021,17.967373367992,12.3177925338473
+top2,interest,weighted by 2016 returns,baseline,2022,25.1533575483736,9.53782755701834
+top2,interest,weighted by 2016 returns,region x year effects,2012,-3.24104686953547,7.54181554273734
+top2,interest,weighted by 2016 returns,region x year effects,2013,-5.36571030495011,8.16039846182666
+top2,interest,weighted by 2016 returns,region x year effects,2014,-7.75921579695521,4.32279997417749
+top2,interest,weighted by 2016 returns,region x year effects,2015,-1.85444049175899,4.50960476057969
+top2,interest,weighted by 2016 returns,region x year effects,2016,0,0
+top2,interest,weighted by 2016 returns,region x year effects,2017,-8.59701444481697,4.73305600982182
+top2,interest,weighted by 2016 returns,region x year effects,2018,5.02130742626298,9.88174439926563
+top2,interest,weighted by 2016 returns,region x year effects,2019,8.41179131204605,4.25771256554233
+top2,interest,weighted by 2016 returns,region x year effects,2020,23.7167528733995,14.8445711311186
+top2,interest,weighted by 2016 returns,region x year effects,2021,15.2901671655792,12.716729949452
+top2,interest,weighted by 2016 returns,region x year effects,2022,15.021973486987,8.62237029529119
+top2,interest,weighted by 2016 returns,controls,2012,-6.31518466127263,6.18719930448179
+top2,interest,weighted by 2016 returns,controls,2013,-11.4379824686018,11.2969750403699
+top2,interest,weighted by 2016 returns,controls,2014,-4.95807496734656,4.76586421292575
+top2,interest,weighted by 2016 returns,controls,2015,1.41740375813386,4.43406054679048
+top2,interest,weighted by 2016 returns,controls,2016,0,0
+top2,interest,weighted by 2016 returns,controls,2017,-5.90648342134654,5.08532652288358
+top2,interest,weighted by 2016 returns,controls,2018,5.24901984138817,8.64727768556131
+top2,interest,weighted by 2016 returns,controls,2019,14.8249240525534,5.45324016501273
+top2,interest,weighted by 2016 returns,controls,2020,18.0105739097293,11.5316369677355
+top2,interest,weighted by 2016 returns,controls,2021,10.0786234338301,11.1158089402542
+top2,interest,weighted by 2016 returns,controls,2022,23.2720874997784,9.59107188566887
+top2,interest,weighted by 2016 returns,region x year effects + controls,2012,-7.74509899522749,7.88449669508401
+top2,interest,weighted by 2016 returns,region x year effects + controls,2013,-9.11514182398619,9.58841875526812
+top2,interest,weighted by 2016 returns,region x year effects + controls,2014,-10.0919759799426,4.79545133411052
+top2,interest,weighted by 2016 returns,region x year effects + controls,2015,-2.70048589094798,4.69321102214753
+top2,interest,weighted by 2016 returns,region x year effects + controls,2016,0,0
+top2,interest,weighted by 2016 returns,region x year effects + controls,2017,-8.50671532395209,4.81981040675681
+top2,interest,weighted by 2016 returns,region x year effects + controls,2018,5.85602639410903,9.72700503297982
+top2,interest,weighted by 2016 returns,region x year effects + controls,2019,9.27275685225059,4.49155089255743
+top2,interest,weighted by 2016 returns,region x year effects + controls,2020,20.5217662944447,14.3323120718692
+top2,interest,weighted by 2016 returns,region x year effects + controls,2021,9.29242994244122,12.4624473563513
+top2,interest,weighted by 2016 returns,region x year effects + controls,2022,14.5329451204395,9.13078470485067
+top2,interest,unweighted,baseline,2012,5.59114722455616,11.8751063962868
+top2,interest,unweighted,baseline,2013,7.20328706548821,11.1452588196554
+top2,interest,unweighted,baseline,2014,-0.314232631270132,5.90569485354228
+top2,interest,unweighted,baseline,2015,5.22230250659191,5.23494572457841
+top2,interest,unweighted,baseline,2016,0,0
+top2,interest,unweighted,baseline,2017,3.62392321011343,4.54858641379434
+top2,interest,unweighted,baseline,2018,-3.61552716967917,7.21753856603896
+top2,interest,unweighted,baseline,2019,12.5633203809231,9.0758323399695
+top2,interest,unweighted,baseline,2020,16.1468914740134,7.89372902677766
+top2,interest,unweighted,baseline,2021,10.9864901684198,10.6033116064922
+top2,interest,unweighted,baseline,2022,18.066936559789,9.20954076443119
+top2,interest,unweighted,region x year effects,2012,9.84484047449274,14.9966122397402
+top2,interest,unweighted,region x year effects,2013,11.9273403648853,12.7993796781949
+top2,interest,unweighted,region x year effects,2014,0.21854030504956,6.44630441456381
+top2,interest,unweighted,region x year effects,2015,4.19277847532746,5.68983045813811
+top2,interest,unweighted,region x year effects,2016,0,0
+top2,interest,unweighted,region x year effects,2017,2.36895307374456,5.31214126187676
+top2,interest,unweighted,region x year effects,2018,-1.78623948232175,7.28648683417043
+top2,interest,unweighted,region x year effects,2019,10.7158888174398,9.40587185098364
+top2,interest,unweighted,region x year effects,2020,14.440643107355,8.34943405249154
+top2,interest,unweighted,region x year effects,2021,9.13348766962972,10.3287121353229
+top2,interest,unweighted,region x year effects,2022,16.253970990312,9.3699058903787
+top2,interest,unweighted,controls,2012,2.43651640226487,12.3015137849915
+top2,interest,unweighted,controls,2013,4.89720086405514,11.3580554836655
+top2,interest,unweighted,controls,2014,-1.43142798388969,5.9777970645485
+top2,interest,unweighted,controls,2015,4.48710534504417,5.28877374303125
+top2,interest,unweighted,controls,2016,0,0
+top2,interest,unweighted,controls,2017,2.80755220470155,4.53097644361614
+top2,interest,unweighted,controls,2018,-3.79514767680077,7.23526668351663
+top2,interest,unweighted,controls,2019,12.0050843598975,8.44196534634928
+top2,interest,unweighted,controls,2020,12.9405306642953,7.53650847420528
+top2,interest,unweighted,controls,2021,8.10569992408222,10.3945365409713
+top2,interest,unweighted,controls,2022,17.1936665141612,8.94012340962501
+top2,interest,unweighted,region x year effects + controls,2012,6.40332248594569,15.4530746316189
+top2,interest,unweighted,region x year effects + controls,2013,9.41746451000404,12.8034446897658
+top2,interest,unweighted,region x year effects + controls,2014,-1.18457707715311,6.42932418161256
+top2,interest,unweighted,region x year effects + controls,2015,3.31644594350927,5.70060684160606
+top2,interest,unweighted,region x year effects + controls,2016,0,0
+top2,interest,unweighted,region x year effects + controls,2017,2.01569158983958,5.35993351902855
+top2,interest,unweighted,region x year effects + controls,2018,-1.70743587565135,7.11031234553268
+top2,interest,unweighted,region x year effects + controls,2019,10.4398948906217,8.83705520617909
+top2,interest,unweighted,region x year effects + controls,2020,10.7106442306864,7.97304904638021
+top2,interest,unweighted,region x year effects + controls,2021,5.46050640359009,10.0052492327966
+top2,interest,unweighted,region x year effects + controls,2022,14.9990908862284,9.23319016278461
+top2,retire,weighted by 2016 returns,baseline,2012,15.2129768949687,7.12563289143916
+top2,retire,weighted by 2016 returns,baseline,2013,-1.70186319313899,3.98464176041317
+top2,retire,weighted by 2016 returns,baseline,2014,1.37961613224123,4.16933405641632
+top2,retire,weighted by 2016 returns,baseline,2015,-3.42382381659263,2.66831258076495
+top2,retire,weighted by 2016 returns,baseline,2016,0,0
+top2,retire,weighted by 2016 returns,baseline,2017,-1.11303379669539,2.49833697545168
+top2,retire,weighted by 2016 returns,baseline,2018,10.327196583312,3.50680463101401
+top2,retire,weighted by 2016 returns,baseline,2019,13.5624122193518,3.41676890774528
+top2,retire,weighted by 2016 returns,baseline,2020,36.8647234727342,9.86785116951769
+top2,retire,weighted by 2016 returns,baseline,2021,27.5857870134398,8.56214753263254
+top2,retire,weighted by 2016 returns,baseline,2022,24.5430586380113,7.24028917345404
+top2,retire,weighted by 2016 returns,region x year effects,2012,18.7088500560906,4.68543878013348
+top2,retire,weighted by 2016 returns,region x year effects,2013,-2.37686929170655,3.06537527564643
+top2,retire,weighted by 2016 returns,region x year effects,2014,0.149084919763053,3.53413739926217
+top2,retire,weighted by 2016 returns,region x year effects,2015,-5.08053972200494,2.75344401733464
+top2,retire,weighted by 2016 returns,region x year effects,2016,0,0
+top2,retire,weighted by 2016 returns,region x year effects,2017,-2.35095207327277,2.82046172251084
+top2,retire,weighted by 2016 returns,region x year effects,2018,8.57620277652231,3.02926540249612
+top2,retire,weighted by 2016 returns,region x year effects,2019,11.5557086906699,3.45962026454065
+top2,retire,weighted by 2016 returns,region x year effects,2020,33.5409944093202,7.43970446894215
+top2,retire,weighted by 2016 returns,region x year effects,2021,25.047911979402,6.26304404970062
+top2,retire,weighted by 2016 returns,region x year effects,2022,22.3167957737562,5.80117029091902
+top2,retire,weighted by 2016 returns,controls,2012,13.0715883081118,6.11495799382909
+top2,retire,weighted by 2016 returns,controls,2013,-3.72676179497983,3.84426990328025
+top2,retire,weighted by 2016 returns,controls,2014,0.546413523334602,3.58160401171434
+top2,retire,weighted by 2016 returns,controls,2015,-3.72078229889029,2.52643850491189
+top2,retire,weighted by 2016 returns,controls,2016,0,0
+top2,retire,weighted by 2016 returns,controls,2017,-1.42457887848428,2.32244893838302
+top2,retire,weighted by 2016 returns,controls,2018,10.4382457117124,3.33929221489855
+top2,retire,weighted by 2016 returns,controls,2019,13.4657647259645,3.38137277421518
+top2,retire,weighted by 2016 returns,controls,2020,33.0969266822986,9.10260418471966
+top2,retire,weighted by 2016 returns,controls,2021,23.4694894117019,8.05837476694163
+top2,retire,weighted by 2016 returns,controls,2022,22.788167940818,7.29081471768952
+top2,retire,weighted by 2016 returns,region x year effects + controls,2012,17.2765878359359,4.85358574378874
+top2,retire,weighted by 2016 returns,region x year effects + controls,2013,-3.61851067423176,2.96357825119022
+top2,retire,weighted by 2016 returns,region x year effects + controls,2014,-0.350439566521416,3.41429132486908
+top2,retire,weighted by 2016 returns,region x year effects + controls,2015,-5.40611966658316,2.5885656179206
+top2,retire,weighted by 2016 returns,region x year effects + controls,2016,0,0
+top2,retire,weighted by 2016 returns,region x year effects + controls,2017,-2.43087340868856,2.8255376614696
+top2,retire,weighted by 2016 returns,region x year effects + controls,2018,8.79630148210379,3.0805613554462
+top2,retire,weighted by 2016 returns,region x year effects + controls,2019,11.6085167644015,3.61547852624415
+top2,retire,weighted by 2016 returns,region x year effects + controls,2020,32.2817543420259,6.87102336064507
+top2,retire,weighted by 2016 returns,region x year effects + controls,2021,23.2133019486017,5.96040195874353
+top2,retire,weighted by 2016 returns,region x year effects + controls,2022,21.6123833496798,5.75175380030778
+top2,retire,unweighted,baseline,2012,19.093160930742,8.7349035345605
+top2,retire,unweighted,baseline,2013,3.75498499050846,5.85398100528024
+top2,retire,unweighted,baseline,2014,3.9277045037939,6.27874394825287
+top2,retire,unweighted,baseline,2015,-2.55230793976898,4.01052349520377
+top2,retire,unweighted,baseline,2016,0,0
+top2,retire,unweighted,baseline,2017,-2.83378108813999,3.69860889779819
+top2,retire,unweighted,baseline,2018,6.27824059200126,4.65898030341973
+top2,retire,unweighted,baseline,2019,10.8706798037753,6.2295314151506
+top2,retire,unweighted,baseline,2020,34.3024003570183,10.153974270148
+top2,retire,unweighted,baseline,2021,20.4008213961482,7.81312932757728
+top2,retire,unweighted,baseline,2022,19.9837710103956,7.45618255726289
+top2,retire,unweighted,region x year effects,2012,21.9930574199173,7.80141738653776
+top2,retire,unweighted,region x year effects,2013,6.11674299270822,5.34547099684483
+top2,retire,unweighted,region x year effects,2014,7.45128747789503,5.44536376989001
+top2,retire,unweighted,region x year effects,2015,-1.62568580453867,3.73349614668654
+top2,retire,unweighted,region x year effects,2016,0,0
+top2,retire,unweighted,region x year effects,2017,-3.21428767463935,3.618748912837
+top2,retire,unweighted,region x year effects,2018,5.11419858696838,4.35180320701687
+top2,retire,unweighted,region x year effects,2019,9.03737842321189,6.54248911055309
+top2,retire,unweighted,region x year effects,2020,31.0772119796652,10.2270653521689
+top2,retire,unweighted,region x year effects,2021,17.0103014577422,8.20239033436107
+top2,retire,unweighted,region x year effects,2022,17.8051677379274,7.89643828956823
+top2,retire,unweighted,controls,2012,17.0763303940996,8.81254368060617
+top2,retire,unweighted,controls,2013,2.83225463166271,5.58688243805296
+top2,retire,unweighted,controls,2014,3.82372465197271,5.83919351289806
+top2,retire,unweighted,controls,2015,-2.8095044573144,3.78444652864499
+top2,retire,unweighted,controls,2016,0,0
+top2,retire,unweighted,controls,2017,-3.6694375901973,3.79510549132818
+top2,retire,unweighted,controls,2018,6.10320797351589,4.51190568154537
+top2,retire,unweighted,controls,2019,10.2590919383842,5.89670513674585
+top2,retire,unweighted,controls,2020,32.8819165310129,9.21222515507399
+top2,retire,unweighted,controls,2021,19.681896075865,7.09937106190389
+top2,retire,unweighted,controls,2022,20.0919029915857,7.0278257424674
+top2,retire,unweighted,region x year effects + controls,2012,20.0592391904784,8.03123421494715
+top2,retire,unweighted,region x year effects + controls,2013,5.05324290255734,4.94447677274204
+top2,retire,unweighted,region x year effects + controls,2014,7.04068336084195,4.98569938210225
+top2,retire,unweighted,region x year effects + controls,2015,-1.95914303191346,3.42349262844328
+top2,retire,unweighted,region x year effects + controls,2016,0,0
+top2,retire,unweighted,region x year effects + controls,2017,-3.59194862105271,3.70914320782724
+top2,retire,unweighted,region x year effects + controls,2018,5.1276930920681,4.35322283918414
+top2,retire,unweighted,region x year effects + controls,2019,8.73579622560729,6.45423838447421
+top2,retire,unweighted,region x year effects + controls,2020,29.3926267028143,9.62384523399104
+top2,retire,unweighted,region x year effects + controls,2021,15.7273658501958,7.84765429764639
+top2,retire,unweighted,region x year effects + controls,2022,17.5134357380475,7.71247499714991
+top2,socsec,weighted by 2016 returns,baseline,2012,4.087467571338,6.85977765952806
+top2,socsec,weighted by 2016 returns,baseline,2013,-2.77758008903393,4.44840240237654
+top2,socsec,weighted by 2016 returns,baseline,2014,0.581262160923437,3.66369668804475
+top2,socsec,weighted by 2016 returns,baseline,2015,-2.19835901943915,1.36828958637803
+top2,socsec,weighted by 2016 returns,baseline,2016,0,0
+top2,socsec,weighted by 2016 returns,baseline,2017,2.56258901081131,1.06504642006162
+top2,socsec,weighted by 2016 returns,baseline,2018,6.19638918431991,1.75042142207023
+top2,socsec,weighted by 2016 returns,baseline,2019,9.43585955443861,2.02166379825427
+top2,socsec,weighted by 2016 returns,baseline,2020,18.1981745909363,4.856700933151
+top2,socsec,weighted by 2016 returns,baseline,2021,21.3735052950653,5.14441749461563
+top2,socsec,weighted by 2016 returns,baseline,2022,20.6889683014242,5.3115421937977
+top2,socsec,weighted by 2016 returns,region x year effects,2012,3.20354069768499,3.50065940420648
+top2,socsec,weighted by 2016 returns,region x year effects,2013,-2.38852434135534,2.32504478563654
+top2,socsec,weighted by 2016 returns,region x year effects,2014,0.793756870327402,2.16299983124832
+top2,socsec,weighted by 2016 returns,region x year effects,2015,-2.35888180241457,1.42360587343311
+top2,socsec,weighted by 2016 returns,region x year effects,2016,0,0
+top2,socsec,weighted by 2016 returns,region x year effects,2017,2.39148446349647,1.05165651494458
+top2,socsec,weighted by 2016 returns,region x year effects,2018,6.23621431746568,1.61872522424609
+top2,socsec,weighted by 2016 returns,region x year effects,2019,9.92060378824959,2.22279618545738
+top2,socsec,weighted by 2016 returns,region x year effects,2020,17.1186411554178,3.88641600210108
+top2,socsec,weighted by 2016 returns,region x year effects,2021,20.5305544598015,5.05492284097852
+top2,socsec,weighted by 2016 returns,region x year effects,2022,18.0692520349452,5.09972734959249
+top2,socsec,weighted by 2016 returns,controls,2012,1.34685186566107,5.16849135661498
+top2,socsec,weighted by 2016 returns,controls,2013,-5.69415502748882,4.24778450540761
+top2,socsec,weighted by 2016 returns,controls,2014,-0.295887557194158,2.8637496862561
+top2,socsec,weighted by 2016 returns,controls,2015,-2.59649839091292,1.35406063790211
+top2,socsec,weighted by 2016 returns,controls,2016,0,0
+top2,socsec,weighted by 2016 returns,controls,2017,2.02773273272808,1.21170924796484
+top2,socsec,weighted by 2016 returns,controls,2018,6.45381697661758,1.47662658101701
+top2,socsec,weighted by 2016 returns,controls,2019,9.14033991190774,2.0540938977628
+top2,socsec,weighted by 2016 returns,controls,2020,12.6851322268057,5.12473902052961
+top2,socsec,weighted by 2016 returns,controls,2021,15.7186760305001,4.2461426278697
+top2,socsec,weighted by 2016 returns,controls,2022,17.3592144828434,5.37427427355309
+top2,socsec,weighted by 2016 returns,region x year effects + controls,2012,0.758581910856504,3.53075328432039
+top2,socsec,weighted by 2016 returns,region x year effects + controls,2013,-4.58423633401493,2.76529290334908
+top2,socsec,weighted by 2016 returns,region x year effects + controls,2014,0.314957258632331,1.96742372973596
+top2,socsec,weighted by 2016 returns,region x year effects + controls,2015,-3.00193065684117,1.33055998385514
+top2,socsec,weighted by 2016 returns,region x year effects + controls,2016,0,0
+top2,socsec,weighted by 2016 returns,region x year effects + controls,2017,2.08739202525243,1.38666538991669
+top2,socsec,weighted by 2016 returns,region x year effects + controls,2018,6.54196586729152,1.83065932730478
+top2,socsec,weighted by 2016 returns,region x year effects + controls,2019,9.66971312628412,2.66529684222823
+top2,socsec,weighted by 2016 returns,region x year effects + controls,2020,14.5936202944559,3.66653145630297
+top2,socsec,weighted by 2016 returns,region x year effects + controls,2021,17.5108642371415,4.47897125151659
+top2,socsec,weighted by 2016 returns,region x year effects + controls,2022,16.0196328507711,4.64497417506359
+top2,socsec,unweighted,baseline,2012,5.73431754288071,7.76696682994804
+top2,socsec,unweighted,baseline,2013,2.75205110242359,6.64196844327655
+top2,socsec,unweighted,baseline,2014,4.51611950656647,6.42245906536236
+top2,socsec,unweighted,baseline,2015,0.678182045041442,3.16309328016518
+top2,socsec,unweighted,baseline,2016,0,0
+top2,socsec,unweighted,baseline,2017,1.1233328879353,1.30179440862278
+top2,socsec,unweighted,baseline,2018,2.37216737565492,2.89882305801404
+top2,socsec,unweighted,baseline,2019,4.73719860059038,2.96829384102844
+top2,socsec,unweighted,baseline,2020,11.6374074301098,4.1126649411287
+top2,socsec,unweighted,baseline,2021,10.1507620737524,5.06551087156153
+top2,socsec,unweighted,baseline,2022,12.8487831849946,4.99992549340093
+top2,socsec,unweighted,region x year effects,2012,8.27605496529663,5.81940954698292
+top2,socsec,unweighted,region x year effects,2013,5.42967412973802,6.51235455120478
+top2,socsec,unweighted,region x year effects,2014,6.75986657640418,6.19860144224988
+top2,socsec,unweighted,region x year effects,2015,1.73771571255798,3.11874765975102
+top2,socsec,unweighted,region x year effects,2016,0,0
+top2,socsec,unweighted,region x year effects,2017,0.783932060294877,1.41096689277281
+top2,socsec,unweighted,region x year effects,2018,1.90351877689038,3.09856709267668
+top2,socsec,unweighted,region x year effects,2019,4.34383215154588,3.41936685333559
+top2,socsec,unweighted,region x year effects,2020,10.0917468314912,4.71020669039761
+top2,socsec,unweighted,region x year effects,2021,7.93874732644007,5.89840805534674
+top2,socsec,unweighted,region x year effects,2022,10.8069129871346,5.66300631015701
+top2,socsec,unweighted,controls,2012,0.0370735055379071,5.85714236547199
+top2,socsec,unweighted,controls,2013,-0.246046287613649,5.3628121829369
+top2,socsec,unweighted,controls,2014,3.78923044203541,4.34341364696051
+top2,socsec,unweighted,controls,2015,-0.199425349129827,3.22615814544775
+top2,socsec,unweighted,controls,2016,0,0
+top2,socsec,unweighted,controls,2017,-1.01458922347877,1.82673810769843
+top2,socsec,unweighted,controls,2018,1.92045347898717,2.06916250294728
+top2,socsec,unweighted,controls,2019,3.19033325208934,2.70023937573437
+top2,socsec,unweighted,controls,2020,7.17800006181178,4.66831089707901
+top2,socsec,unweighted,controls,2021,7.32293382362942,4.28735408786375
+top2,socsec,unweighted,controls,2022,12.6812133686598,4.46880428928422
+top2,socsec,unweighted,region x year effects + controls,2012,2.75602630548084,4.06057155071141
+top2,socsec,unweighted,region x year effects + controls,2013,2.74121602584994,5.24135282116279
+top2,socsec,unweighted,region x year effects + controls,2014,5.96612066218595,4.08604117485418
+top2,socsec,unweighted,region x year effects + controls,2015,0.945040219723533,2.95211273568289
+top2,socsec,unweighted,region x year effects + controls,2016,0,0
+top2,socsec,unweighted,region x year effects + controls,2017,-0.473484030280185,1.63552675719087
+top2,socsec,unweighted,region x year effects + controls,2018,1.91121242993837,2.19000875906823
+top2,socsec,unweighted,region x year effects + controls,2019,3.33628467488023,2.79984464766413
+top2,socsec,unweighted,region x year effects + controls,2020,5.69501525352869,4.99488497766009
+top2,socsec,unweighted,region x year effects + controls,2021,5.05860578543455,5.17844943391761
+top2,socsec,unweighted,region x year effects + controls,2022,10.3881068056576,5.02134312221425
