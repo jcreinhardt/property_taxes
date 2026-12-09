@@ -2420,3 +2420,113 @@ Notebook: `notebook/2026-11-06-soi-state-migration-elasticities/`; report `text/
 - **Movers:** leavers from the six states no richer relative to stayers in 2018-19 (-0.001 (0.013)), +12% (3) in 2020-22; exemptions per return +1.2% (0.3) from 2018; share to no-income-tax states on trend; stock of >= $1m returns -5.6% (1.9) in TY2018-19, -14% (5.5) 2020-22, six states' national share 43.2% -> 37.9% (2016 -> 2022), confounded by income growth (national >= $1m +44% TY2021, -8.5% TY2022; FL/TX +51%/+38% in TY2017).
 - **Elasticities (x = cap-induced log change in 1-ATR, NY -0.015, per itemiser x3):** Moretti & Wilson form (lodds ~ Post x dx | dyad + year, coefficient = eta, e = eta(1-P), P = 0.030): e = 0.3 (2.2) pre-COVID, 4.8 (2.5) on their post files, 7.8 (3.3) 2020-22, 2SLS on the realised differential the same (first stage 0.8-1.0), broad exclusion wrong-signed; out-rate -9.4 (1.8) vs 2013-16, +1.1 vs trend pre-COVID; dyad log-odds -0.6 (1.5) / per itemiser -0.1 (0.5); 2020-22 dyad +7.1 (2.9) all beyond trend, gone in the broad exclusion; top-bracket stock elasticities 4-21 are upper bounds (income growth); realised-rate OLS wrong-signed. The SOI state files bound the all-filer response to the state-average change; no top-income elasticity.
 - **Data:** 69 suppressed dyad-years carry -1 in the source (set to NA here; scripts 16/19 used them as counts); SOI classifies by the address on the return as filed.
+
+### 4.48 Effective-rate variance: nominal rate vs assessment ratio, by school district (2026-11-02)
+
+`code/designs/assessment_lag/01_ratio_variance_decomposition.R` on the laptop copies of `kpanel/sales_YYYY.parquet` (48.5m arm's-length
+SFR/condo sales 2012–2024 joined to the same-year roll) with the tract → district map of `geo/iv_tract.parquet` (2020-vintage tracts in the
+rolls from 2021 mapped through `external/tract_rel`; without that step 25–30% of 2021–24 sales lose their district). log(bill/price) =
+log(bill/AV) + log(AV/price): between districts within a state the nominal rate carries 71% of the covariance, within tracts the assessment
+ratio carries 73% (appraisal error 62%, caps 7% where the assessor's market value is delivered). District COD of AV/price in 2019: quartiles
+19 / 25 / 32 (MA 13 … AL 51). District nominal rates offset roll changes −0.86 on average (MI, WI, SC, VT ≈ −1; CA, TX, FL, OR, LA, OK ≈ 0), so
+district-level appraisal lag redistributes within the district rather than changing its mean rate. District-level tracking of the hedonic
+index by roll AV per parcel is 0.07–0.19 in long differences but attenuated by index noise; needs a parcel-level repeat-sales pull.
+Revaluations are discrete: 34% of county-years move roll AV per parcel by ≥ 5%, 25% by < 1%. Notebook `2026-11-02-effective-rate-variance-assessment`. Same day: ZIP within state carries 15.7% of the
+variance (district 14.0%), ZIP within district 3.0% (half of it assessment ratio), so area-level differences in the assessment ratio
+inside a district are ≈ 3% of total variance and the appraisal variance is idiosyncratic within tracts (≈ 27%); the rate-roll offset is
+same-year (−0.84; last year's roll 0.00) with a small feedback from last year's rate change to the roll (−0.11); county-wide tract steps
+in roll AV (all tracts step) mark county revaluations (WA, GA, TX, OH), partial steps mark town/municipal units or annual tracking
+(NY, NJ, WI; CA from turnover).
+
+### 4.49 Revaluation regimes and intervals by state (2026-11-02)
+
+`code/designs/assessment_lag/03_revaluation_intervals.R` on `kpanel/roll_tract_*`: a county-wide revaluation year = the county's
+median tract moves roll AV per parcel by > 5%; annual regime = > 1% in ≥ 90% of years. Of 1,040 large counties half are annual (UT, NV,
+MN, MA, TX, MI, CA, FL, WA, GA, AZ, IN …; OR moves 3%/yr by Measure 50 and never steps), the rest cyclical with statutory intervals
+(CO, IA, MO, MT 2 y; OH, RI 3 y; NC, TN, LA, MS 4–5 y; SC, AR 5–6 y), and PA, NJ, NY, CT, VT rarely step county-wide because they assess
+by town (CT tract-level modal interval 5 y; PA 41% of tracts never step 2012–24). Intervals between county-wide steps: 1 y 66%, 2 y 15%,
+3 y 8%, 4 y 5%, 5+ y 6% (censored by the 13-year window). Notebook `2026-11-02-revaluation-intervals`.
+
+### 4.50 Parcel repeat sales: AV tracking, post-sale resets and the household change in the effective rate (2026-11-03)
+
+`code/designs/assessment_lag/02_repeat_sales_tracking.R` on `corelogic/sale_roll/sale_wide.parquet` (SOM `m_sale_roll*`: every arm's-length
+SFR/condo sale 2012–2024 joined to the rolls of tax years y−1..y+2; 45.3m sales, 10.4m consecutive-sale pairs; **[full]**, the 1/50
+subsample of 2026-11-02 agrees to ±0.03 on everything except the within-cell variance shares, see below). Between two sales of the same
+parcel the sale-year roll AV moves 0.435 log points per log point of price change (0.39 within district × year pair; 0.25 at 1–2 years and
+0.02 with the pre-sale roll, 0.48 at 3–5, 0.53 at 6+; assessor market value 0.47). Post-sale resets: CA and KY to the price at the next roll
+(CA COD 30 → 4.4, 88% of sales within 5% of price), OK to 11% of price, SC/FL/NM/LA/GA/TX partly; NY, PA, AL, IL, DE not at all; MA and NJ
+catch up through annual revaluation. The modal ratio at +1 recovers the statutory fraction where mv is missing (CT 0.63, MA 0.89, NH/VT
+0.94, DE 0.21) and matches AV/mv where delivered; in NY, PA, MN, NV the delivered "market value" is stale. Of a household's change in
+log(bill/price) between its two sales, the assessment ratio carries 73% within district × year pair (nominal rate 27%; SD 0.49); in mv
+states it is appraisal (0.63), not caps (0.07). 72% of the variance of d log(AV/price) is idiosyncratic within district × year pair
+(df-corrected, SSW / (N − G) over 553k cells), 28% district revaluation timing — even 0.5–0.86 in the cyclical Northeast. **Trap:** the
+plug-in within share (SSW / N) is biased down by G / N; with two pairs per cell on the 1/50 subsample it read 35% and the conclusion was
+inverted. District SD of the tracking error (8,730 districts with ≥ 50 pairs): median 0.46 (0.37 within cell), corr 0.49 with the 2019
+district COD, state medians SC 1.23, AL 0.62, CA/GA/AR/TX 0.56–0.58 … MA 0.32, RI 0.30, CT 0.28. Laptop run: 3.7 min, ≤ 12 GB; the disk is
+nearly full so DuckDB must not spill (views, per-state quantile passes, UNION ALL instead of LATERAL). Notebook
+`2026-11-03-repeat-sales-av-tracking-full`.
+
+### 4.51 Unit-level border files for the parcel-level event studies: Data Axle addresses and Altos listings (2026-11-03)
+
+Build scripts `code/build/dataaxle/n_border_addresses.sql` and `code/build/altos/04_border_units.sql` (Bouchet; outputs in
+`~/ptax_explore/border_units/`, copies in `data/built/{dataaxle,altos}/border_units/`), schema of the design note §9. Border set:
+the 29,428 tracts of `iv_tract_side_ownstate.rds` within 35 mi of their own state's line (14,240 low-side, 15,188 high-side, 90
+pairs, 49 states; `~/ptax_explore/geo/border_tracts35.csv`). Developed on the 1% samples (`da_bld1pct.parquet`; Altos 1% of ZIPs)
+on the devel node, then run as `day` jobs.
+
+**Data Axle (`units_dataaxle.parquet`, job 31838439, 16c/320G, 7 min wall, peak 335 GB RSS; 1% test agrees to ±0.3 pp).** Good
+residential street addresses (`address_type = 'S'`, house number and street name filled, `location_type` S/M/T — R and N dropped,
+0.65% of records) in the border-tract counties: 50.0–58.1m address-years per annual file 2012–2023 (2022 from the quarterly
+rebuild), 75.9m distinct addresses in those counties, **59,427,699 in a border tract** (28.8m low side, 30.6m high side, 37 states
+per side; 43.1m single-family, 15.9m multi-family, 0.4m trailer; 8.6 files per address on average). The address key is (ZIP5, house
+number, pre-dir, street name, suffix, post-dir, unit number), not `location_id` (that is the primary family's id and changes with
+it). 98.2–98.6% of address-years have exactly one primary family, 0.9–1.9% two or more (indicator NA), 0.4–0.5% none; tract filled
+97.3% in 2012–14 (`ge_als_census_tract_2010`), 100% from 2015; the modal tract is used, 2.4% of addresses carry two tract codes
+over the years. **Coordinates: 3.75% of addresses have coordinates spanning more than 500 m across files (5.9% more than 100 m) →
+`lat`/`lon` NA for 3.52% of the border addresses** (the rest have a coordinate in every file). Household turnover
+(`ind_hh_turnover_t`, primary `family_id` changed vs file t−1; 36–42m defined pairs per year): 2013 11.6%, 2014 11.5%, 2015 12.1%,
+**2016 14.1%**, 2017 11.2%, **2018 14.4%**, 2019 11.4%, 2020 11.9%, 2021 13.5%, 2022 12.2%, 2023 11.9% — the 2016 and 2018 spikes
+are the 14-month file gaps (cut-offs 2015-04 → 2016-06, 2017-05 → 2018-07), see the `dataaxle` skill; low side 0.1–0.5 pp above the
+high side in every year. The per-year address × file tables (`da_ay_YYYY.parquet`, 2.7–3.2 GB each) stay on Bouchet.
+
+**Altos (`units_altos.parquet`, `events_altos.parquet`; key job 31840914 12c/244G 3:48 wall 180 GB RSS, units job 31840917 1:07
+wall, 146 GB RSS; a first one-stage attempt with `mode()` over the 750m raw rows was OOM-killed at 503 GB, job 31839350).** The raw
+weekly files hold 58.3m unit ids (19.8m hash-era to 2018, 38.6m UUIDs from 2018); the address key (ZIP5, normalised street
+address, unit, beds, baths — `type` dropped because the 2018+ feed reclassifies houses as apartments; a trailing `APT`/`#` of the
+address becomes the unit) collapses them to 41.9m units (13.8m with hash-era ids, 28.1m with UUIDs); **1,341,229 units (9.7% of
+hash-era units) are linked across the break.** Relisting two years later, by raw id vs by linked unit: 2015 → 17 21% vs 26%,
+**2017 → 19 0% vs 5.6%**, 2019 → 21 5.6% vs 14.4%, 2020 → 22 10% vs 23%, 2021 → 23 2% vs 16%; on the 1%-of-ZIPs test the address
+alone matches 19% of 2017 units to a 2019 listing (44% within the hash era), so the low cross-break link is mostly the 2018–20 feed
+(a different, thinner sample), not the key. Caveat: without unit numbers the key merges same-building same-size units (63% of
+hash-era id pairs sharing a key are listed simultaneously); 1.47 ids per border unit, 22% with two or more. **Coordinates:** own-year
+coverage 100% to 2017, 77% / 55% / 51% in 2018 / 2019 / 2020, 86–97% from 2021; with the unit's modal coordinate over all years
+81% / 64% / 69% of the 2018–20 listing-years are located. Listing-years nationally 1.50m (2011), 4.28m (2017), 3.4–4.3m (2018–20),
+6.3–7.4m (2021–25). **In border tracts: 13,767,213 units (6.92m low side, 6.85m high side, 37 states per side, 29,278 of the 29,428
+tracts) and 22,875,765 unit-years:** 0.52m (2011), 0.81m (2013), 1.32m (2014), 1.61m (2015), 1.63m (2016), 1.80m (2017), 1.43m (2018),
+0.90m (2019), 0.89m (2020), 2.13m (2021), 2.43m (2022), 2.50m (2023), 2.08m (2024), 2.21m (2025); low/high roughly balanced
+(2017 0.97m / 0.83m, 2019 0.45m / 0.45m, 2023 1.24m / 1.27m). Share of border unit-years whose own months carry coordinates: 93%
+(2018), 79% (2019), 71% (2020), ≥ 93% otherwise (`sh_coord` in events). Mean log rent 7.08 (2011) → 7.32 (2017) → 7.54 (2025);
+3–4.6 listed months per unit-year. Files: units 512 MB, events 487 MB, `altos_unit_key.parquet` (unit_id → uid, 3.1 GB) on Bouchet
+only; laptop copies in `data/built/altos/border_units/` (md5 e8e7c8e9…, f87384c6…) and `data/built/dataaxle/border_units/`
+(4384ffe3…). The 1% tests (`~/ptax_explore/border_units/altos_04_test*.sql`, `da_n_test.sql`) agree with the full runs.
+
+### 4.52 Parcel-level border event study of household turnover (2026-11-04)
+
+`designs/border_parcel` 00 → 02 → 03 → 05 → 05b and 07 on `units_dataaxle.parquet` (laptop; CoreLogic 2017 signs): 49.7m addresses
+kept within 30 mi, h_B 5.6 km (level) / 4.9 km (within-address change). The high-rate side has +1.14 pp more turnover at the line
+in 2017 (HAC 0.43, density weights; uniform +0.52, 0.25). Differences vs 2017 stay within ±0.8 pp: flat under uniform weights and
+in the pooled rdrobust RD (10% of addresses; post 2018-19 −0.31 pp, t −0.8); under density weights a drift from +0.6 (2014-16)
+to −0.6 (2021, 2023) that predates 2017. No turnover response. Details: `notebook/2026-11-04-border-household-turnover/`.
+
+### 4.53 CoreLogic owner-occupancy flags vs ACS owners; bill-rank SALT itemisation vs SOI (2026-11-05)
+
+Border roll 2017 (SFR/condo, 35-mi pull, `build/exposure/bouchet/salt_base17.sql`) against ACS 2013-17 tract owner-occupied units
+(median tract CV of the owner count 7%). Tracts whose parcels all lie within 28 mi of the line: the old rule (homestead flag in
+counties that deliver it, else owner code 'O') counted **0.58 of ACS owners in homestead-flag counties** (0.92 in owner-code
+counties); **flag or code** counts 0.95 and 0.92 (median tract 0.995 and 0.965), owner share of parcels 0.707. Rule changed to flag
+or code (user, 2026-11-05). Remaining ZIP mismatch: ZIPs cut by the 35-mi window (median coverage 0.45) and SFR/condo only.
+Bill-rank itemisation (`salt_billrank17.R`: top x of the ZIP's owner parcels by bill itemise, x = SOI N18500 / ACS owners), in the
+5,849 ZIPs whose owner parcels cover 80-125% of ACS owners: SOI real estate tax deducted TY2017 $73.5bn vs imputed itemisers' bills
+$69.5bn (1.06); TY2018 before the cap $32.9bn vs $38.5bn (0.85); TY2018 capped SALT deducted (A18460) $40.7bn vs imputed
+min($10k, state income tax + bill) $43.6bn. Itemisers hold 83% of owner bills in 2017; 33% of 2018 itemisers have state income tax
+alone above $10k. SOI deducted / before-cap SALT 0.43 vs imputed 0.48 (no sales tax; overstated in no-income-tax states).

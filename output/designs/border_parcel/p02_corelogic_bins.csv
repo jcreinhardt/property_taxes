@@ -1,0 +1,17 @@
+file,outcome,bins,units,n_years,cells,source
+ev,eff_rate,7163508,16430003,13,1282759,corelogic
+ev,eff_rate_t,7341014,16830656,13,1299606,corelogic
+ev,exempt_resid,3555823,8794741,13,665015,corelogic
+ev,log_av,7346012,17105171,13,1314904,corelogic
+ev,log_bill,7393528,17191173,13,1320149,corelogic
+ev,log_eff,7163508,16430003,13,1282759,corelogic
+ev,log_price,8026089,18699376,13,1379648,corelogic
+ev,log_ratio,7138623,16315544,13,1280605,corelogic
+ev,nominal_mv,3636743,9085094,13,660648,corelogic
+ev,nominal_mv_lag,3437104,8535429,13,647389,corelogic
+ev,ratio,7138623,16315544,13,1280605,corelogic
+ev,ratio_mv,6014752,14070529,13,1103686,corelogic
+ind,sale,29750963,291501320,11,1671429,corelogic
+ind,sale_d,27046330,265001200,10,1671429,corelogic
+ind,turnover,29750963,291501320,11,1671429,corelogic
+ind,turnover_d,27046330,265001200,10,1671429,corelogic

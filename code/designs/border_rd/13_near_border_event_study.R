@@ -72,6 +72,16 @@ g <- ggplot(pl, aes(y, b)) + geom_hline(yintercept = 0, colour = "grey70") + geo
        subtitle = sprintf("%d tracts in %d pairs (%d within 10 mi); districts and counties: population share within 10 mi, units with >= 50%% of their population in the sample", nrow(d), uniqueN(d$pair), sum(d$near))) +
   theme_minimal(base_size = 8) + theme(strip.text = element_text(size = 6.5))
 ggsave(file.path(OUT, "figures/c26_near_border_event_study.png"), g, width = 11, height = 10, dpi = 150)
+# ---- figure (linear: distance / 10 mi x year; added 2026-11-10, plots the d10 rows of c26_near_border_event_study.csv)
+pl <- res[z == "d10"]; pl[, outcome := factor(outcome, unique(res$outcome))]
+g <- ggplot(pl, aes(y, b)) + geom_hline(yintercept = 0, colour = "grey70") + geom_vline(xintercept = REF + .5, linetype = "22", colour = "grey50") +
+  geom_ribbon(aes(ymin = b - 1.96 * se, ymax = b + 1.96 * se), fill = "#2e8b57", alpha = .15) + geom_line(colour = "#2e8b57") + geom_point(colour = "#2e8b57", size = 1) +
+  facet_wrap(~ outcome, scales = "free_y", ncol = 4, labeller = label_wrap_gen(34)) + scale_x_continuous(breaks = seq(2012, 2024, 2)) +
+  labs(x = NULL, y = "distance to the line / 10 mi x year coefficient (positive = higher farther inland), 2017 = 0; unit FE + border-pair x year FE; 95% CI, SE by county",
+       title = "Linear distance version: does the distance gradient on the low-tax side change after 2017?  Rural pairs, within 50 miles",
+       subtitle = sprintf("%d tracts in %d pairs; districts and counties: population-weighted mean distance of their tracts, units with >= 50%% of their population in the sample", nrow(d), uniqueN(d$pair))) +
+  theme_minimal(base_size = 8) + theme(strip.text = element_text(size = 6.5))
+ggsave(file.path(OUT, "figures/c26_border_distance_linear_event_study.png"), g, width = 11, height = 10, dpi = 150, bg = "white")
 # ---- figure: yearly levels
 pl <- copy(lev)[, outcome := factor(outcome, unique(res$outcome))]
 g <- ggplot(pl, aes(y, b)) + geom_hline(yintercept = 0, colour = "grey70") + geom_vline(xintercept = REF + .5, linetype = "22", colour = "grey50") +

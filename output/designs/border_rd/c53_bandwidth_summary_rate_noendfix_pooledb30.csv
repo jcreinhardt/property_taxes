@@ -1,0 +1,2 @@
+unit,rule,source,outcome,points,ha_med,ha_q90,sh_ha_200,hp_med,hp_q10,hp_q90,sh_hp_gt15,sh_met,neff_med
+tract,b30,corelogic,eff,2621,200,200,0.683708508202976,30,15,30,0.722243418542541,0.487600152613506,28.1659532674568
