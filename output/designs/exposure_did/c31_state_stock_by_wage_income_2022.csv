@@ -1,0 +1,177 @@
+sample,outcome,weight,y,b,se
+all 50 states,(a) Log returns with wages,weighted by 2016 returns,2012,-0.113367874289422,1.40901510175048
+all 50 states,(a) Log returns with wages,weighted by 2016 returns,2013,0.344941963472163,1.02430324237747
+all 50 states,(a) Log returns with wages,weighted by 2016 returns,2014,-0.144021889980277,0.798033309849091
+all 50 states,(a) Log returns with wages,weighted by 2016 returns,2015,-0.148692910877634,0.369651530456072
+all 50 states,(a) Log returns with wages,weighted by 2016 returns,2016,0,0
+all 50 states,(a) Log returns with wages,weighted by 2016 returns,2017,1.32581078398296,0.654041024074916
+all 50 states,(a) Log returns with wages,weighted by 2016 returns,2018,1.71410732831089,0.648226316621574
+all 50 states,(a) Log returns with wages,weighted by 2016 returns,2019,4.16354776961213,0.972140925968176
+all 50 states,(a) Log returns with wages,weighted by 2016 returns,2020,4.74379652115562,1.22085313653371
+all 50 states,(a) Log returns with wages,weighted by 2016 returns,2021,5.47547766317158,1.05142007892618
+all 50 states,(a) Log returns with wages,weighted by 2016 returns,2022,6.18721415446812,1.23051375459227
+all 50 states,(a) Log returns with wages,unweighted,2012,1.2658172815641,1.75966414750234
+all 50 states,(a) Log returns with wages,unweighted,2013,1.11032135255402,1.35021538364413
+all 50 states,(a) Log returns with wages,unweighted,2014,0.630691184102352,1.1064318310516
+all 50 states,(a) Log returns with wages,unweighted,2015,0.427005148362612,0.696822431514185
+all 50 states,(a) Log returns with wages,unweighted,2016,0,0
+all 50 states,(a) Log returns with wages,unweighted,2017,0.397193046764407,0.51064226943212
+all 50 states,(a) Log returns with wages,unweighted,2018,0.604582352527854,0.702051461344983
+all 50 states,(a) Log returns with wages,unweighted,2019,2.01512830443207,1.15431752857049
+all 50 states,(a) Log returns with wages,unweighted,2020,2.34628320380963,1.50181747870608
+all 50 states,(a) Log returns with wages,unweighted,2021,2.74447065164522,1.55815020703989
+all 50 states,(a) Log returns with wages,unweighted,2022,2.57834194225104,1.71412792494865
+all 50 states,(b) Log returns without wages,weighted by 2016 returns,2012,-3.46759200396569,1.5924292307534
+all 50 states,(b) Log returns without wages,weighted by 2016 returns,2013,-3.66338778211639,1.14812259706632
+all 50 states,(b) Log returns without wages,weighted by 2016 returns,2014,-2.45161151908164,0.594624490337222
+all 50 states,(b) Log returns without wages,weighted by 2016 returns,2015,-0.837392915068866,0.468667955638024
+all 50 states,(b) Log returns without wages,weighted by 2016 returns,2016,0,0
+all 50 states,(b) Log returns without wages,weighted by 2016 returns,2017,3.79443572006332,0.968695200934475
+all 50 states,(b) Log returns without wages,weighted by 2016 returns,2018,4.03570219804093,0.814222608360428
+all 50 states,(b) Log returns without wages,weighted by 2016 returns,2019,7.48236502815228,1.44304252820101
+all 50 states,(b) Log returns without wages,weighted by 2016 returns,2020,6.27648456599245,2.59500614946778
+all 50 states,(b) Log returns without wages,weighted by 2016 returns,2021,5.47847184517838,2.26270204777337
+all 50 states,(b) Log returns without wages,weighted by 2016 returns,2022,10.1213745929607,2.20659918275363
+all 50 states,(b) Log returns without wages,unweighted,2012,2.23543806878942,2.62340695095722
+all 50 states,(b) Log returns without wages,unweighted,2013,-1.56091071154588,1.35692857752326
+all 50 states,(b) Log returns without wages,unweighted,2014,-0.870053363508211,1.07981488878844
+all 50 states,(b) Log returns without wages,unweighted,2015,-0.11782675946531,0.848908373514716
+all 50 states,(b) Log returns without wages,unweighted,2016,0,0
+all 50 states,(b) Log returns without wages,unweighted,2017,2.08658258732446,0.767262377042963
+all 50 states,(b) Log returns without wages,unweighted,2018,2.19658660854904,0.90954687049513
+all 50 states,(b) Log returns without wages,unweighted,2019,5.10047165471979,1.35767381105883
+all 50 states,(b) Log returns without wages,unweighted,2020,3.97873359391963,2.01087653146336
+all 50 states,(b) Log returns without wages,unweighted,2021,2.89600063895963,1.7692083518019
+all 50 states,(b) Log returns without wages,unweighted,2022,3.85047468654643,2.14268802569161
+all 50 states,(c) Log wage income,weighted by 2016 returns,2012,0.616121299775534,2.29948053667142
+all 50 states,(c) Log wage income,weighted by 2016 returns,2013,1.34819881529093,1.97329913211788
+all 50 states,(c) Log wage income,weighted by 2016 returns,2014,1.28281625040698,1.83877255722126
+all 50 states,(c) Log wage income,weighted by 2016 returns,2015,0.658839159729783,1.09717543509752
+all 50 states,(c) Log wage income,weighted by 2016 returns,2016,0,0
+all 50 states,(c) Log wage income,weighted by 2016 returns,2017,2.09826673036366,1.44500545920752
+all 50 states,(c) Log wage income,weighted by 2016 returns,2018,2.36888125497608,1.50067317466255
+all 50 states,(c) Log wage income,weighted by 2016 returns,2019,5.0000151478136,2.00614406522448
+all 50 states,(c) Log wage income,weighted by 2016 returns,2020,5.95839000321738,2.94057624781468
+all 50 states,(c) Log wage income,weighted by 2016 returns,2021,4.9600749585915,3.80669764103051
+all 50 states,(c) Log wage income,weighted by 2016 returns,2022,8.54899840261179,3.20633864068563
+all 50 states,(c) Log wage income,unweighted,2012,0.639135618266679,2.38624053288364
+all 50 states,(c) Log wage income,unweighted,2013,1.37418444057976,2.1300383609849
+all 50 states,(c) Log wage income,unweighted,2014,1.74701693135172,1.94789491957092
+all 50 states,(c) Log wage income,unweighted,2015,1.1091872130039,1.30983205010481
+all 50 states,(c) Log wage income,unweighted,2016,0,0
+all 50 states,(c) Log wage income,unweighted,2017,0.77938227231781,0.98421325146694
+all 50 states,(c) Log wage income,unweighted,2018,1.5766268094176,1.27201367172091
+all 50 states,(c) Log wage income,unweighted,2019,3.10628960558013,1.7116357743402
+all 50 states,(c) Log wage income,unweighted,2020,3.87853721657711,2.2882238632734
+all 50 states,(c) Log wage income,unweighted,2021,4.14723115537235,2.85325123520323
+all 50 states,(c) Log wage income,unweighted,2022,4.53647144995554,3.04266678490794
+all 50 states,(d) Log non-wage income,weighted by 2016 returns,2012,6.88291318621126,7.10932676004513
+all 50 states,(d) Log non-wage income,weighted by 2016 returns,2013,3.08118462187712,6.57397763723088
+all 50 states,(d) Log non-wage income,weighted by 2016 returns,2014,5.30196907654627,7.05393966146838
+all 50 states,(d) Log non-wage income,weighted by 2016 returns,2015,3.18461961561567,4.34454685944308
+all 50 states,(d) Log non-wage income,weighted by 2016 returns,2016,0,0
+all 50 states,(d) Log non-wage income,weighted by 2016 returns,2017,9.26972600928995,5.56213873043882
+all 50 states,(d) Log non-wage income,weighted by 2016 returns,2018,9.40179901352779,3.71385271045657
+all 50 states,(d) Log non-wage income,weighted by 2016 returns,2019,15.3455907018178,3.22915492377047
+all 50 states,(d) Log non-wage income,weighted by 2016 returns,2020,15.9386573372575,4.32778581581198
+all 50 states,(d) Log non-wage income,weighted by 2016 returns,2021,15.3258774112721,5.14640768634413
+all 50 states,(d) Log non-wage income,weighted by 2016 returns,2022,30.0906441397871,6.6825977367058
+all 50 states,(d) Log non-wage income,unweighted,2012,12.420028855969,9.76496396871147
+all 50 states,(d) Log non-wage income,unweighted,2013,3.49333506275601,5.21231252887838
+all 50 states,(d) Log non-wage income,unweighted,2014,4.1075896511752,5.17223547760393
+all 50 states,(d) Log non-wage income,unweighted,2015,1.97508014278706,3.195980322083
+all 50 states,(d) Log non-wage income,unweighted,2016,0,0
+all 50 states,(d) Log non-wage income,unweighted,2017,1.63451226995733,3.45774981506568
+all 50 states,(d) Log non-wage income,unweighted,2018,4.9474504807945,2.54113652260886
+all 50 states,(d) Log non-wage income,unweighted,2019,7.88283850764016,3.06451674050272
+all 50 states,(d) Log non-wage income,unweighted,2020,10.8012204030871,4.04393461218323
+all 50 states,(d) Log non-wage income,unweighted,2021,13.0750604027703,5.07199393619114
+all 50 states,(d) Log non-wage income,unweighted,2022,19.8193154656755,5.15591428827785
+without FL and TX,(a) Log returns with wages,weighted by 2016 returns,2012,1.57491454455174,1.85573455511886
+without FL and TX,(a) Log returns with wages,weighted by 2016 returns,2013,0.978399663198322,1.42377415251422
+without FL and TX,(a) Log returns with wages,weighted by 2016 returns,2014,0.131069004612582,1.00393973540107
+without FL and TX,(a) Log returns with wages,weighted by 2016 returns,2015,-0.260449573433776,0.432118110272988
+without FL and TX,(a) Log returns with wages,weighted by 2016 returns,2016,0,0
+without FL and TX,(a) Log returns with wages,weighted by 2016 returns,2017,-0.00202056447079224,0.32597758778311
+without FL and TX,(a) Log returns with wages,weighted by 2016 returns,2018,0.425906110585832,0.514733202987011
+without FL and TX,(a) Log returns with wages,weighted by 2016 returns,2019,2.3828810146757,0.992061565564708
+without FL and TX,(a) Log returns with wages,weighted by 2016 returns,2020,3.14601307650823,1.46075831606538
+without FL and TX,(a) Log returns with wages,weighted by 2016 returns,2021,4.08812464932702,1.42142184135054
+without FL and TX,(a) Log returns with wages,weighted by 2016 returns,2022,3.65659726571144,1.26558647924655
+without FL and TX,(a) Log returns with wages,unweighted,2012,2.05112483756228,1.95519435371932
+without FL and TX,(a) Log returns with wages,unweighted,2013,1.52505199805189,1.5285458235781
+without FL and TX,(a) Log returns with wages,unweighted,2014,0.943360170417671,1.25179925865082
+without FL and TX,(a) Log returns with wages,unweighted,2015,0.555475379789422,0.801821426597007
+without FL and TX,(a) Log returns with wages,unweighted,2016,0,0
+without FL and TX,(a) Log returns with wages,unweighted,2017,-0.111120025764824,0.419949982536522
+without FL and TX,(a) Log returns with wages,unweighted,2018,0.0820431690414899,0.694556476719755
+without FL and TX,(a) Log returns with wages,unweighted,2019,1.27646220961069,1.18137163363257
+without FL and TX,(a) Log returns with wages,unweighted,2020,1.58269096202873,1.5778881787987
+without FL and TX,(a) Log returns with wages,unweighted,2021,2.07267491925436,1.67739713288537
+without FL and TX,(a) Log returns with wages,unweighted,2022,1.48107701072586,1.74394977209728
+without FL and TX,(b) Log returns without wages,weighted by 2016 returns,2012,-5.21649411014263,1.86865621239685
+without FL and TX,(b) Log returns without wages,weighted by 2016 returns,2013,-5.13811840253298,1.24887419299765
+without FL and TX,(b) Log returns without wages,weighted by 2016 returns,2014,-3.09031647488598,0.795841301122589
+without FL and TX,(b) Log returns without wages,weighted by 2016 returns,2015,-1.58944198999644,0.420300705831989
+without FL and TX,(b) Log returns without wages,weighted by 2016 returns,2016,0,0
+without FL and TX,(b) Log returns without wages,weighted by 2016 returns,2017,1.49583290459759,0.370523075763712
+without FL and TX,(b) Log returns without wages,weighted by 2016 returns,2018,2.19322965403456,0.798413727299234
+without FL and TX,(b) Log returns without wages,weighted by 2016 returns,2019,4.56647485011252,1.38955551466838
+without FL and TX,(b) Log returns without wages,weighted by 2016 returns,2020,2.24050079519838,1.92150179886017
+without FL and TX,(b) Log returns without wages,weighted by 2016 returns,2021,1.94003532981381,1.44181265621572
+without FL and TX,(b) Log returns without wages,weighted by 2016 returns,2022,6.14963111763683,2.28442689416501
+without FL and TX,(b) Log returns without wages,unweighted,2012,2.4469813708545,2.98315432274059
+without FL and TX,(b) Log returns without wages,unweighted,2013,-1.78926057919278,1.47710483165954
+without FL and TX,(b) Log returns without wages,unweighted,2014,-0.968544646666084,1.22179206732765
+without FL and TX,(b) Log returns without wages,unweighted,2015,-0.291070266517152,0.973572514997552
+without FL and TX,(b) Log returns without wages,unweighted,2016,0,0
+without FL and TX,(b) Log returns without wages,unweighted,2017,1.34469604826351,0.69409448071105
+without FL and TX,(b) Log returns without wages,unweighted,2018,1.61448500704522,0.939607619178964
+without FL and TX,(b) Log returns without wages,unweighted,2019,4.27380168047468,1.4050500012948
+without FL and TX,(b) Log returns without wages,unweighted,2020,2.66176656140773,1.94596529894272
+without FL and TX,(b) Log returns without wages,unweighted,2021,1.77593759866299,1.71343418613551
+without FL and TX,(b) Log returns without wages,unweighted,2022,2.34411440047928,2.08554732184283
+without FL and TX,(c) Log wage income,weighted by 2016 returns,2012,1.2255281186238,3.14662506036772
+without FL and TX,(c) Log wage income,weighted by 2016 returns,2013,1.28599735577794,2.59309602015152
+without FL and TX,(c) Log wage income,weighted by 2016 returns,2014,0.284327931383487,1.98167778788596
+without FL and TX,(c) Log wage income,weighted by 2016 returns,2015,-0.825830757821854,0.944624030902918
+without FL and TX,(c) Log wage income,weighted by 2016 returns,2016,0,0
+without FL and TX,(c) Log wage income,weighted by 2016 returns,2017,-0.702624133528283,0.904894084414459
+without FL and TX,(c) Log wage income,weighted by 2016 returns,2018,0.319321140193929,1.80064513386135
+without FL and TX,(c) Log wage income,weighted by 2016 returns,2019,2.35144474929473,2.5325901513364
+without FL and TX,(c) Log wage income,weighted by 2016 returns,2020,3.69344569146909,3.69255127391951
+without FL and TX,(c) Log wage income,weighted by 2016 returns,2021,2.14381507568061,4.89143991384414
+without FL and TX,(c) Log wage income,weighted by 2016 returns,2022,3.92650030357054,3.42095770687025
+without FL and TX,(c) Log wage income,unweighted,2012,1.1259606712646,2.70867656696576
+without FL and TX,(c) Log wage income,unweighted,2013,1.70210109293643,2.43338613067949
+without FL and TX,(c) Log wage income,unweighted,2014,1.86575158138337,2.22572330163383
+without FL and TX,(c) Log wage income,unweighted,2015,0.950453961141634,1.51379478565688
+without FL and TX,(c) Log wage income,unweighted,2016,0,0
+without FL and TX,(c) Log wage income,unweighted,2017,-0.218360277672449,0.796631767758783
+without FL and TX,(c) Log wage income,unweighted,2018,0.79733023558682,1.3336353227082
+without FL and TX,(c) Log wage income,unweighted,2019,2.0966310385625,1.80797040889476
+without FL and TX,(c) Log wage income,unweighted,2020,2.88080703477759,2.45002078031664
+without FL and TX,(c) Log wage income,unweighted,2021,3.0410325642079,3.13161127048068
+without FL and TX,(c) Log wage income,unweighted,2022,2.60995471821742,3.12317705191057
+without FL and TX,(d) Log non-wage income,weighted by 2016 returns,2012,-2.05940072312475,5.3370994362445
+without FL and TX,(d) Log non-wage income,weighted by 2016 returns,2013,-3.58417779488481,5.64331509111983
+without FL and TX,(d) Log non-wage income,weighted by 2016 returns,2014,-5.06463738182132,4.22276547308876
+without FL and TX,(d) Log non-wage income,weighted by 2016 returns,2015,-5.45433966874442,2.27360275618449
+without FL and TX,(d) Log non-wage income,weighted by 2016 returns,2016,0,0
+without FL and TX,(d) Log non-wage income,weighted by 2016 returns,2017,-3.53215585402968,1.56609666940221
+without FL and TX,(d) Log non-wage income,weighted by 2016 returns,2018,1.14439137075407,1.42280072676415
+without FL and TX,(d) Log non-wage income,weighted by 2016 returns,2019,7.88497444160691,1.59487739608333
+without FL and TX,(d) Log non-wage income,weighted by 2016 returns,2020,8.79163233481819,2.8655990286728
+without FL and TX,(d) Log non-wage income,weighted by 2016 returns,2021,4.69385690409068,3.40865238750355
+without FL and TX,(d) Log non-wage income,weighted by 2016 returns,2022,16.155425870961,3.69866341871784
+without FL and TX,(d) Log non-wage income,unweighted,2012,11.9590142382034,11.3326836537334
+without FL and TX,(d) Log non-wage income,unweighted,2013,2.71970780623225,5.83256983012869
+without FL and TX,(d) Log non-wage income,unweighted,2014,2.05439985863649,5.59653117725381
+without FL and TX,(d) Log non-wage income,unweighted,2015,-0.18807644887929,3.33252631749279
+without FL and TX,(d) Log non-wage income,unweighted,2016,0,0
+without FL and TX,(d) Log non-wage income,unweighted,2017,-2.6897598399606,2.24328750697773
+without FL and TX,(d) Log non-wage income,unweighted,2018,2.13065559808986,1.93971869531982
+without FL and TX,(d) Log non-wage income,unweighted,2019,5.16976196805136,2.8231408872839
+without FL and TX,(d) Log non-wage income,unweighted,2020,8.2735908657361,4.15349671845541
+without FL and TX,(d) Log non-wage income,unweighted,2021,10.0301395401105,5.40129506619882
+without FL and TX,(d) Log non-wage income,unweighted,2022,15.434862078825,4.70500518372778

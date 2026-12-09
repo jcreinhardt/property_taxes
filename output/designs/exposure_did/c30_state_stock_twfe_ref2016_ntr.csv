@@ -1,0 +1,129 @@
+spec,outcome,weight,y,b,se
+base 2016,"(a) Log returns, all",weighted by 2016 returns,2012,-0.726400411103118,1.05890943426447
+base 2016,"(a) Log returns, all",weighted by 2016 returns,2013,-0.364891658852193,0.836526067636867
+base 2016,"(a) Log returns, all",weighted by 2016 returns,2014,-0.528117265920749,0.661075322451601
+base 2016,"(a) Log returns, all",weighted by 2016 returns,2015,-0.247412140248997,0.30428005120692
+base 2016,"(a) Log returns, all",weighted by 2016 returns,2016,0,0
+base 2016,"(a) Log returns, all",weighted by 2016 returns,2017,1.75940433822648,0.718458784434104
+base 2016,"(a) Log returns, all",weighted by 2016 returns,2018,2.11576247504997,0.672134960356337
+base 2016,"(a) Log returns, all",weighted by 2016 returns,2019,4.74130207445972,1.04247138704471
+base 2016,"(a) Log returns, all",unweighted,2012,1.43086306997007,1.76192383472495
+base 2016,"(a) Log returns, all",unweighted,2013,0.692943821181177,1.17397583505905
+base 2016,"(a) Log returns, all",unweighted,2014,0.412950806557715,0.997543699082208
+base 2016,"(a) Log returns, all",unweighted,2015,0.355436265442186,0.656427325882943
+base 2016,"(a) Log returns, all",unweighted,2016,0,0
+base 2016,"(a) Log returns, all",unweighted,2017,0.668255474937508,0.48288796883964
+base 2016,"(a) Log returns, all",unweighted,2018,0.844458050910063,0.658161021262591
+base 2016,"(a) Log returns, all",unweighted,2019,2.51143526547515,1.11403239390802
+base 2016,"(b) Log returns, AGI $1m or more",weighted by 2016 returns,2012,12.4521093758554,6.49773522516279
+base 2016,"(b) Log returns, AGI $1m or more",weighted by 2016 returns,2013,7.67306218959262,7.55809719885578
+base 2016,"(b) Log returns, AGI $1m or more",weighted by 2016 returns,2014,9.66505992582766,7.49356302148039
+base 2016,"(b) Log returns, AGI $1m or more",weighted by 2016 returns,2015,6.10175572627285,5.07720941672255
+base 2016,"(b) Log returns, AGI $1m or more",weighted by 2016 returns,2016,0,0
+base 2016,"(b) Log returns, AGI $1m or more",weighted by 2016 returns,2017,14.6671354049647,6.35081733476867
+base 2016,"(b) Log returns, AGI $1m or more",weighted by 2016 returns,2018,14.2600518642128,4.27019716663569
+base 2016,"(b) Log returns, AGI $1m or more",weighted by 2016 returns,2019,17.6139272114466,4.93781885378515
+base 2016,"(b) Log returns, AGI $1m or more",unweighted,2012,10.7613885991169,6.93642373912016
+base 2016,"(b) Log returns, AGI $1m or more",unweighted,2013,8.82410025794855,6.877952648647
+base 2016,"(b) Log returns, AGI $1m or more",unweighted,2014,9.1246681960955,6.57918111113366
+base 2016,"(b) Log returns, AGI $1m or more",unweighted,2015,5.11184619017834,3.79371758723664
+base 2016,"(b) Log returns, AGI $1m or more",unweighted,2016,0,0
+base 2016,"(b) Log returns, AGI $1m or more",unweighted,2017,4.37765473574989,4.34140600765349
+base 2016,"(b) Log returns, AGI $1m or more",unweighted,2018,10.1292193046788,3.67800131635717
+base 2016,"(b) Log returns, AGI $1m or more",unweighted,2019,12.0985220977613,4.42337550788228
+base 2016,(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2012,0.0493254593854032,0.0168928619863686
+base 2016,(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2013,0.0432440459361178,0.0145080682489067
+base 2016,(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2014,0.0349339044643686,0.0186442343880444
+base 2016,(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2015,0.0167014987049082,0.0145422849549892
+base 2016,(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2016,0,0
+base 2016,(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2017,0.0301709602824674,0.0243916271970165
+base 2016,(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2018,0.0171451233754033,0.0241042110596068
+base 2016,(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2019,0.0223760393924417,0.0243023885330288
+base 2016,(c) Share of returns with AGI $1m or more (pp),unweighted,2012,0.0296087858124472,0.0162368735587816
+base 2016,(c) Share of returns with AGI $1m or more (pp),unweighted,2013,0.0263629186033977,0.0144981374227278
+base 2016,(c) Share of returns with AGI $1m or more (pp),unweighted,2014,0.0259839471933631,0.0154258066045226
+base 2016,(c) Share of returns with AGI $1m or more (pp),unweighted,2015,0.0105333219403623,0.00915804880330686
+base 2016,(c) Share of returns with AGI $1m or more (pp),unweighted,2016,0,0
+base 2016,(c) Share of returns with AGI $1m or more (pp),unweighted,2017,0.0106842934622927,0.013778772653954
+base 2016,(c) Share of returns with AGI $1m or more (pp),unweighted,2018,0.0241012037627564,0.0158440835735083
+base 2016,(c) Share of returns with AGI $1m or more (pp),unweighted,2019,0.0281849372912949,0.0166343010285569
+base 2016,"(d) Log returns, AGI $500k or more",weighted by 2016 returns,2012,9.69435133218162,5.97025394270127
+base 2016,"(d) Log returns, AGI $500k or more",weighted by 2016 returns,2013,6.63000246441337,5.93234450221849
+base 2016,"(d) Log returns, AGI $500k or more",weighted by 2016 returns,2014,8.38458590361609,5.60590038186779
+base 2016,"(d) Log returns, AGI $500k or more",weighted by 2016 returns,2015,5.97635626565444,3.81136984935745
+base 2016,"(d) Log returns, AGI $500k or more",weighted by 2016 returns,2016,0,0
+base 2016,"(d) Log returns, AGI $500k or more",weighted by 2016 returns,2017,11.0066169087364,4.65368062921777
+base 2016,"(d) Log returns, AGI $500k or more",weighted by 2016 returns,2018,9.40156034060144,3.95232104843018
+base 2016,"(d) Log returns, AGI $500k or more",weighted by 2016 returns,2019,12.2710584890457,4.91964391757109
+base 2016,"(d) Log returns, AGI $500k or more",unweighted,2012,8.44106200854525,6.01205717400941
+base 2016,"(d) Log returns, AGI $500k or more",unweighted,2013,6.5129261461817,5.33237909792074
+base 2016,"(d) Log returns, AGI $500k or more",unweighted,2014,8.28538439780712,5.09397061463767
+base 2016,"(d) Log returns, AGI $500k or more",unweighted,2015,5.74004276356014,3.05375528347761
+base 2016,"(d) Log returns, AGI $500k or more",unweighted,2016,0,0
+base 2016,"(d) Log returns, AGI $500k or more",unweighted,2017,3.83410017583616,2.94548537826363
+base 2016,"(d) Log returns, AGI $500k or more",unweighted,2018,7.0932476440096,2.85192113418541
+base 2016,"(d) Log returns, AGI $500k or more",unweighted,2019,9.24139892225761,3.22163430637801
+"base 2016 + FL, TX shift","(a) Log returns, all",weighted by 2016 returns,2012,-0.726400411103122,1.06167061087961
+"base 2016 + FL, TX shift","(a) Log returns, all",weighted by 2016 returns,2013,-0.364891658852196,0.838707364866996
+"base 2016 + FL, TX shift","(a) Log returns, all",weighted by 2016 returns,2014,-0.528117265920753,0.662799120221398
+"base 2016 + FL, TX shift","(a) Log returns, all",weighted by 2016 returns,2015,-0.247412140249001,0.305073481631337
+"base 2016 + FL, TX shift","(a) Log returns, all",weighted by 2016 returns,2016,0,0
+"base 2016 + FL, TX shift","(a) Log returns, all",weighted by 2016 returns,2017,-0.119245090737433,0.743992848419027
+"base 2016 + FL, TX shift","(a) Log returns, all",weighted by 2016 returns,2018,0.237113046086062,0.837854546809067
+"base 2016 + FL, TX shift","(a) Log returns, all",weighted by 2016 returns,2019,2.86265264549581,1.17586864791304
+"base 2016 + FL, TX shift","(a) Log returns, all",unweighted,2012,1.43086306997007,1.76651816803872
+"base 2016 + FL, TX shift","(a) Log returns, all",unweighted,2013,0.692943821181177,1.17703705494964
+"base 2016 + FL, TX shift","(a) Log returns, all",unweighted,2014,0.412950806557715,1.00014486047086
+"base 2016 + FL, TX shift","(a) Log returns, all",unweighted,2015,0.355436265442186,0.658139003693265
+"base 2016 + FL, TX shift","(a) Log returns, all",unweighted,2016,0,0
+"base 2016 + FL, TX shift","(a) Log returns, all",unweighted,2017,-0.21761626598787,0.545007716696297
+"base 2016 + FL, TX shift","(a) Log returns, all",unweighted,2018,-0.0414136900153155,0.778260338896128
+"base 2016 + FL, TX shift","(a) Log returns, all",unweighted,2019,1.62556352454977,1.17676924672791
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",weighted by 2016 returns,2012,12.4521093758554,6.514678500928
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",weighted by 2016 returns,2013,7.67306218959262,7.57780543882908
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",weighted by 2016 returns,2014,9.66505992582766,7.51310298430394
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",weighted by 2016 returns,2015,6.10175572627285,5.09044857718144
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",weighted by 2016 returns,2016,0,0
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",weighted by 2016 returns,2017,14.1748895372247,7.07186936519227
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",weighted by 2016 returns,2018,13.7678059964728,5.89441837615248
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",weighted by 2016 returns,2019,17.1216813437067,6.45691386693728
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",unweighted,2012,10.7613885991169,6.95451092429526
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",unweighted,2013,8.82410025794855,6.89588736657377
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",unweighted,2014,9.12466819609549,6.59633676245099
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",unweighted,2015,5.11184619017834,3.80360995758238
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",unweighted,2016,0,0
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",unweighted,2017,2.61230593763259,4.00100210576929
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",unweighted,2018,8.36387050656149,3.87470141101292
+"base 2016 + FL, TX shift","(b) Log returns, AGI $1m or more",unweighted,2019,10.333173299644,4.58088156103848
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2012,0.0493254593854031,0.0169369112449457
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2013,0.0432440459361177,0.0145458989995673
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2014,0.0349339044643686,0.0186928504663734
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2015,0.0167014987049081,0.0145802049279814
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2016,0,0
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2017,0.00813364809408887,0.0218382422032082
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2018,-0.00489218881297523,0.0265600189463266
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),weighted by 2016 returns,2019,0.000338727204063147,0.0263609951765863
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),unweighted,2012,0.0296087858124472,0.0162792122840048
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),unweighted,2013,0.0263629186033977,0.0145359422781002
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),unweighted,2014,0.0259839471933631,0.0154660304188432
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),unweighted,2015,0.0105333219403623,0.00918192902325562
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),unweighted,2016,0,0
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),unweighted,2017,0.00229564637201277,0.0111115909574795
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),unweighted,2018,0.0157125566724764,0.0160420852391603
+"base 2016 + FL, TX shift",(c) Share of returns with AGI $1m or more (pp),unweighted,2019,0.019796290201015,0.0167702349423654
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",weighted by 2016 returns,2012,9.69435133218162,5.98582177602076
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",weighted by 2016 returns,2013,6.63000246441337,5.94781348415639
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",weighted by 2016 returns,2014,8.38458590361608,5.62051813910027
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",weighted by 2016 returns,2015,5.97635626565444,3.821308249148
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",weighted by 2016 returns,2016,0,0
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",weighted by 2016 returns,2017,10.6053653420993,5.65546350773459
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",weighted by 2016 returns,2018,9.00030877396439,5.90564078950339
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",weighted by 2016 returns,2019,11.8698069224086,6.91202897355539
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",unweighted,2012,8.44106200854524,6.02773401202845
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",unweighted,2013,6.5129261461817,5.34628363025546
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",unweighted,2014,8.28538439780712,5.10725348103232
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",unweighted,2015,5.74004276356014,3.06171815301515
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",unweighted,2016,0,0
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",unweighted,2017,2.48149699063091,2.81132759301217
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",unweighted,2018,5.74064445880435,3.21772081654626
+"base 2016 + FL, TX shift","(d) Log returns, AGI $500k or more",unweighted,2019,7.88879573705236,3.60319592768462

@@ -1,0 +1,40 @@
+Gravity residuals (model 3, log points) vs the pair differential (destination - origin) in the TY2017 -> TY2018 change of the effective
+state income tax rate; 2417 pairs of 50 states, 2012-2019. dR by state: mean 0.59 pp, SD 0.32, range 0.02 to 1.22; pair differential SD 0.45 pp
+
+cor: correlation across pairs within the year; slope: log points of flow per pp of differential (SE clustered by origin and destination)
+    measure        weight     y    cor  slope    se
+     <char>        <char> <int>  <num>  <num> <num>
+ 1:    rate    unweighted  2012 -0.061 -0.100 0.141
+ 2:    rate    unweighted  2013 -0.054 -0.088 0.142
+ 3:    rate    unweighted  2014 -0.073 -0.122 0.144
+ 4:    rate    unweighted  2015 -0.070 -0.119 0.146
+ 5:    rate    unweighted  2016 -0.068 -0.114 0.141
+ 6:    rate    unweighted  2017 -0.058 -0.095 0.137
+ 7:    rate    unweighted  2018 -0.059 -0.097 0.137
+ 8:    rate    unweighted  2019 -0.072 -0.118 0.136
+ 9:    rate flow-weighted  2012 -0.110 -0.157 0.195
+10:    rate flow-weighted  2013 -0.125 -0.180 0.187
+11:    rate flow-weighted  2014 -0.166 -0.239 0.182
+12:    rate flow-weighted  2015 -0.150 -0.219 0.189
+13:    rate flow-weighted  2016 -0.170 -0.245 0.181
+14:    rate flow-weighted  2017 -0.174 -0.249 0.179
+15:    rate flow-weighted  2018 -0.165 -0.234 0.180
+16:    rate flow-weighted  2019 -0.180 -0.254 0.178
+17: subsidy    unweighted  2012 -0.059 -0.115 0.167
+18: subsidy    unweighted  2013 -0.050 -0.099 0.167
+19: subsidy    unweighted  2014 -0.067 -0.133 0.170
+20: subsidy    unweighted  2015 -0.070 -0.142 0.173
+21: subsidy    unweighted  2016 -0.050 -0.100 0.168
+22: subsidy    unweighted  2017 -0.034 -0.066 0.166
+23: subsidy    unweighted  2018 -0.045 -0.088 0.163
+24: subsidy    unweighted  2019 -0.061 -0.119 0.162
+25: subsidy flow-weighted  2012 -0.105 -0.169 0.225
+26: subsidy flow-weighted  2013 -0.119 -0.192 0.216
+27: subsidy flow-weighted  2014 -0.158 -0.256 0.210
+28: subsidy flow-weighted  2015 -0.144 -0.236 0.214
+29: subsidy flow-weighted  2016 -0.158 -0.257 0.208
+30: subsidy flow-weighted  2017 -0.159 -0.256 0.209
+31: subsidy flow-weighted  2018 -0.154 -0.246 0.209
+32: subsidy flow-weighted  2019 -0.169 -0.270 0.205
+    measure        weight     y    cor  slope    se
+     <char>        <char> <int>  <num>  <num> <num>
