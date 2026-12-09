@@ -1,0 +1,100 @@
+State TWFE of the stock of filers on dR x post, TY2012-2019, ref 2017, state + year FE, SE clustered by state (script 30 of exposure_did, branch migration-flow-stability)
+Source: HT2 = Historic Table 2; county = SOI county files summed by state. Treatment: s19 = exposure_did script 19 dR; county = our tau, AGI-weighted over counties.
+
+Data check, returns: county sums vs HT2 (% difference, all states)
+       y all_pct all_maxabs_state_pct r200_pct r200_maxabs_state_pct
+   <int>   <num>                <num>    <num>                 <num>
+1:  2012  -0.044                0.771   -0.097                 1.368
+2:  2013  -0.008                0.136   -0.036                 1.323
+3:  2014   0.000                0.076   -0.023                 0.886
+4:  2015   0.002                0.081   -0.022                 0.636
+5:  2016  -0.001                0.050   -0.026                 1.245
+6:  2017  -0.006                0.085   -0.045                 1.181
+7:  2018  -0.003                0.063   -0.028                 0.731
+8:  2019  -0.007                0.036   -0.026                 0.670
+Largest state gaps in all returns (%, county sums vs HT2):
+       st     y    pct
+   <char> <int>  <num>
+1:     WV  2012 -0.771
+2:     SD  2012 -0.395
+3:     OK  2012 -0.303
+4:     WY  2012 -0.259
+5:     KY  2012 -0.172
+6:     ND  2012 -0.136
+7:     SD  2013 -0.136
+8:     MA  2012 -0.097
+County sums minus the county files' own state rows (counts are rounded to tens): all returns +0.0080% overall, max |diff| 1190 returns; $200k+ +0.0190% overall, range -0.075% to +0.462% by state-year; folded county $200k+ cells 1375
+
+Treatments (pp): s19 dR mean 0.591, SD 0.322 (weighted mean 0.619); county dR mean 0.689, SD 0.458 (weighted mean 0.832); correlation 0.865 (weighted 0.928)
+        st dR_s19 dR_county   diff
+    <char>  <num>     <num>  <num>
+ 1:     NY  1.220     1.946  0.726
+ 2:     CA  1.021     1.698  0.677
+ 3:     CT  0.939     1.524  0.585
+ 4:     IN  1.178     0.632 -0.546
+ 5:     MD  0.892     1.310  0.418
+ 6:     IL  0.776     1.174  0.398
+ 7:     NJ  0.907     1.284  0.378
+ 8:     DE  1.209     0.839 -0.370
+ 9:     OR  1.007     1.371  0.364
+10:     NC  0.456     0.794  0.339
+
+Pooled coefficient on dR x (year >= 2018), per pp; columns = outcome source / treatment
+Key: <outcome, sm, weight>
+                            outcome                  sm       weight
+                             <char>              <char>       <char>
+1:             (a) Log returns, all 48 states, no FL TX 2016 returns
+2:             (a) Log returns, all           50 states 2016 returns
+3:      (b) Log returns, AGI $200k+ 48 states, no FL TX 2016 returns
+4:      (b) Log returns, AGI $200k+           50 states 2016 returns
+5: (c) $200k+ share of returns (pp) 48 states, no FL TX 2016 returns
+6: (c) $200k+ share of returns (pp)           50 states 2016 returns
+             HT2 / s19        county / s19       HT2 / county
+                <char>              <char>             <char>
+1:    -0.0195 (0.0130)    -0.0195 (0.0130)   -0.0106 (0.0086)
+2: -0.0366 (0.0106)*** -0.0366 (0.0106)*** -0.0209 (0.0082)**
+3:    -0.0628 (0.0436)    -0.0629 (0.0435)   -0.0318 (0.0284)
+4:    -0.0490 (0.0341)    -0.0491 (0.0340)   -0.0283 (0.0225)
+5:    +0.3809 (0.4140)    +0.3810 (0.4140)   +0.3728 (0.2310)
+6:    +0.3543 (0.2653)    +0.3538 (0.2653) +0.3178 (0.1612)**
+      county / county
+               <char>
+1:   -0.0106 (0.0086)
+2: -0.0209 (0.0082)**
+3:   -0.0320 (0.0284)
+4:   -0.0285 (0.0225)
+5:   +0.3728 (0.2311)
+6: +0.3175 (0.1613)**
+
+Event study, (a) log returns, weighted by 2016 returns, per pp of dR, ref 2017
+Key: <sm, col>
+                    sm             col             2012             2013
+                <char>          <char>           <char>           <char>
+1: 48 states, no FL TX    HT2 / county -0.0032 (0.0116) +0.0004 (0.0094)
+2: 48 states, no FL TX       HT2 / s19 -0.0001 (0.0186) +0.0045 (0.0149)
+3: 48 states, no FL TX county / county -0.0029 (0.0115) +0.0004 (0.0094)
+4: 48 states, no FL TX    county / s19 +0.0004 (0.0184) +0.0045 (0.0149)
+5:           50 states    HT2 / county +0.0128 (0.0116) +0.0117 (0.0098)
+6:           50 states       HT2 / s19 +0.0268 (0.0161) +0.0228 (0.0139)
+7:           50 states county / county +0.0130 (0.0116) +0.0117 (0.0098)
+8:           50 states    county / s19 +0.0269 (0.0160) +0.0226 (0.0139)
+               2014             2015             2016             2018
+             <char>           <char>           <char>           <char>
+1: +0.0024 (0.0075) +0.0037 (0.0043) +0.0014 (0.0020) -0.0031 (0.0014)
+2: +0.0077 (0.0119) +0.0081 (0.0069) +0.0028 (0.0030) -0.0049 (0.0025)
+3: +0.0024 (0.0075) +0.0036 (0.0043) +0.0014 (0.0020) -0.0031 (0.0014)
+4: +0.0076 (0.0119) +0.0080 (0.0069) +0.0027 (0.0030) -0.0049 (0.0025)
+5: +0.0129 (0.0085) +0.0118 (0.0058) +0.0105 (0.0050) -0.0025 (0.0010)
+6: +0.0244 (0.0123) +0.0213 (0.0084) +0.0186 (0.0075) -0.0038 (0.0016)
+7: +0.0128 (0.0085) +0.0117 (0.0058) +0.0104 (0.0050) -0.0025 (0.0010)
+8: +0.0242 (0.0123) +0.0211 (0.0084) +0.0184 (0.0075) -0.0039 (0.0017)
+               2019
+             <char>
+1: -0.0165 (0.0057)
+2: -0.0264 (0.0082)
+3: -0.0164 (0.0057)
+4: -0.0263 (0.0082)
+5: -0.0194 (0.0052)
+6: -0.0314 (0.0068)
+7: -0.0195 (0.0052)
+8: -0.0315 (0.0069)

@@ -1,0 +1,32 @@
+37700 of 37700 county-year fits in 25.1 min (8 cores); failed: 0
+Fit by year (median / max over counties): largest gap in bin shares, largest |log(fitted / SOI bin mean)|; top bin mean fitted / SOI; alpha; county-years with < 3 bins
+     year  fits share_gap_med share_gap_max logmean_gap_med logmean_gap_p99
+    <int> <int>         <num>         <num>           <num>           <num>
+ 1:  2011  3142        0.0130        0.0822           0.129           0.296
+ 2:  2012  3142        0.0209        0.0751           0.110           0.284
+ 3:  2013  3141        0.0195        0.0765           0.108           0.268
+ 4:  2014  3141        0.0189        0.0628           0.103           0.252
+ 5:  2015  3141        0.0180        0.0718           0.100           0.254
+ 6:  2016  3141        0.0167        0.0663           0.100           0.261
+ 7:  2017  3141        0.0162        0.0791           0.096           0.242
+ 8:  2018  3141        0.0160        0.0591           0.092           0.229
+ 9:  2019  3142        0.0150        0.0600           0.087           0.240
+10:  2020  3142        0.0143        0.0689           0.081           0.281
+11:  2021  3143        0.0158        0.0698           0.070           0.208
+12:  2022  3143        0.0160        0.0554           0.071           0.202
+    top_ratio_med top_ratio_p01 alpha_med alpha_p01 lt3_bins
+            <num>         <num>     <num>     <num>    <int>
+ 1:         0.914         0.747      2.27      1.27        3
+ 2:         0.918         0.758      2.06      1.29        1
+ 3:         0.920         0.766      2.30      1.36        1
+ 4:         0.925         0.780      2.21      1.32        1
+ 5:         0.925         0.780      2.25      1.35        1
+ 6:         0.925         0.776      2.30      1.38        1
+ 7:         0.929         0.796      2.33      1.39        1
+ 8:         0.934         0.808      2.30      1.36        1
+ 9:         0.936         0.813      2.31      1.40        1
+10:         0.941         0.829      2.19      1.35        1
+11:         0.951         0.852      2.00      1.27        1
+12:         0.952         0.854      2.08      1.32        1
+Points: mean / SOI bin mean (adjusted bins) in [1.000000, 1.000000]; all inside their bin: TRUE; bins not adjusted: 683 (mean not usable 650, SOI mean outside the bin 33)
+Adjustment (share of the way to a bound, or scale - 1): median |.| 0.037, p95 0.256, p99 0.521, max 4.244

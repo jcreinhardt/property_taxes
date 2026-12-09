@@ -1,0 +1,106 @@
+SOI county x AGI class from the state Excel files (19_county_agi_excel.py)
+starred zero = 0 in the '**' number format (folded into another class of the county) -> NA; starred cells holding a value keep it; '.' (TX 2014-15) -> NA; plain zeros kept.
+Stars are unreliable in a few files: IA 2015 (stars on 5,879 nonzero cells, too few on zeros), AK 2021 (1,121 nonzero starred), NE 2014 (449 nonzero counts starred), TX 2021 (26 empty classes, N1 = 0, without star).
+
+2011: 69 variables (12 Excel columns in another order than the CSV, matched by value); rows 25544 (3193 total rows, 22351 class rows; class rows without FIPS code 1); 7 classes (Under $1 | $1 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more)
+  vs CSV: class rows 22351 matched, 0 not in the CSV, 0 CSV rows not in the Excel files []; cells compared 1542219, value mismatches 2; starred cells where the CSV is 0.0001 198175, other nonzero 0; text cells where the CSV is nonzero 0
+    MN 003 stub 1 N07220: excel 10.0 csv 1.0001
+    MN 003 stub 1 A07220: excel 50.0 csv 5.0001
+  starred cells 198177; of them holding a nonzero value (kept) 2 (MN 2); unstarred text cells (-> NA) 0 ()
+  county class rows, starred zero (NA) / plain zero: N1 372/5, MARS2 717/6, N2 373/5, NUMDEP 1240/9, A00100 371/5, A00200 1050/5, A00300 688/5, A00600 1650/6, A01000 1339/5, A02300 6317/1006, A18425 2603/2990
+2012: 72 variables (0 Excel columns in another order than the CSV, matched by value); rows 28737 (3193 total rows, 25544 class rows; class rows without FIPS code 1); 8 classes (Under $1 | $1 under $10,000 | $10,000 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more)
+  vs CSV: class rows 25544 matched, 0 not in the CSV, 0 CSV rows not in the Excel files []; cells compared 1839168, value mismatches 0; starred cells where the CSV is 0.0001 0, other nonzero 0; text cells where the CSV is nonzero 0
+  starred cells 194385; of them holding a nonzero value (kept) 0 (); unstarred text cells (-> NA) 0 ()
+  county class rows, starred zero (NA) / plain zero: N1 273/9, MARS2 689/16, N2 274/9, NUMDEP 1250/16, A00100 273/9, A00200 1035/11, A00300 716/24, A00600 1793/53, A01000 1518/47, A02300 6385/1598, A18425 2851/4645
+2013: 110 variables (0 Excel columns in another order than the CSV, matched by value); rows 28737 (3193 total rows, 25544 class rows; class rows without FIPS code 1); 8 classes (Under $1 | $1 under $10,000 | $10,000 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more)
+  vs CSV: class rows 25544 matched, 0 not in the CSV, 0 CSV rows not in the Excel files []; cells compared 2809840, value mismatches 0; starred cells where the CSV is 0.0001 0, other nonzero 0; text cells where the CSV is nonzero 0
+  starred cells 317331; of them holding a nonzero value (kept) 0 (); unstarred text cells (-> NA) 0 ()
+  county class rows, starred zero (NA) / plain zero: N1 274/10, MARS2 674/18, N2 273/11, NUMDEP 1237/23, A00100 274/10, A00200 1021/21, A00300 747/25, A00600 1876/52, A01000 1423/61, A02300 6444/1927, A18425 2869/4651
+2014: 123 variables (0 Excel columns in another order than the CSV, matched by value); rows 28728 (3192 total rows, 25536 class rows; class rows without FIPS code 1); 8 classes (Under $1 | $1 under $10,000 | $10,000 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more)
+  vs CSV: class rows 25536 matched, 0 not in the CSV, 0 CSV rows not in the Excel files []; cells compared 3140928, value mismatches 814; starred cells where the CSV is 0.0001 0, other nonzero 1; text cells where the CSV is nonzero 0
+    KS 000 stub 1 A02650: excel -1159777.0 csv -1164780.0
+    KS 000 stub 2 A02650: excel 1084737.0 csv 1084673.0
+    KS 000 stub 3 A02650: excel 4852705.0 csv 4852706.0
+    KS 000 stub 4 A02650: excel 11791558.0 csv 11791563.0
+    KS 000 stub 5 A02650: excel 11790389.0 csv 11790383.0
+    KS 000 stub 6 A02650: excel 10925278.0 csv 10925112.0
+    KS 000 stub 7 A02650: excel 21143943.0 csv 21143931.0
+    KS 000 stub 8 A02650: excel 24382462.0 csv 24378813.0
+    KS 001 stub 8 A02650: excel 41640.0 csv 40544.0
+    KS 003 stub 1 A02650: excel -2745.0 csv -2798.0
+  starred cells 427507; of them holding a nonzero value (kept) 579 (CO 1, FL 1, GA 1, IL 1, KY 2, NE 560, SD 1, TN 1, TX 4, VA 4, WV 3); unstarred text cells (-> NA) 246 ('._TX' 246)
+  county class rows, starred zero (NA) / plain zero: N1 241/0, MARS2 600/51, N2 241/0, NUMDEP 1140/87, A00100 241/0, A00200 1019/9, A00300 778/14, A00600 1898/37, A01000 1425/38, A02300 6621/2361, A18425 3068/4759
+2015: 127 variables (0 Excel columns in another order than the CSV, matched by value); rows 28728 (3192 total rows, 25536 class rows; class rows without FIPS code 1); 8 classes (Under $1 | $1 under $10,000 | $10,000 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more)
+  vs CSV: class rows 25536 matched, 0 not in the CSV, 0 CSV rows not in the Excel files []; cells compared 3243072, value mismatches 0; starred cells where the CSV is 0.0001 0, other nonzero 0; text cells where the CSV is nonzero 0
+  starred cells 442334; of them holding a nonzero value (kept) 6967 (IA 6967); unstarred text cells (-> NA) 254 ('._TX' 254)
+  county class rows, starred zero (NA) / plain zero: N1 251/0, MARS2 584/8, N2 251/0, NUMDEP 1113/15, ELDERLY 766/12, A00100 251/0, A00200 951/7, A00300 730/16, A00600 1807/41, A01000 1387/56, A02300 6735/2534, A18425 3005/4664
+2016: 143 variables (0 Excel columns in another order than the CSV, matched by value); rows 28728 (3192 total rows, 25536 class rows; class rows without FIPS code 1); 8 classes (Under $1 | $1 under $10,000 | $10,000 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more)
+  vs CSV: class rows 25536 matched, 0 not in the CSV, 0 CSV rows not in the Excel files []; cells compared 3651648, value mismatches 55; starred cells where the CSV is 0.0001 0, other nonzero 0; text cells where the CSV is nonzero 0
+    AK 000 stub 1 SCHF: excel 124.0003 csv 120.0
+    AK 000 stub 2 SCHF: excel 33.0005 csv 30.0
+    AK 000 stub 3 SCHF: excel 113.0004 csv 110.0
+    AK 000 stub 4 SCHF: excel 176.0004 csv 180.0
+    AK 000 stub 4 N21020: excel 96.0004 csv 100.0
+    AK 000 stub 5 SCHF: excel 166.0004 csv 170.0
+    AK 000 stub 5 N21020: excel 171.0002 csv 170.0
+    AK 000 stub 6 SCHF: excel 175.0003 csv 180.0
+    AK 000 stub 6 N21020: excel 123.0003 csv 120.0
+    AK 000 stub 7 N21020: excel 3810.0 csv 380.0
+  starred cells 496835; of them holding a nonzero value (kept) 2 (AK 2); unstarred text cells (-> NA) 0 ()
+  county class rows, starred zero (NA) / plain zero: N1 266/3, MARS2 558/13, N2 267/3, NUMDEP 1082/16, ELDERLY 754/14, A00100 266/3, A00200 860/14, A00300 684/22, A00600 1712/47, A01000 1361/81, A02300 6919/2632, A18425 2951/4655
+2017: 149 variables (0 Excel columns in another order than the CSV, matched by value); rows 28728 (3192 total rows, 25536 class rows; class rows without FIPS code 1); 8 classes (Under $1 | $1 under $10,000 | $10,000 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more)
+  vs CSV: class rows 25536 matched, 0 not in the CSV, 0 CSV rows not in the Excel files []; cells compared 3804864, value mismatches 0; starred cells where the CSV is 0.0001 0, other nonzero 0; text cells where the CSV is nonzero 0
+  starred cells 520765; of them holding a nonzero value (kept) 0 (); unstarred text cells (-> NA) 0 ()
+  county class rows, starred zero (NA) / plain zero: N1 251/2, MARS2 563/10, N2 251/2, NUMDEP 1075/5, ELDERLY 684/9, A00100 251/2, A00200 887/4, A00300 684/17, A00600 1707/43, A01000 1316/62, A02300 7078/2766, A18425 2988/4702
+2018: 149 variables (0 Excel columns in another order than the CSV, matched by value); rows 28728 (3192 total rows, 25536 class rows; class rows without FIPS code 1); 8 classes (Under $1 | $1 under $10,000 | $10,000 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more)
+  vs CSV: class rows 25536 matched, 0 not in the CSV, 0 CSV rows not in the Excel files []; cells compared 3804864, value mismatches 0; starred cells where the CSV is 0.0001 0, other nonzero 0; text cells where the CSV is nonzero 0
+  starred cells 490526; of them holding a nonzero value (kept) 0 (); unstarred text cells (-> NA) 0 ()
+  county class rows, starred zero (NA) / plain zero: N1 209/2, MARS2 536/2, N2 210/2, NUMDEP 1045/9, ELDERLY 623/9, A00100 209/2, A00200 860/4, A00300 637/17, A00600 1741/51, A01000 1367/56, A01750 1384/35, A02300 5805/5098, A18425 4647/6765, A18460 4231/4168
+2019: 148 variables (0 Excel columns in another order than the CSV, matched by value); rows 28737 (3193 total rows, 25544 class rows; class rows without FIPS code 1); 8 classes (Under $1 | $1 under $10,000 | $10,000 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more)
+  vs CSV: class rows 25544 matched, 0 not in the CSV, 0 CSV rows not in the Excel files []; cells compared 3780512, value mismatches 428; starred cells where the CSV is 0.0001 0, other nonzero 0; text cells where the CSV is nonzero 0
+    AL 011 stub 8 A02650: excel 86740.0 csv 8674.0001
+    AL 063 stub 8 A02650: excel 70770.0 csv 7077.0001
+    AL 087 stub 8 A02650: excel 200100.0 csv 20010.0001
+    AL 119 stub 8 A02650: excel 205600.0 csv 20560.0001
+    AK 016 stub 2 A02650: excel 4800.0 csv 480.0001
+    AK 066 stub 8 A02650: excel 91250.0 csv 9125.0001
+    AK 068 stub 8 A02650: excel 118070.0 csv 11807.0001
+    AK 070 stub 8 A02650: excel 147260.0 csv 14726.0001
+    AK 100 stub 8 A02650: excel 185430.0 csv 18543.0001
+    AK 105 stub 8 A02650: excel 91130.0 csv 9113.0001
+  starred cells 490612; of them holding a nonzero value (kept) 428 (AL 4, AK 11, AZ 2, AR 12, CA 5, CO 16, FL 3, GA 34, ID 10, IL 4, IN 3, IA 4, KS 17, KY 26, LA 1, MI 8, MN 2, MS 13, MO 18, MT 22, NE 30, NV 9, NM 9, NY 1, NC 4, ND 19, OH 2, OK 9, OR 7, PA 2, SC 1, SD 17, TN 5, TX 57, UT 9, VT 1, VA 15, WA 2, WV 10, WI 3, WY 1); unstarred text cells (-> NA) 0 ()
+  county class rows, starred zero (NA) / plain zero: N1 180/1, MARS2 521/1, N2 182/1, ELDERLY 586/8, A00100 180/1, A00200 818/2, A00300 599/16, A00600 1794/50, A01000 1384/58, A02300 5836/5133, A18425 4711/6940, A18460 4347/4227
+2020: 161 variables (0 Excel columns in another order than the CSV, matched by value); rows 28737 (3193 total rows, 25544 class rows; class rows without FIPS code 1); 8 classes (Under $1 | $1 under $10,000 | $10,000 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more)
+  vs CSV: class rows 25544 matched, 0 not in the CSV, 0 CSV rows not in the Excel files []; cells compared 4112584, value mismatches 206; starred cells where the CSV is 0.0001 0, other nonzero 0; text cells where the CSV is nonzero 0
+    AL 000 stub 4 SCHF: excel 70000.0 csv 7000.0001
+    AL 063 stub 8 A02650: excel 106690.0 csv 10669.0001
+    AL 105 stub 8 A02650: excel 64940.0 csv 6494.0001
+    AK 066 stub 8 A02650: excel 103130.0 csv 10313.0001
+    AK 068 stub 2 A02650: excel 4960.0 csv 496.0001
+    AK 070 stub 8 A02650: excel 147350.0 csv 14735.0001
+    AK 100 stub 8 A02650: excel 158850.0 csv 15885.0001
+    AK 105 stub 8 A02650: excel 83220.0 csv 8322.0001
+    AK 275 stub 8 A02650: excel 76640.0 csv 7664.0001
+    AK 282 stub 4 A02650: excel 27890.0 csv 2789.0001
+  starred cells 512405; of them holding a nonzero value (kept) 206 (AL 3, AK 9, AZ 1, AR 4, CA 2, CO 7, DE 1, FL 1, GA 13, ID 3, IL 4, IN 1, KS 7, KY 10, LA 1, ME 2, MD 3, MA 1, MI 1, MS 6, MO 7, MT 8, NE 23, NV 5, NJ 1, NM 5, ND 10, OK 6, OR 3, PA 1, RI 2, SC 1, SD 7, TN 2, TX 30, UT 1, VT 3, VA 5, WA 1, WV 4, WI 1); unstarred text cells (-> NA) 0 ()
+  county class rows, starred zero (NA) / plain zero: N1 134/0, MARS2 400/8, N2 134/0, ELDERLY 473/8, A00100 134/0, A00200 645/3, A00300 475/23, A00600 1518/47, A01000 1212/59, A02300 3809/933, A18425 4845/7064, A18460 4405/4382
+2021: 163 variables (0 Excel columns in another order than the CSV, matched by value); rows 28746 (3194 total rows, 25552 class rows; class rows without FIPS code 1); 8 classes (Under $1 | $1 under $10,000 | $10,000 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more)
+  vs CSV: class rows 25552 matched, 0 not in the CSV, 0 CSV rows not in the Excel files []; cells compared 4164976, value mismatches 444; starred cells where the CSV is 0.0001 0, other nonzero 0; text cells where the CSV is nonzero 0
+    AL 000 stub 1 SCHF: excel 30730.0 csv 3073.0001
+    AL 011 stub 8 A02650: excel 197510.0 csv 19751.0001
+    AL 063 stub 8 A02650: excel 112190.0 csv 11219.0001
+    AL 105 stub 8 A02650: excel 102530.0 csv 10253.0001
+    AK 013 stub 8 A02650: excel 69010.0 csv 6901.0001
+    AK 016 stub 3 A02650: excel 36160.0 csv 3616.0001
+    AK 016 stub 6 A02650: excel 150050.0 csv 15005.0001
+    AK 060 stub 8 A02650: excel 61270.0 csv 6127.0001
+    AK 066 stub 8 A02650: excel 177230.0 csv 17723.0001
+    AK 068 stub 2 A02650: excel 3920.0 csv 392.0001
+  starred cells 483659; of them holding a nonzero value (kept) 1606 (AL 4, AK 1219, AZ 3, AR 9, CA 5, CO 13, CT 2, DE 34, FL 2, GA 26, ID 10, IL 3, IN 2, IA 1, KS 16, KY 21, ME 3, MD 1, MA 2, MI 4, MS 14, MO 10, MT 30, NE 44, NV 12, NH 2, NJ 1, NM 9, NC 1, ND 15, OK 12, OR 8, PA 3, RI 1, SC 1, SD 28, TN 3, UT 6, VT 4, VA 8, WA 3, WV 7, WI 2, WY 2); unstarred text cells (-> NA) 0 ()
+  county class rows, starred zero (NA) / plain zero: N1 69/27, MARS2 408/104, N2 70/27, ELDERLY 328/94, A00100 69/27, A00200 769/124, A00300 486/134, A00600 1592/316, A01000 1047/271, A02300 4693/2848, A18425 4588/7536, A18460 4123/4880
+2022: 161 variables (0 Excel columns in another order than the CSV, matched by value); rows 28746 (3194 total rows, 25552 class rows; class rows without FIPS code 1); 8 classes (Under $1 | $1 under $10,000 | $10,000 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more)
+  vs CSV: class rows 25552 matched, 0 not in the CSV, 0 CSV rows not in the Excel files []; cells compared 4113872, value mismatches 0; starred cells where the CSV is 0.0001 0, other nonzero 0; text cells where the CSV is nonzero 0
+  starred cells 548383; of them holding a nonzero value (kept) 32 (IN 2, KY 30); unstarred text cells (-> NA) 0 ()
+  county class rows, starred zero (NA) / plain zero: N1 149/2, MARS2 547/8, N2 149/2, ELDERLY 433/8, A00100 149/3, A00200 856/3, A00300 583/16, A00600 1817/44, A01000 1299/73, A02300 6477/4868, A18425 4892/7101, A18460 4447/4349
+
+wrote data/built/soi/county_agi_excel.csv.gz: 341624 rows x 202 columns; stars_unreliable = 1 in 4320 rows (NE 2014, IA 2015, AK 2021, TX 2021)

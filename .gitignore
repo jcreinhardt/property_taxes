@@ -15,3 +15,4 @@ output/validation/corelogic/grid_rate_differences_*.csv
 output/**/*_log.txt
 output/designs/acs_itemizer/03_cells.csv
 output/designs/acs_itemizer/20_dyad_rates.csv
+output/validation/soi/02_county_vs_state_totals.csv

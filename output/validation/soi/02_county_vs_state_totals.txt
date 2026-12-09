@@ -1,0 +1,738 @@
+County files summed by state vs Historic Table 2 state totals, TY2012-2022, 50 states and DC, county totals (agi_stub 0)
+shortfall = 100 x (1 - county sum / state total); bound = most the starred (<20 returns) county cells can hide (19 returns per cell;
+amounts: x the state's mean amount per return with the item); rest = shortfall - bound (unmarked: dominance, rounding)
+
+County files' own state rows vs county sums: max |difference| 7.692% over all items, state-years (rounding)
+
+== amounts: median over years of the national shortfall (min, max), % of starred county cells, % of state-years with a shortfall above 1% / 5%
+      item                                            label     years short_med
+    <char>                                           <char>    <char>     <num>
+ 1: A19570                 amount: investment interest paid 2016-2022     10.02
+ 2: A20950       amount: other non-limited misc. deductions 2017-2022      8.01
+ 3: A03240 amount: domestic production activities deduction 2013-2017      6.66
+ 4: A21020                                    amount: 21020 2016-2016      5.86
+ 5: A19500    amount: mortgage interest to personal sellers 2016-2022      4.66
+ 6: A07300                       amount: foreign tax credit 2013-2022      4.36
+ 7: A19530                        amount: deductible points 2016-2022      4.10
+ 8: A00300                         amount: taxable interest 2012-2022      2.53
+ 9: A11450   amount: qualified sick and family leave credit 2020-2021      2.45
+10: A00400                      amount: tax-exempt interest 2022-2022      2.27
+11: A09600                                      amount: AMT 2012-2022      2.24
+12: A01000                         amount: net capital gain 2012-2022      2.11
+13: A12000                     amount: overpayment credited 2017-2022      1.96
+14: A19700                 amount: charitable contributions 2012-2022      1.95
+15: A11530                    amount: refundable CTC (2021) 2021-2021      1.90
+16: A07260                amount: residential energy credit 2012-2022      1.84
+17: A11560                   amount: net premium tax credit 2014-2022      1.83
+18: A00650                      amount: qualified dividends 2012-2022      1.79
+19: A03300           amount: self-employed retirement plans 2012-2022      1.75
+20: A19550              amount: mortgage insurance premiums 2016-2021      1.68
+21: A05780                                    amount: 05780 2014-2022      1.62
+22: A85300                amount: net investment income tax 2013-2022      1.35
+23: A25870                amount: rental and royalty income 2022-2022      1.34
+24: A00600                       amount: ordinary dividends 2012-2022      1.32
+25: A00700              amount: state and local tax refunds 2013-2022      1.24
+26: A04475                                    amount: 04475 2018-2022      0.98
+27: A18800                  amount: personal property taxes 2016-2022      0.96
+28: A18450                      amount: general sales taxes 2012-2022      0.93
+29: A07100                            amount: total credits 2012-2022      0.86
+30: A20800                                    amount: 20800 2016-2017      0.67
+31: A17000              amount: medical and dental expenses 2016-2022      0.65
+32: A11901                        amount: tax due at filing 2012-2022      0.65
+33: A03150                             amount: IRA payments 2013-2022      0.60
+34: A11900                                    amount: 11900 2017-2022      0.53
+35: A85530                  amount: additional Medicare tax 2014-2022      0.51
+36: A04470                      amount: itemized deductions 2012-2022      0.51
+37: A09750                      amount: health care payment 2014-2018      0.48
+38: A11902                    amount: overpayments refunded 2012-2022      0.46
+39: A18425             amount: state and local income taxes 2012-2022      0.45
+40: A26270                     amount: partnership / S-corp 2013-2022      0.36
+41: A01400                amount: taxable IRA distributions 2012-2022      0.26
+42: A02900                    amount: statutory adjustments 2013-2022      0.26
+43: A03230                                    amount: 03230 2013-2017      0.25
+44: A03220                        amount: educator expenses 2013-2022      0.24
+45: A03270           amount: self-employed health insurance 2013-2022      0.21
+46: A85775               amount: advance premium tax credit 2014-2022      0.20
+47: A10600                       amount: total tax payments 2013-2022      0.19
+48: A06500                               amount: income tax 2012-2022      0.18
+49: A10300                      amount: total tax liability 2012-2022      0.16
+50: A85770                       amount: premium tax credit 2014-2022      0.16
+51: A05800                amount: income tax before credits 2013-2022      0.16
+52: A11520              amount: refundable child tax credit 2021-2021      0.13
+53: A09400                      amount: self-employment tax 2013-2022      0.13
+54: A07180                        amount: child care credit 2012-2022      0.11
+55: A04800                           amount: taxable income 2012-2022      0.11
+56: A19300                   amount: mortgage interest paid 2012-2022      0.08
+57: A01750                    amount: IRA + pensions (2018) 2018-2018      0.08
+58: A01700                         amount: taxable pensions 2012-2022      0.07
+59: A18500                        amount: real estate taxes 2012-2022      0.07
+60: A07240                amount: retirement savings credit 2013-2022      0.06
+61: A11070              amount: additional child tax credit 2012-2022      0.06
+62: A10960                  amount: education credit (ref.) 2013-2022      0.06
+63: A03210                    amount: student loan interest 2013-2022      0.06
+64: A18300                               amount: taxes paid 2012-2022      0.05
+65: A59664                                    amount: 59664 2022-2022      0.04
+66: A02300                       amount: unemployment comp. 2012-2022      0.04
+67: A07230               amount: education credit (nonref.) 2013-2022      0.04
+68: A00200                                    amount: wages 2012-2022      0.03
+69: A18460                   amount: limited SALT deduction 2018-2022      0.03
+70: A10970                   amount: recovery rebate credit 2020-2021      0.02
+71: A59663                                    amount: 59663 2022-2022      0.02
+72: A07225                   amount: other dependent credit 2018-2022      0.02
+73: A02500                  amount: taxable Social Security 2012-2022      0.02
+74: A00100                                      amount: AGI 2012-2022      0.02
+75: A59661                                    amount: 59661 2022-2022      0.02
+76: A04200            amount: additional standard deduction 2018-2022      0.02
+77: A59720                     amount: EITC refundable part 2012-2022      0.02
+78: A59662                                    amount: 59662 2022-2022      0.01
+79: A02650                             amount: total income 2013-2022      0.01
+80: A59660                                     amount: EITC 2012-2022      0.01
+81: A02910                                    amount: 02910 2020-2021      0.01
+82: A07220                         amount: child tax credit 2012-2017      0.01
+83: A04100                 amount: basic standard deduction 2018-2022      0.01
+84: A10971                  amount: economic impact payment 2020-2021      0.01
+85: A04450                       amount: standard deduction 2018-2022      0.01
+86: A10973                                    amount: EIP 3 2020-2020      0.01
+87: A00900                 amount: business income (Sch. C) 2012-2022     -0.06
+      item                                            label     years short_med
+    <char>                                           <char>    <char>     <num>
+    short_min short_max bound_med rest_med starred_cty sy_gt1 sy_gt5
+        <num>     <num>     <num>    <num>       <num>  <num>  <num>
+ 1:      6.53     13.97         0    10.02           0  92.44  73.67
+ 2:      6.55      8.61         0     8.01           0  94.12  77.12
+ 3:      5.64      8.40         0     6.66           0  88.24  59.61
+ 4:      5.86      5.86         0     5.86           0  84.31  68.63
+ 5:      2.10      5.00         0     4.66           0  85.15  59.94
+ 6:      2.84      5.57         0     4.36           0  86.86  60.59
+ 7:      2.94      6.19         0     4.10           0  89.08  63.31
+ 8:      2.25      4.88         0     2.53           0  74.33  20.32
+ 9:      1.70      3.21         0     2.45           0  81.37  45.10
+10:      2.27      2.27         0     2.27           0  72.55  37.25
+11:      0.55     15.19         0     2.24           0  79.14  49.02
+12:      1.62      3.11         0     2.11           0  73.80  29.59
+13:      1.58      2.83         0     1.96           0  73.53  32.35
+14:      1.17      4.64         0     1.95           0  54.55  20.32
+15:      1.90      1.90         0     1.90           0  82.35  49.02
+16:      1.10      3.74         0     1.84           0  74.33  38.50
+17:      0.87      2.30         0     1.83           0  67.97  25.49
+18:      1.49      4.29         0     1.79           0  66.84  18.54
+19:      0.88      1.90         0     1.75           0  70.77  31.02
+20:      0.49      2.27         0     1.68           0  61.76  28.43
+21:      0.72      3.77         0     1.62           0  68.19  27.23
+22:      1.08      2.37         0     1.35           0  65.69  22.75
+23:      1.34      1.34         0     1.34           0  52.94   9.80
+24:      1.08      3.17         0     1.32           0  57.93  15.51
+25:      0.65      6.91         0     1.24           0  68.82  28.24
+26:      0.74      1.33         0     0.98           0  46.27   7.45
+27:      0.41      1.25         0     0.96           0  54.62  16.81
+28:      0.21      5.86         0     0.93           0  64.71  29.06
+29:      0.55      1.76         0     0.86           0  37.97   5.88
+30:      0.66      0.69         0     0.67           0  26.47   3.92
+31:      0.22      0.78         0     0.65           0  35.85   7.28
+32:      0.32      0.92         0     0.65           0  33.16   3.03
+33:      0.07      0.79         0     0.60           0  27.06   3.33
+34:      0.33      0.68         0     0.53           0  22.88   0.33
+35:      0.36      0.81         0     0.51           0  45.75   9.15
+36:      0.10      1.60         0     0.51           0  27.63   7.84
+37:      0.37      0.69         0     0.48           0  32.16   0.78
+38:      0.29      0.68         0     0.46           0  15.69   0.53
+39:      0.11      0.87         0     0.45           0  33.69   9.27
+40:      0.02      1.73         0     0.36           0  28.04   6.86
+41:      0.16      0.53         0     0.26           0  17.25   0.98
+42:      0.16      0.41         0     0.26           0   9.02   0.59
+43:      0.22      0.74         0     0.25           0  25.88   3.14
+44:      0.00      0.29         0     0.24           0  10.59   0.20
+45:      0.02      0.31         0     0.21           0  11.18   0.00
+46:      0.12      0.44         0     0.20           0  15.47   1.31
+47:      0.10      0.40         0     0.19           0   7.06   0.39
+48:      0.09      0.42         0     0.18           0   7.13   0.36
+49:      0.08      0.40         0     0.16           0   7.31   0.53
+50:      0.07      0.38         0     0.16           0  13.29   1.09
+51:      0.08      0.42         0     0.16           0   6.86   0.39
+52:      0.13      0.13         0     0.13           0   9.80   0.00
+53:      0.05      0.19         0     0.13           0   1.18   0.00
+54:      0.08      2.67         0     0.11           0  10.87   4.28
+55:      0.04      0.26         0     0.11           0   4.28   0.36
+56:      0.02      0.40         0     0.08           0   5.70   0.18
+57:      0.08      0.08         0     0.08           0   0.00   0.00
+58:      0.03      0.10         0     0.07           0   0.20   0.00
+59:      0.02      0.14         0     0.07           0   5.17   0.00
+60:      0.03      0.09         0     0.06           0   0.00   0.00
+61:      0.01      0.07         0     0.06           0   0.36   0.00
+62:      0.04      0.08         0     0.06           0   4.51   0.00
+63:      0.01      0.33         0     0.06           0   5.10   0.00
+64:      0.04      0.20         0     0.05           0   5.17   0.00
+65:      0.04      0.04         0     0.04           0   7.84   0.00
+66:      0.02      0.35         0     0.04           0   9.80   1.07
+67:      0.01      0.04         0     0.04           0   0.00   0.00
+68:      0.01      0.08         0     0.03           0   0.36   0.00
+69:      0.03      0.03         0     0.03           0   3.53   0.00
+70:      0.02      0.03         0     0.02           0   0.00   0.00
+71:      0.02      0.02         0     0.02           0   1.96   0.00
+72:      0.02      0.07         0     0.02           0   1.18   0.00
+73:      0.01      0.06         0     0.02           0   0.00   0.00
+74:     -0.03      0.16         0     0.02           0   1.96   0.18
+75:      0.02      0.02         0     0.02           0   0.00   0.00
+76:      0.01      0.02         0     0.02           0   0.00   0.00
+77:      0.01      0.08         0     0.02           0   0.53   0.00
+78:      0.01      0.01         0     0.01           0   0.00   0.00
+79:     -0.02      0.16         0     0.01           0   1.96   0.00
+80:      0.01      0.06         0     0.01           0   0.36   0.00
+81:      0.01      0.01         0     0.01           0   0.00   0.00
+82:      0.01      0.09         0     0.01           0   0.00   0.00
+83:      0.01      0.01         0     0.01           0   0.00   0.00
+84:      0.01      0.01         0     0.01           0   0.00   0.00
+85:      0.01      0.01         0     0.01           0   0.00   0.00
+86:      0.01      0.01         0     0.01           0   0.00   0.00
+87:     -0.43      0.28         0    -0.06           0  10.16   1.07
+    short_min short_max bound_med rest_med starred_cty sy_gt1 sy_gt5
+        <num>     <num>     <num>    <num>       <num>  <num>  <num>
+    max_state_year
+            <char>
+ 1: VT 2021: 62.6%
+ 2: AK 2020: 69.9%
+ 3: WV 2017: 49.1%
+ 4: MT 2016: 44.2%
+ 5: WV 2022: 68.4%
+ 6: ID 2017: 75.2%
+ 7: WV 2022: 61.8%
+ 8: NH 2012: 48.3%
+ 9: VT 2021: 70.0%
+10: UT 2022: 23.5%
+11: WV 2019: 85.3%
+12: AR 2020: 42.1%
+13: SD 2019: 28.6%
+14: WY 2012: 87.9%
+15: WY 2021: 56.1%
+16: ND 2018: 83.7%
+17: ND 2014: 36.6%
+18: HI 2022: 58.4%
+19: ND 2020: 33.5%
+20: SD 2021: 45.8%
+21: ND 2020: 32.9%
+22: MT 2022: 43.1%
+23:  MI 2022: 9.9%
+24: HI 2020: 51.9%
+25: SD 2022: 73.9%
+26: WI 2022: 16.1%
+27: ND 2020: 31.5%
+28: MN 2022: 81.7%
+29: ID 2021: 31.6%
+30: OR 2017: 29.0%
+31: ND 2021: 13.7%
+32: WY 2017: 16.6%
+33:  ND 2022: 8.6%
+34:  SD 2019: 5.8%
+35: WY 2017: 18.4%
+36: WY 2012: 65.2%
+37:  SD 2018: 6.6%
+38:  WA 2020: 6.3%
+39: SD 2022: 30.1%
+40: SD 2020: 20.2%
+41: WY 2020: 11.0%
+42: HI 2021: 13.9%
+43: SD 2013: 11.0%
+44:  ND 2021: 5.3%
+45:  WV 2021: 4.8%
+46:  ND 2014: 9.7%
+47:  MT 2022: 9.0%
+48: WY 2012: 16.2%
+49: WY 2012: 14.9%
+50: ND 2014: 11.1%
+51:  MT 2022: 7.8%
+52:  WV 2021: 3.5%
+53:  MT 2018: 1.7%
+54: WV 2021: 37.8%
+55: WY 2012: 17.7%
+56: SC 2013: 21.1%
+57:  SD 2018: 0.6%
+58:  ND 2020: 1.1%
+59:  WV 2015: 3.6%
+60:  ND 2013: 0.7%
+61:  ND 2022: 1.1%
+62:  AK 2022: 2.6%
+63:  AK 2022: 3.3%
+64:  WY 2012: 4.8%
+65:  ND 2022: 2.7%
+66: SD 2022: 10.7%
+67:  AK 2021: 0.9%
+68:  NH 2021: 3.4%
+69:  ND 2021: 1.4%
+70:  NE 2021: 0.5%
+71:  ND 2022: 1.2%
+72:  ND 2021: 1.4%
+73:  WV 2012: 1.0%
+74: WY 2012: 23.8%
+75:  NE 2022: 0.5%
+76:  SD 2018: 0.1%
+77:  CO 2013: 4.3%
+78:  SD 2022: 0.5%
+79:  MT 2022: 4.9%
+80:  SD 2022: 1.1%
+81:  MT 2020: 0.1%
+82:  WV 2012: 0.9%
+83:  AR 2018: 0.1%
+84:  TX 2021: 0.0%
+85:  AR 2018: 0.1%
+86:  MT 2020: 0.0%
+87:  NH 2019: 8.8%
+    max_state_year
+            <char>
+
+== counts: median over years of the national shortfall (min, max), % of starred county cells, % of state-years with a shortfall above 1% / 5%
+      item                                           label     years short_med
+    <char>                                          <char>    <char>     <num>
+ 1: N19500    count: mortgage interest to personal sellers 2016-2022      4.99
+ 2: N19570                 count: investment interest paid 2016-2022      2.54
+ 3: N03240 count: domestic production activities deduction 2013-2017      2.20
+ 4: N20950       count: other non-limited misc. deductions 2017-2022      1.96
+ 5: N03300           count: self-employed retirement plans 2012-2022      1.87
+ 6: N11450   count: qualified sick and family leave credit 2020-2021      1.80
+ 7: N19530                        count: deductible points 2016-2022      1.79
+ 8: N11530                    count: refundable CTC (2021) 2021-2021      1.59
+ 9: N21020                                    count: 21020 2016-2016      1.21
+10: N19550              count: mortgage insurance premiums 2016-2021      0.67
+11: N09600                                      count: AMT 2012-2022      0.44
+12: N85530                  count: additional Medicare tax 2014-2022      0.36
+13: N11560                   count: net premium tax credit 2014-2022      0.31
+14: N05780                                    count: 05780 2014-2022      0.27
+15: N07260                count: residential energy credit 2012-2022      0.26
+16: N03150                             count: IRA payments 2013-2022      0.23
+17: N85300                count: net investment income tax 2013-2022      0.17
+18: N12000                     count: overpayment credited 2017-2022      0.17
+19: N18800                  count: personal property taxes 2016-2022      0.12
+20: N00400                      count: tax-exempt interest 2022-2022      0.11
+21: N17000              count: medical and dental expenses 2016-2022      0.09
+22: N03220                        count: educator expenses 2013-2022      0.08
+23: N03230                                    count: 03230 2013-2017      0.08
+24: N07300                       count: foreign tax credit 2013-2022      0.08
+25: N09750                      count: health care payment 2014-2018      0.05
+26: N18425             count: state and local income taxes 2012-2022      0.04
+27: N11520              count: refundable child tax credit 2021-2021      0.03
+28: N18450                      count: general sales taxes 2012-2022      0.03
+29: N00700              count: state and local tax refunds 2013-2022      0.02
+30: N19300                   count: mortgage interest paid 2012-2022      0.02
+31: N19700                 count: charitable contributions 2012-2022      0.01
+32: N18500                        count: real estate taxes 2012-2022      0.01
+33: N85775               count: advance premium tax credit 2014-2022      0.01
+34: N06500                               count: income tax 2012-2022      0.01
+35: N05800                count: income tax before credits 2013-2022      0.00
+36: N07100                            count: total credits 2012-2022      0.00
+37: N04800                           count: taxable income 2012-2022      0.00
+38:     N1                                         returns 2012-2022      0.00
+39: N04100                 count: basic standard deduction 2018-2022      0.00
+40: N04450                       count: standard deduction 2018-2022      0.00
+41: N07180                        count: child care credit 2012-2022      0.00
+42: N02650                             count: total income 2013-2022      0.00
+43: N10300                      count: total tax liability 2012-2022      0.00
+44: N00200                                    count: wages 2012-2022      0.00
+45: N10600                       count: total tax payments 2013-2022      0.00
+46: N11900                                    count: 11900 2017-2022      0.00
+47: N10971                  count: economic impact payment 2020-2021      0.00
+48: N11902                    count: overpayments refunded 2012-2022      0.00
+49: N11070              count: additional child tax credit 2012-2022      0.00
+50: N10973                                    count: EIP 3 2020-2020      0.00
+51: N07225                   count: other dependent credit 2018-2022      0.00
+52: N85770                       count: premium tax credit 2014-2022      0.00
+53: N18460                   count: limited SALT deduction 2018-2022      0.00
+54: N18300                               count: taxes paid 2012-2022     -0.01
+55: N20800                                    count: 20800 2016-2017     -0.01
+56: N00300                         count: taxable interest 2012-2022     -0.01
+57: N59720                     count: EITC refundable part 2012-2022     -0.01
+58: N04470                      count: itemized deductions 2012-2022     -0.01
+59: N59660                                     count: EITC 2012-2022     -0.01
+60: N00650                      count: qualified dividends 2012-2022     -0.01
+61: N00600                       count: ordinary dividends 2012-2022     -0.01
+62: N04475                                    count: 04475 2018-2022     -0.01
+63: N11901                        count: tax due at filing 2012-2022     -0.01
+64: N07240                count: retirement savings credit 2013-2022     -0.01
+65: N01750                    count: IRA + pensions (2018) 2018-2018     -0.01
+66: N02910                                    count: 02910 2020-2021     -0.01
+67: N02500                  count: taxable Social Security 2012-2022     -0.02
+68: N02900                    count: statutory adjustments 2013-2022     -0.02
+69: N01000                         count: net capital gain 2012-2022     -0.02
+70: N02300                       count: unemployment comp. 2012-2022     -0.02
+71: N00900                 count: business income (Sch. C) 2012-2022     -0.02
+72: N07220                         count: child tax credit 2012-2017     -0.02
+73: N01700                         count: taxable pensions 2012-2022     -0.02
+74: N03210                    count: student loan interest 2013-2022     -0.02
+75: N01400                count: taxable IRA distributions 2012-2022     -0.03
+76: N26270                     count: partnership / S-corp 2013-2022     -0.03
+77: N04200            count: additional standard deduction 2018-2022     -0.03
+78: N09400                      count: self-employment tax 2013-2022     -0.03
+79: N10970                   count: recovery rebate credit 2020-2021     -0.03
+80: N07230               count: education credit (nonref.) 2013-2022     -0.03
+81: N59661                                    count: 59661 2022-2022     -0.03
+82: N59662                                    count: 59662 2022-2022     -0.03
+83: N10960                  count: education credit (ref.) 2013-2022     -0.05
+84: N59663                                    count: 59663 2022-2022     -0.05
+85: N25870                count: rental and royalty income 2022-2022     -0.06
+86: N03270           count: self-employed health insurance 2013-2022     -0.06
+87: N59664                                    count: 59664 2022-2022     -0.10
+      item                                           label     years short_med
+    <char>                                          <char>    <char>     <num>
+    short_min short_max bound_med rest_med starred_cty sy_gt1 sy_gt5
+        <num>     <num>     <num>    <num>       <num>  <num>  <num>
+ 1:      1.54      5.42         0     4.99           0  79.83  55.18
+ 2:      1.50      2.68         0     2.54           0  73.39  43.14
+ 3:      2.08      2.32         0     2.20           0  67.06  26.67
+ 4:      0.96      2.41         0     1.96           0  67.65  37.91
+ 5:      0.92      2.10         0     1.87           0  66.49  33.16
+ 6:      1.67      1.92         0     1.80           0  69.61  39.22
+ 7:      0.67      2.25         0     1.79           0  65.83  38.38
+ 8:      1.59      1.59         0     1.59           0  68.63  43.14
+ 9:      1.21      1.21         0     1.21           0  56.86  25.49
+10:      0.08      1.08         0     0.67           0  36.76  13.24
+11:      0.30     11.17         0     0.44           0  63.81  39.57
+12:      0.19      0.49         0     0.36           0  32.68   5.01
+13:      0.06      0.79         0     0.31           0  26.36   6.32
+14:      0.08      0.76         0     0.27           0  29.41   6.75
+15:      0.09      2.25         0     0.26           0  27.27  10.34
+16:     -0.15      0.37         0     0.23           0  15.10   1.18
+17:      0.08      0.33         0     0.17           0  17.25   0.00
+18:      0.14      0.19         0     0.17           0  17.65   0.00
+19:      0.00      0.18         0     0.12           0  18.21   4.20
+20:      0.11      0.11         0     0.11           0  13.73   0.00
+21:     -0.03      0.14         0     0.09           0  12.04   2.80
+22:     -0.13      0.16         0     0.08           0   7.84   0.20
+23:      0.05      0.50         0     0.08           0  21.96   4.31
+24:      0.06      0.11         0     0.08           0   4.90   0.00
+25:      0.02      0.08         0     0.05           0   3.53   0.00
+26:      0.00      1.21         0     0.04           0  15.86   3.92
+27:      0.03      0.03         0     0.03           0   3.92   0.00
+28:     -0.02      0.32         0     0.03           0  24.06   7.13
+29:      0.00      0.40         0     0.02           0  17.84   7.45
+30:     -0.02      0.04         0     0.02           0   3.21   0.00
+31:     -0.01      0.03         0     0.01           0   2.85   0.00
+32:     -0.01      0.02         0     0.01           0   1.96   0.00
+33:     -0.03      0.14         0     0.01           0   6.54   0.22
+34:      0.00      0.04         0     0.01           0   0.00   0.00
+35:      0.00      0.01         0     0.00           0   0.00   0.00
+36:      0.00      0.04         0     0.00           0   0.00   0.00
+37:      0.00      0.04         0     0.00           0   0.00   0.00
+38:      0.00      0.04         0     0.00           0   0.00   0.00
+39:      0.00      0.01         0     0.00           0   0.00   0.00
+40:      0.00      0.01         0     0.00           0   0.00   0.00
+41:     -0.03      2.65         0     0.00           0   7.84   3.92
+42:      0.00      0.01         0     0.00           0   0.00   0.00
+43:      0.00      0.04         0     0.00           0   0.00   0.00
+44:      0.00      0.04         0     0.00           0   0.00   0.00
+45:      0.00      0.01         0     0.00           0   0.00   0.00
+46:      0.00      0.00         0     0.00           0   0.00   0.00
+47:      0.00      0.00         0     0.00           0   0.00   0.00
+48:      0.00      0.04         0     0.00           0   0.00   0.00
+49:     -0.02      0.01         0     0.00           0   0.00   0.00
+50:      0.00      0.00         0     0.00           0   0.00   0.00
+51:     -0.02      0.01         0     0.00           0   0.00   0.00
+52:     -0.06      0.14         0     0.00           0   6.54   0.44
+53:     -0.01      0.00         0     0.00           0   3.92   0.00
+54:     -0.01      0.03         0    -0.01           0   1.78   0.00
+55:     -0.02      0.00         0    -0.01           0   3.92   0.00
+56:     -0.01      0.04         0    -0.01           0   0.00   0.00
+57:     -0.02      0.04         0    -0.01           0   0.18   0.00
+58:     -0.01      0.03         0    -0.01           0   1.60   0.00
+59:     -0.09      0.03         0    -0.01           0   0.00   0.00
+60:     -0.02      0.03         0    -0.01           0   0.00   0.00
+61:     -0.02      0.03         0    -0.01           0   0.00   0.00
+62:     -0.02     -0.01         0    -0.01           0   0.00   0.00
+63:     -0.02      0.03         0    -0.01           0   0.18   0.00
+64:     -0.04      0.00         0    -0.01           0   0.00   0.00
+65:     -0.01     -0.01         0    -0.01           0   0.00   0.00
+66:     -0.02     -0.01         0    -0.01           0   0.00   0.00
+67:     -0.04      0.01         0    -0.02           0   0.00   0.00
+68:     -0.02     -0.01         0    -0.02           0   0.00   0.00
+69:     -0.03      0.12         0    -0.02           0   0.18   0.00
+70:     -0.09      0.10         0    -0.02           0   3.92   0.71
+71:     -0.03      0.01         0    -0.02           0   0.00   0.00
+72:     -0.03      0.03         0    -0.02           0   0.00   0.00
+73:     -0.03      0.01         0    -0.02           0   0.00   0.00
+74:     -0.06      0.09         0    -0.02           0   1.96   0.00
+75:     -0.04      0.01         0    -0.03           0   0.00   0.00
+76:     -0.05     -0.01         0    -0.03           0   0.00   0.00
+77:     -0.03     -0.03         0    -0.03           0   0.00   0.00
+78:     -0.04     -0.02         0    -0.03           0   0.00   0.00
+79:     -0.04     -0.02         0    -0.03           0   0.00   0.00
+80:     -0.06     -0.02         0    -0.03           0   0.00   0.00
+81:     -0.03     -0.03         0    -0.03           0   0.00   0.00
+82:     -0.03     -0.03         0    -0.03           0   0.00   0.00
+83:     -0.05     -0.03         0    -0.05           0   2.16   0.00
+84:     -0.05     -0.05         0    -0.05           0   0.00   0.00
+85:     -0.06     -0.06         0    -0.06           0   0.00   0.00
+86:     -0.19      0.01         0    -0.06           0   2.75   0.00
+87:     -0.10     -0.10         0    -0.10           0   3.92   0.00
+    short_min short_max bound_med rest_med starred_cty sy_gt1 sy_gt5
+        <num>     <num>     <num>    <num>       <num>  <num>  <num>
+    max_state_year
+            <char>
+ 1: WY 2022: 63.6%
+ 2: WV 2022: 30.9%
+ 3: WV 2017: 36.5%
+ 4: WV 2020: 34.7%
+ 5: ND 2019: 25.7%
+ 6: VT 2021: 52.3%
+ 7: WV 2022: 46.3%
+ 8: WY 2021: 41.4%
+ 9: SD 2016: 23.6%
+10: SD 2021: 20.8%
+11: WV 2019: 78.6%
+12:  SD 2014: 9.4%
+13: ND 2014: 21.2%
+14: ND 2014: 20.5%
+15: ND 2018: 60.6%
+16:  ND 2022: 5.9%
+17:  SD 2013: 3.8%
+18:  AK 2020: 3.7%
+19: ND 2021: 15.2%
+20:  MS 2022: 2.5%
+21:  ND 2021: 8.3%
+22:  ND 2021: 6.2%
+23: SD 2017: 11.5%
+24:  AK 2020: 1.7%
+25:  SD 2018: 3.0%
+26: TX 2013: 12.8%
+27:  WV 2021: 2.9%
+28: WV 2021: 32.6%
+29: SD 2021: 31.8%
+30:  ND 2021: 4.2%
+31:  ND 2021: 3.4%
+32:  ND 2022: 3.4%
+33:  ND 2014: 5.5%
+34:  WV 2012: 0.8%
+35:  SD 2013: 0.1%
+36:  WV 2012: 0.8%
+37:  WV 2012: 0.8%
+38:  WV 2012: 0.8%
+39:  AR 2018: 0.0%
+40:  AR 2018: 0.0%
+41: WV 2021: 40.0%
+42:  SD 2013: 0.1%
+43:  WV 2012: 0.8%
+44:  WV 2012: 0.7%
+45:  SD 2013: 0.1%
+46:  AR 2017: 0.1%
+47:  TX 2021: 0.0%
+48:  WV 2012: 0.7%
+49:  WV 2012: 0.6%
+50:  NC 2020: 0.0%
+51:  AK 2021: 0.4%
+52:  ND 2014: 6.7%
+53:  SD 2020: 1.9%
+54:  SD 2020: 2.0%
+55:  SD 2017: 2.3%
+56:  WV 2012: 0.9%
+57:  CO 2013: 2.7%
+58:  SD 2020: 2.0%
+59:  WV 2012: 0.6%
+60:  WV 2012: 0.8%
+61:  WV 2012: 0.8%
+62:  AZ 2022: 0.1%
+63:  WV 2012: 1.1%
+64:  AK 2014: 0.5%
+65:  AK 2018: 0.1%
+66:  DE 2020: 0.0%
+67:  WV 2012: 0.9%
+68:  SD 2013: 0.2%
+69:  WV 2012: 1.3%
+70:  SD 2022: 7.4%
+71:  WV 2012: 0.9%
+72:  WV 2012: 0.7%
+73:  WV 2012: 0.8%
+74:  AK 2022: 2.3%
+75:  WV 2012: 0.9%
+76:  AK 2015: 1.0%
+77:  MA 2018: 0.0%
+78:  SD 2013: 0.2%
+79:  NE 2021: 0.4%
+80:  AK 2022: 0.9%
+81:  AK 2022: 0.4%
+82:  AK 2022: 0.4%
+83:  AK 2022: 2.5%
+84:  ND 2022: 0.8%
+85:  AK 2022: 0.5%
+86:  AK 2018: 3.7%
+87:  ND 2022: 2.4%
+    max_state_year
+            <char>
+
+National shortfall by year (%), items used in the county event studies
+Key: <item, label>
+      item                             label  2012  2013  2014  2015  2016
+    <fctr>                            <char> <num> <num> <num> <num> <num>
+ 1:     N1                           returns  0.04  0.01  0.00  0.00  0.00
+ 2: A00100                       amount: AGI  0.11  0.01 -0.03 -0.03 -0.01
+ 3: A02650              amount: total income    NA  0.01 -0.02 -0.02 -0.01
+ 4: A00200                     amount: wages  0.08  0.07  0.02  0.01  0.01
+ 5: A00300          amount: taxable interest  2.77  2.53  2.42  2.25  2.34
+ 6: A00600        amount: ordinary dividends  3.17  1.11  1.08  1.32  1.16
+ 7: A01000          amount: net capital gain  2.74  2.58  2.11  1.86  3.11
+ 8: A00900  amount: business income (Sch. C) -0.14 -0.18 -0.43 -0.06 -0.06
+ 9: A26270      amount: partnership / S-corp    NA  0.27  0.15  0.03  0.02
+10: A01400 amount: taxable IRA distributions  0.40  0.19  0.18  0.18  0.16
+11: A01700          amount: taxable pensions  0.05  0.04  0.03  0.04  0.03
+12: A01750     amount: IRA + pensions (2018)    NA    NA    NA    NA    NA
+13: A02500   amount: taxable Social Security  0.06  0.02  0.01  0.01  0.01
+14: N02650               count: total income    NA  0.01  0.00  0.00  0.00
+15: N00200                      count: wages  0.04  0.00  0.00  0.00  0.00
+16: N00300           count: taxable interest  0.04 -0.01 -0.01 -0.01 -0.01
+17: N00600         count: ordinary dividends  0.03 -0.01 -0.02 -0.02 -0.02
+18: N01000           count: net capital gain  0.12 -0.02 -0.02 -0.03 -0.03
+19: N00900   count: business income (Sch. C)  0.01 -0.02 -0.03 -0.03 -0.03
+20: N26270       count: partnership / S-corp    NA -0.04 -0.03 -0.04 -0.05
+21: N02500    count: taxable Social Security  0.01 -0.03 -0.03 -0.04 -0.03
+      item                             label  2012  2013  2014  2015  2016
+    <fctr>                            <char> <num> <num> <num> <num> <num>
+     2017  2018  2019  2020  2021  2022
+    <num> <num> <num> <num> <num> <num>
+ 1:  0.01  0.00  0.01  0.00  0.00  0.00
+ 2:  0.16  0.05  0.00  0.02  0.06  0.07
+ 3:  0.16  0.06  0.01  0.02  0.06  0.07
+ 4:  0.04  0.03  0.04  0.03  0.05  0.03
+ 5:  2.25  2.49  2.89  4.88  3.24  2.81
+ 6:  1.64  1.49  1.25  2.36  1.27  1.39
+ 7:  1.80  2.46  2.00  2.47  1.62  2.09
+ 8:  0.28  0.04  0.03 -0.14 -0.03  0.00
+ 9:  1.73  0.47  0.09  0.45  0.58  1.25
+10:  0.28    NA  0.28  0.53  0.50  0.25
+11:  0.09    NA  0.09  0.10  0.10  0.09
+12:    NA  0.08    NA    NA    NA    NA
+13:  0.01  0.03  0.03  0.02  0.02  0.02
+14:  0.01  0.00  0.01  0.00  0.00  0.00
+15:  0.01  0.00  0.01  0.00  0.00  0.00
+16:  0.00 -0.01  0.00 -0.01  0.00 -0.01
+17: -0.01 -0.01 -0.01 -0.01 -0.01 -0.01
+18: -0.01 -0.02 -0.01 -0.02 -0.01 -0.01
+19: -0.01 -0.02 -0.01 -0.02 -0.02 -0.02
+20: -0.01 -0.03 -0.01 -0.03 -0.02 -0.03
+21: -0.03 -0.01 -0.01 -0.01 -0.01 -0.02
+     2017  2018  2019  2020  2021  2022
+    <num> <num> <num> <num> <num> <num>
+
+State-years with the largest shortfalls, income amounts used in the event studies
+      item                             label  state  year short bound_pct
+    <char>                            <char> <char> <int> <num>     <num>
+ 1: A00100                       amount: AGI     WY  2012 23.80         0
+ 2: A00100                       amount: AGI     MT  2022  4.98         0
+ 3: A00100                       amount: AGI     SD  2020  3.70         0
+ 4: A00100                       amount: AGI     WY  2022  3.68         0
+ 5: A00100                       amount: AGI     WY  2017  2.81         0
+ 6: A00200                     amount: wages     NH  2021  3.38         0
+ 7: A00200                     amount: wages     WY  2017  1.13         0
+ 8: A00200                     amount: wages     WY  2013  0.81         0
+ 9: A00200                     amount: wages     WV  2012  0.80         0
+10: A00200                     amount: wages     HI  2015  0.65         0
+11: A00300          amount: taxable interest     NH  2012 48.30         0
+12: A00300          amount: taxable interest     NH  2013 42.02         0
+13: A00300          amount: taxable interest     WY  2019 32.11         0
+14: A00300          amount: taxable interest     IL  2020 29.55         0
+15: A00300          amount: taxable interest     WY  2020 29.10         0
+16: A00600        amount: ordinary dividends     HI  2020 51.91         0
+17: A00600        amount: ordinary dividends     HI  2022 51.20         0
+18: A00600        amount: ordinary dividends     NV  2012 31.06         0
+19: A00600        amount: ordinary dividends     WY  2012 30.26         0
+20: A00600        amount: ordinary dividends     WY  2013 24.46         0
+21: A00900  amount: business income (Sch. C)     NH  2019  8.81         0
+22: A00900  amount: business income (Sch. C)     MT  2018  8.56         0
+23: A00900  amount: business income (Sch. C)     ND  2012  7.79         0
+24: A00900  amount: business income (Sch. C)     ND  2022  7.45         0
+25: A00900  amount: business income (Sch. C)     ND  2019  5.67         0
+26: A01000          amount: net capital gain     AR  2020 42.05         0
+27: A01000          amount: net capital gain     WY  2012 40.82         0
+28: A01000          amount: net capital gain     NV  2013 36.79         0
+29: A01000          amount: net capital gain     MT  2022 32.53         0
+30: A01000          amount: net capital gain     AR  2018 21.84         0
+31: A01400 amount: taxable IRA distributions     WY  2020 11.05         0
+32: A01400 amount: taxable IRA distributions     WY  2021  7.91         0
+33: A01400 amount: taxable IRA distributions     SD  2020  5.84         0
+34: A01400 amount: taxable IRA distributions     WY  2022  5.83         0
+35: A01400 amount: taxable IRA distributions     WY  2019  5.37         0
+36: A01700          amount: taxable pensions     ND  2020  1.07         0
+37: A01700          amount: taxable pensions     WV  2012  0.92         0
+38: A01700          amount: taxable pensions     SD  2022  0.88         0
+39: A01700          amount: taxable pensions     ID  2021  0.84         0
+40: A01700          amount: taxable pensions     MT  2021  0.79         0
+41: A02500   amount: taxable Social Security     WV  2012  0.98         0
+42: A02500   amount: taxable Social Security     WY  2012  0.40         0
+43: A02500   amount: taxable Social Security     SD  2012  0.35         0
+44: A02500   amount: taxable Social Security     OK  2012  0.31         0
+45: A02500   amount: taxable Social Security     SD  2018  0.20         0
+46: A02650              amount: total income     MT  2022  4.93         0
+47: A02650              amount: total income     WY  2022  3.65         0
+48: A02650              amount: total income     SD  2020  3.65         0
+49: A02650              amount: total income     WY  2017  2.78         0
+50: A02650              amount: total income     SD  2019  2.05         0
+51: A26270      amount: partnership / S-corp     SD  2020 20.25         0
+52: A26270      amount: partnership / S-corp     SD  2019 20.05         0
+53: A26270      amount: partnership / S-corp     WI  2022 18.65         0
+54: A26270      amount: partnership / S-corp     SD  2021 17.16         0
+55: A26270      amount: partnership / S-corp     SD  2018 14.36         0
+56: A01750     amount: IRA + pensions (2018)     SD  2018  0.59         0
+57: A01750     amount: IRA + pensions (2018)     ND  2018  0.46         0
+58: A01750     amount: IRA + pensions (2018)     ID  2018  0.46         0
+59: A01750     amount: IRA + pensions (2018)     MT  2018  0.41         0
+60: A01750     amount: IRA + pensions (2018)     AK  2018  0.39         0
+      item                             label  state  year short bound_pct
+    <char>                            <char> <char> <int> <num>     <num>
+    starred
+      <int>
+ 1:       0
+ 2:       0
+ 3:       0
+ 4:       0
+ 5:       0
+ 6:       0
+ 7:       0
+ 8:       0
+ 9:       0
+10:       0
+11:       0
+12:       0
+13:       0
+14:       0
+15:       0
+16:       0
+17:       0
+18:       0
+19:       0
+20:       0
+21:       0
+22:       0
+23:       0
+24:       0
+25:       0
+26:       0
+27:       0
+28:       0
+29:       0
+30:       0
+31:       0
+32:       0
+33:       0
+34:       0
+35:       0
+36:       0
+37:       0
+38:       0
+39:       0
+40:       0
+41:       0
+42:       0
+43:       0
+44:       0
+45:       0
+46:       0
+47:       0
+48:       0
+49:       0
+50:       0
+51:       0
+52:       0
+53:       0
+54:       0
+55:       0
+56:       0
+57:       0
+58:       0
+59:       0
+60:       0
+    starred
+      <int>
