@@ -1,0 +1,98 @@
+Moretti & Wilson flow elasticity on the SOI state files and the stock elasticity it implies (script 34, 2026-12-10)
+
+0. Timing: dlog Historic Table 2 returns (TY t-1 -> t, demeaned by year) vs net domestic migration rate of SOI file y
+   file_y_minus_ty                       mapping  corr corr_exFLTX slope_exFLTX
+             <int>                        <char> <num>       <num>        <num>
+1:               0                 file y = TY t 0.554       0.557        0.880
+2:               1 file y = TY t + 1 (IRS guide) 0.609       0.614        0.990
+3:               2             file y = TY t + 2 0.560       0.557        0.866
+       n
+   <int>
+1:   400
+2:   450
+3:   400
+
+Treatment dN (script 30): mean -0.0061, SD 0.0034, 2016-return weighted mean -0.0064; NY -0.0128, CA -0.0107, FL -0.0010, TX -0.0003
+
+1. Flow elasticity: lodds = log(n_od / stay_o) ~ i(y, dN_d - dN_o, ref 2017) | pair + year; stay = Non-migrants + Same State; files 1314-2122;
+   weights origin TY2016 returns; SE three-way (origin, destination, pair). 21981 dyad-years (69 suppressed dropped). P (flow-weighted mean P_od) = 0.0020
+                    term     b    se     e
+                  <char> <num> <num> <num>
+ 1:             eta_2014  2.30  2.72  2.29
+ 2:             eta_2015  0.72  4.81  0.72
+ 3:             eta_2016  1.34  2.45  1.34
+ 4:             eta_2017  0.00  0.00  0.00
+ 5:             eta_2018  0.18  1.32  0.18
+ 6:             eta_2019  3.43  1.55  3.42
+ 7:             eta_2020  9.12  2.75  9.10
+ 8:             eta_2021 12.15  3.48 12.13
+ 9:             eta_2022  8.79  3.47  8.77
+10: eta, files 2019-2022  7.28  3.67  7.27
+11:       eta, file 2018 -0.91  2.41 -0.91
+
+   g_y = (in + out) / (stay + out) among the 50 states, 2016-return weighted mean; out rate alone in g_out
+       y      g  g_out
+   <int>  <num>  <num>
+1:  2014 0.0544 0.0272
+2:  2015 0.0410 0.0205
+3:  2016 0.0541 0.0270
+4:  2017 0.0718 0.0359
+5:  2018 0.0563 0.0281
+6:  2019 0.0544 0.0272
+7:  2020 0.0583 0.0292
+8:  2021 0.0600 0.0301
+9:  2022 0.0597 0.0299
+
+2-3. Stock elasticities by tax year (ref TY2016). Script 30's regression: y ~ i(TY, dN, ref 2016) [+ FL, TX x (TY >= 2017)] | state + TY, TY2012-2021, weights TY2016 returns, cluster state
+   (c) band: 2.5-97.5 percentiles over 500 draws of eta_2018-22; (b) SE: delta method
+Key: <method, spec>
+                                                        method         spec
+                                                        <char>       <char>
+ 1:                     (b') M&W fn. 25, cumulated, pooled eta          n/a
+ 2:                (b) M&W fn. 25, cumulated: sum of e_y x g_y          n/a
+ 3:    (c) logit counterfactual through script 30's regression FL, TX shift
+ 4:    (c) logit counterfactual through script 30's regression     no shift
+ 5:                                    log returns (script 30) FL, TX shift
+ 6:                                    log returns (script 30)     no shift
+ 7: log returns minus migration (entry, exit, filing, foreign) FL, TX shift
+ 8: log returns minus migration (entry, exit, filing, foreign)     no shift
+ 9:     net domestic migration of matched returns (accounting) FL, TX shift
+10:     net domestic migration of matched returns (accounting)     no shift
+            2013         2014         2015        2016         2017
+          <char>       <char>       <char>      <char>       <char>
+ 1:         <NA>         <NA>         <NA>        <NA> -0.05 (0.14)
+ 2:         <NA>         <NA>         <NA>        <NA>  0.01 (0.07)
+ 3: -0.00 (0.00) -0.00 (0.00) -0.00 (0.00) 0.00 (0.00)  0.01 (0.08)
+ 4: -0.00 (0.00) -0.00 (0.00) -0.00 (0.00) 0.00 (0.00)  0.01 (0.08)
+ 5: -0.36 (0.84) -0.53 (0.66) -0.25 (0.31) 0.00 (0.00) -0.29 (0.84)
+ 6: -0.36 (0.84) -0.53 (0.66) -0.25 (0.30) 0.00 (0.00)  1.76 (0.72)
+ 7:  2.21 (0.52)  1.49 (0.39)  0.91 (0.18) 0.00 (0.00) -1.30 (0.71)
+ 8:  2.21 (0.52)  1.49 (0.39)  0.91 (0.18) 0.00 (0.00)  0.90 (0.73)
+ 9: -2.57 (0.58) -2.01 (0.46) -1.16 (0.24) 0.00 (0.00)  1.01 (0.66)
+10: -2.57 (0.58) -2.01 (0.46) -1.16 (0.24) 0.00 (0.00)  0.86 (0.15)
+            2018         2019         2020         2021
+          <char>       <char>       <char>       <char>
+ 1:  0.34 (0.33)  0.77 (0.54)  1.20 (0.76)  1.64 (0.97)
+ 2:  0.20 (0.15)  0.73 (0.29)  1.45 (0.48)  1.98 (0.68)
+ 3:  0.20 (0.16)  0.72 (0.29)  1.44 (0.47)  1.92 (0.65)
+ 4:  0.20 (0.16)  0.72 (0.29)  1.43 (0.47)  1.92 (0.65)
+ 5:  0.07 (0.93)  2.70 (1.26)  2.90 (1.39)  3.31 (1.28)
+ 6:  2.12 (0.67)  4.74 (1.04)  4.94 (1.36)  5.35 (1.08)
+ 7: -1.86 (0.71) -0.48 (0.86) -1.78 (1.23) -2.71 (1.05)
+ 8:  0.34 (0.71)  1.72 (1.13)  0.41 (1.45) -0.51 (1.23)
+ 9:  1.93 (0.69)  3.17 (0.79)  4.68 (0.91)  6.02 (1.00)
+10:  1.78 (0.26)  3.02 (0.46)  4.53 (0.69)  5.87 (0.84)
+
+   (d) long run (stationary distributions, mean 2014-16 matrix, pooled eta 7.28): stock elasticity 14.41 (= 1.98 x eta); half of it after 29 years, 90% after 100 years
+
+Share of script 30's coefficient (FL, TX shift) accounted for, by tax year:
+Key: <ty>
+      ty logret   sim share_sim  fn25   acc share_acc resid
+   <int>  <num> <num>     <num> <num> <num>     <num> <num>
+1:  2017  -0.29  0.01    -0.050  0.01  1.01    -3.546 -1.30
+2:  2018   0.07  0.20     2.826  0.20  1.93    27.217 -1.86
+3:  2019   2.70  0.72     0.268  0.73  3.17     1.177 -0.48
+4:  2020   2.90  1.44     0.495  1.45  4.68     1.614 -1.78
+5:  2021   3.31  1.92     0.581  1.98  6.02     1.818 -2.71
+
+Checks: script 30 TY2019 on TY2012-19 (shift): 2.86 (1.18) [published 2.86 (1.18)]; script 23 eta_2019: 2.57 (1.50) [published 2.6 (1.5)]
