@@ -11,6 +11,11 @@
 #   ht2 : Historic Table 2 by state x TY x AGI stub (stub 0 = all; 8 = 200-500k, 9 = 500k-1m, 10 = 1m+).
 # Groups: H6 = Diop & Green's high-SALT six (CA NY CT PA MA IL); B4 = CA NY FL TX; NIT = the nine no-income-tax states.
 # 50 states; DC and foreign excluded everywhere.
+# TIMING NOTE (2026-12-10, notebook/2026-12-10-mw-flow-to-stock): the IRS migration guides say file YYZZ pairs returns
+#   *received* in 20YY and 20ZZ, i.e. mostly TY(YY-1) -> TY(ZZ-1). So file y is the address change TY(y-2) -> TY(y-1)
+#   (1819 = TY2017 -> TY2018), one year earlier than the description above; the data agree (state dlog returns TY t-1 -> t
+#   correlate 0.61 with file t+1's net migration rate, 0.55 with file t's). Historic Table 2 is still merged at TY = y and
+#   the "TY y-1" of the Diop & Green measure is the return after the move; the code here is unchanged.
 suppressPackageStartupMessages({library(data.table); library(readxl)})
 H6 <- c(6L, 36L, 9L, 42L, 25L, 17L); B4 <- c(6L, 36L, 12L, 48L); NIT <- c(2L, 12L, 32L, 33L, 46L, 47L, 48L, 53L, 56L)
 FIPS_AB <- {x <- data.table(s = c(1,2,4,5,6,8,9,10,12,13,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,44,45,46,47,48,49,50,51,53,54,55,56), st = state.abb); x[, s := as.integer(s)]; x}
