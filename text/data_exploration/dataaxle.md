@@ -2530,3 +2530,242 @@ Bill-rank itemisation (`salt_billrank17.R`: top x of the ZIP's owner parcels by 
 $69.5bn (1.06); TY2018 before the cap $32.9bn vs $38.5bn (0.85); TY2018 capped SALT deducted (A18460) $40.7bn vs imputed
 min($10k, state income tax + bill) $43.6bn. Itemisers hold 83% of owner bills in 2017; 33% of 2018 itemisers have state income tax
 alone above $10k. SOI deducted / before-cap SALT 0.43 vs imputed 0.48 (no sales tax; overstated in no-income-tax states).
+
+### 4.54 Deed buyer mailing address vs property address (SOM `corelogic_public.db`, 2026-12-05)
+
+`cl.ownertransfer` has the property address (`deed_situs_*`) and the buyer's mailing address (`buyer_mailing_*`); there is no
+seller address. Residential (deed pic 10/11/21/22) arm's-length sales (`A`, not interfamily, price > 0) with a non-corporate first
+buyer, all years (137M sales; full-data job, `~/ptax_explore/mail_match_ral_full.sql`): mailing address filled (street or ZIP) in
+0.86 overall, 0.91 in 2010-14, 0.96 in 2015-19, 0.98 in 2020-24 (0.51 in 1985-89). Where both addresses are complete, house
+number + street name + ZIP5 agree in 0.74 overall: 0.80 in 1990-2004, 0.70 in 2010-14, 0.73-0.74 since 2015; matching on house
+number + ZIP5 only adds < 1 pp. All deeds without restrictions: 0.62 (priced) and 0.59 (unpriced) agree.
+Complete but different (full data, `~/ptax_explore/mismatch_full.sql`): 0.20 of all such sales (0.24-0.25 since 2005), 0.26 of
+complete pairs. Distance between ZIP centroids (2020 Census gazetteer): 26% same ZIP (only 3% same house number + ZIP), median
+13 km (16 km since 2015), 72% < 50 km, 14% 50-500 km, 14% > 500 km, 19% another state. In 100 cases from 2015 onwards only ~5 are
+the same address written differently; the rest are genuinely other addresses.
+Compared with SOI and ACS moves, 2015-19 (full data, 5.67M sales with a complete but different mailing address; mailing county
+= county holding most of the ZIP's residences in the HUD ZIP-county crosswalk 2020Q4): 57% same county, 24% other county same
+state, 19% other state. Of cross-county moves 44% are interstate, vs 43% in SOI county inflows (files 1415-1819; older files
+also carry state-total rows with county 000, which double the sums unless dropped). ACS 2015-19 owner householders who moved
+in the past year: 16% interstate (3% from abroad). Distances between 2010 population-weighted centroids (tract centroids ->
+2010 PUMA -> migration PUMA; every county sits in one migration PUMA): at the migration PUMA level deeds 59% same unit,
+p75 92 km, p90 1,070 km, vs ACS owners 63%, 57 km, 728 km; median of cross-unit moves 61 vs 54 km within state and 1,184 vs
+1,056 km between states. County level, within state: deeds median 51 km vs SOI 42 km. SOI listed county pairs hold 90% of its
+within-state but only 50% of its interstate movers (rest in suppressed "other flows"), so its interstate distances are biased
+short. Scratch files: `~/ptax_explore/deed_*` on SOM.
+
+### 4.55 Move-and-purchase dataset, step 1: CoreLogic deeds per year 2012–2024 (SOM `corelogic_public.db`, 2026-12-09)
+
+Goal of this block: a unified dataset of households that moved and bought a home with the move (CoreLogic deeds +
+mortgages, HMDA, Data Axle). Step 1 is the universe of deeds 2012–2024. Full-data counts by year of `sale_derived_date`, each
+column adding one restriction (millions): 2012 12.42 all / 6.30 price > 0 / 4.82 arm's-length (`primary_category_code='A'`,
+not interfamily) / 3.89 residential (pic 10/11/21/22) / 3.45 individual buyer (not `buyer_1_corporate_indicator`);
+2016 13.20/7.38/6.28/5.22/4.70; 2019 13.59/7.93/6.77/5.60/4.93; 2021 peak 16.35/9.02/8.07/6.54/5.66; 2024
+11.88/6.14/5.50/4.27/3.66. Totals 2012–24: 172.3M deeds, 58.0M after all four restrictions. Only about half of deeds carry a
+price; the 2021 peak and the 2022–24 fall track the housing market. 13.3M deeds have no `sale_derived_date` (0.4M of them
+pass all restrictions). Rows are deed records, not distinct sales (multi-parcel deeds not yet deduplicated). Files:
+`~/ptax_explore/deed_year_{1pct,full}.{sql,csv}` on SOM.
+
+Mailing address ≠ property address by deed category (1% system sample, deeds 2012–24; "differs" = both addresses complete
+and house number, street or ZIP5 differ; share of all deeds in the group / share of deeds with both addresses complete):
+groups that each restriction drops: unpriced 29% / 43%; priced but not arm's-length 46% / 65%; arm's-length but not residential
+34% / 72% (only 47% have both addresses complete); residential arm's-length with corporate buyer 68% / 83%. Kept group
+(residential arm's-length with individual buyer) 25% / 27%. Cumulative: all deeds 31% / 42%; + priced 33% / 41%; + arm's-length
+31% / 37%; + residential 30% / 33%; + individual 25% / 27%. The individual-buyer restriction does most of the work: corporate
+buyers almost always give an office address. File: `~/ptax_explore/deed_mis_cat_1pct.sql` on SOM.
+
+Residential (pic 10/11/21/22) deeds with an individual buyer, 2012–24, any price (1% system sample, 1.09M deeds, ≈109M full):
+both addresses complete (house number + street name + ZIP5) 89%, identical given both complete 70%. Arm's-length
+(`primary_category_code='A'`, not interfamily; 57% of deeds, 93% priced): both complete 91%, identical 71%. Not arm's-length
+(43%, 12% priced): both complete 85%, identical 68%. File: `~/ptax_explore/deed_resind_1pct.sql` on SOM.
+Same universe split by arm's-length × price > 0 (fresh 1% draw; share of deeds / both complete / identical given both):
+arm's-length priced 53% / 92% / 72%; arm's-length unpriced 4% / 81% / 53%; not arm's-length priced 5% / 84% / 53%; not
+arm's-length unpriced 38% / 86% / 70%. File: `~/ptax_explore/deed_resind2_1pct.sql` on SOM.
+
+**Step 2 start: deed → mortgage link (2026-12-09).** CoreLogic's link: `mortgage_composite_transaction_id` = deed
+`owner_transfer_composite_transaction_id` (FIPS + batch date + batch sequence, 18 chars) + 3-digit mortgage sequence, so
+`left(mortgage_composite_transaction_id,18) = owner_transfer_composite_transaction_id` joins a deed to the mortgages recorded
+with it. Mortgage `primary_category_code` A/B/C = tied to a deed, D = standalone; `mortgage_type_code` P/R/J (codebook
+`Mortgage_v3.xlsx` on SOM). Deed flags `mortgage_purchase_indicator` and `cash_purchase_indicator` are never both TRUE.
+Test on a 0.1% clip-hash sample (`hash(clip) % 1000 = 0` on both tables; residential individual-buyer deeds 2012–24, 110k):
+| group | share | mortgage flag | cash flag | id link | any mortgage same clip ±30 days of recording | ±30 days, type P |
+|---|---|---|---|---|---|---|
+| arm's-length, priced | 53% | 75.9% | 20.4% | 75.8% | 76.8% | 74.3% |
+| arm's-length, unpriced | 4% | 6.4% | 88.5% | 6.5% | 13.9% | 9.6% |
+| not arm's-length, priced | 5% | 26.0% | 66.1% | 28.6% | 32.2% | 23.8% |
+| not arm's-length, unpriced | 38% | 2.3% | 0.9% | 17.5% | 28.1% | 8.1% |
+In arm's-length priced deeds the mortgage flag and the id link agree for 99.8% of deeds (75.7% both, 0.1% flag only, 0.04%
+link only): the flag is the id link. A clip ±30-day search adds 1.1 pp, almost all on cash-flagged deeds. 3.7% have neither
+flag nor any mortgage. In non-arm's-length unpriced deeds most extra links are not type P (refinance or junior loans recorded with
+quitclaims, presumably), not purchase loans. File: `~/ptax_explore/link_test.sql` on SOM.
+
+**Step 3: CoreLogic → HMDA lookup table (2026-12-09).** Own DB `~/property_taxes/data/link.duckdb` on SOM; scripts
+`code/build/corelogic/som/o_hmda_purch.sql`, `o_cl_hmda_link.sql`, `o_cl_hmda_diag.sql` (table list in `code/build/corelogic/README.md`).
+HMDA public LAR 2012–24 originated home-purchase loans (2.7–5.4M a year; raw 2007–22 in `gpl_realestate/reverse_mortgages/raw_data/hmda`,
+2023–24 downloaded from FFIEC to `~/property_taxes/data/hmda/`). Usual practice (e.g. Bayer–Ferreira–Ross style deed–HMDA merges):
+year × census tract × loan amount, with lender name to break ties; public HMDA has no date or address, loan amount is rounded to $1k
+before 2018 and given as the midpoint of a $10k bin from 2018 (an earlier exact-amount attempt in `gpl_realestate/Florida-PACE` failed for
+that reason). Here: first-lien HMDA loans in any tract the parcel has on any roll (rolls switch to 2020 tracts before HMDA does: with the
+sale-year roll only, 2021 candidates fell to 69%), HMDA year = CL origination or recording year, CL amount inside the HMDA bin; a CL
+lender ↔ HMDA lender-id crosswalk learned from single-candidate loans (≥ 20 loans and ≥ 10% of the CL lender's, per pre/post-2018 regime;
+6.5–8.3k CL lenders); keep the one lender-confirmed candidate (tier L, 99% of links) or, for CL lenders without a crosswalk entry, the
+only candidate (tier U); 1:1 on both sides. Results (80.7M priced arm's-length deeds, 64% with a CL mortgage): 86% of mortgaged deeds
+have a candidate, 64% are linked; residential individual-buyer deeds (58.0M, 76% with a CL mortgage) 72% linked (75–79% in 2012–17
+with $1k amounts, 65–71% from 2018 with $10k bins). HMDA side: 59–73% of first-lien purchase originations linked per year. Validation:
+CL loan type (conventional/FHA/VA) agrees with HMDA for 98.8% (pre) / 98.4% (post) of tier-L links and 94–95% of tier U, vs 62% for
+the candidates not chosen. Connecticut drops from 82% to 59% linked from 2022 (HMDA uses the new planning-region county codes).
+Why the link rate drops in 2018 (residential individual-buyer mortgaged deeds): it is the $10k amount bins, not the switch from
+respondent id to LEI. Candidates per loan rise from ~2 to 7–8 (2018–21) and 4–5 (2022–24). Unlinked because several candidates
+share the matched lender: 4–5% (2012–17) → 17–18% (2018–21) → 13% (2022–24); several candidates and the CL lender has no crosswalk
+entry: ~1% → 3–4%. The lender disagreeing with every candidate (the symptom of a bad LEI crosswalk) rises only from 4% to 5–6%;
+no candidate falls from 9–13% to 5–6% (wider bins); lost to the 1:1 rule stays at 4–5%. File: `~/ptax_explore/link/why2018.sql` on SOM.
+Interest rate as a tie-breaker (2018+). CL `mortgage_interest_rate` is filled for only 5–10% of the purchase mortgages of
+residential individual-buyer deeds (8.8% 2017, 5.2% 2021, 10.0% 2022; an earlier "100%" was a NULL-averaging error) and rounded
+to 2 decimals; HMDA `interest_rate` is filled for 96–98% of first-lien purchase originations (an earlier "99.97%" had the same NULL error). Where both exist, they agree exactly on 95.9% of tier-L links (within
+1/8 pt 98.3%), on tier-U links only 51% (`rate_check.sql`). Added to the link (tiers LR/UR, same rate within 0.005, HMDA records not
+taken by a base link, 1:1): +148k LR and +11k UR links; HMDA linked share rises by only 0.4–0.7 pp a year (2018 58.8% → 59.5%,
+2021 58.6% → 59.0%, 2024 61.8% → 62.2%), because only ~5% of the tied loans carry a CL rate. Loan type agrees for 99.2% of LR and
+97.9% of UR links. Files: `~/ptax_explore/link/rate_steps.sql`, `series.sql` on SOM.
+
+Fill rates of other fields shared by CL mortgages and HMDA (CL: 1% hash sample of the first mortgage of residential individual-buyer
+deeds, 2012–17 / 2018–24; HMDA: all first-lien purchase originations). CL: loan type 99%; term 96% / 97% (30-yr 87%); rate-type code
+(ADJ/FIX) 8% / 9%; ARM reset date 5%; interest rate 9% / 7%; fixed-or-variable flag always set (one of the two is TRUE, so probably a
+default); borrower 1 name 100%, borrower 2 name 19% / 26%; second mortgage recorded with the deed 4.5%. HMDA 2018–24: loan type,
+total units, construction method, occupancy 100%; term 96–98%; intro-rate period (ARMs) 4–10%; property value ($10k midpoints)
+96–97%; CLTV 92–94%, given to three decimals (36–40% non-integer; modes 80, 95, 96.5, 100); co-applicant present 43–46%; interest
+rate 96–98%. HMDA 2012–17: loan type, occupancy, property type 100%; co-applicant present 44–46%. CL's second-borrower name (19–26%)
+is well below HMDA's co-applicant share (43–46%), so co-borrowers are often missing or folded into borrower 1. Files:
+`~/ptax_explore/link/fill_cl.sql`, `fill_hmda.sql` on SOM.
+
+Staged tie-breaks (2026-12-09; `o_cl_hmda_link.sql` step 6). After the lender (L, or U if no crosswalk entry), filters in order, each
+skipped if it would leave no candidate: R equal rate, V CL sale price in the HMDA property-value $10k bin (2018+), T same loan type
+(all years); linked at the first stage leaving one candidate, earlier stages take HMDA records first, 1:1. Each criterion checked
+on the links made without it: sale price in the value bin for 80.8% of L and 86.2% of LR links vs 18.9% of candidates not chosen;
+loan type agrees for 98.6% of L, 98.1% of LV links vs 60.6% (2018+) and 72.6% (2012–17) of candidates not chosen. New links: LV
+1.75M, UV 129k, LT 499k, UT 36k (L 32.45M, LR 148k, U 268k, UR 11k). LT links are weaker (value in bin 57.7%, rate equal 61% where
+known, vs 80.8% / 97.8% for L); all U tiers are weak (rate equal 48% U, 35% UV, 21% UT). HMDA first-lien purchase loans linked:
+2012–17 66.2–74.2% (+0.8–1.0 pp from T); 2018–24 67.0–70.9% (value +4.8–7.6 pp, loan type +0.9–1.5 pp; was 58.6–64.2% with lender
+and rate only). Residential individual-buyer mortgaged deeds linked: 77.6% overall, 76.1–80.5% (2012–17), 75.0–78.9% (2018–24).
+File: `~/ptax_explore/link/stage_steps.sql` on SOM.
+Loan-type stage dropped again (it is weaker; kept only as a check); lookup rebuilt with lender, rate and property value: HMDA
+linked 65.4–73.3% (2012–17), 65.9–70.0% (2018–24); residential individual-buyer mortgaged deeds 76.4%. Brief CLTV check (2021, CL
+LTV = first mortgage / price where no second mortgage was recorded; HMDA CLTV from the raw file): within 0.5 pt for 65% of links vs
+26% of not-chosen candidates in the same value bin; of 428k loans still tied after the value step, 65k would have exactly one
+candidate with the same LTV (≈ +1.2 pp of 2021 HMDA loans). Not added. File: `~/ptax_explore/link/v_steps.sql` on SOM.
+Would LTV overturn earlier links? (2021 links where the CL deed has no second mortgage, 3.22M): the linked candidate agrees on
+LTV (within 0.5 pt) for 65%; for 29% neither it nor any other candidate agrees (LTV noise); another candidate in the stage's own
+candidate set agrees while the linked one does not for 0.08% of links (LR 1.7%, LV 0.6%, UR 6.0%, UV 1.9%; 0 for L/U by
+construction); a candidate from a lender outside the crosswalk agrees for 5.4% (L 5.8%, LV 3.0%). File: `ltv_override.sql`.
+LTV added as the last round (C: CL all mortgages recorded with the deed / price vs HMDA CLTV, within 0.5 pt; `hmda_purch` and the
+link rebuilt, job 4530722): +223k LC and +35k UC links (loan type agrees 96.8% / 94.2%). HMDA first-lien purchase loans linked
+2018–24: 67.6%, 69.9%, 67.9%, 66.7%, 70.3%, 70.5%, 67.6% (+0.5–1.3 pp); 2012–17 unchanged (65.4–73.3%). Residential individual-buyer
+mortgaged deeds linked: 77.0%.
+
+**Step 4 start: deeds → Data Axle primary family (Bouchet, 1% building samples, 2026-12-09).** Priced arm's-length deeds
+2011–2023 with a buyer surname (590k in `deeds_bld1pct`), matched to the primary family at the address in each annual file
+(2022 dropped). Round 1: deed situs bkey (zip5 + street + house number); with a deed unit number the Data Axle unit must match
+(units normalised: UNIT/APT/STE/# and punctuation stripped), without one the building must have exactly one primary family that
+year. Round 2: the parcel's tax-roll situs address when round 1 finds nothing that year. One primary family per deed × file.
+In the first file whose cut-off is 0–11 months after the sale (deeds 2011–20), 75.0% of deeds have a match (residential
+individual-buyer 77.3%); round 2 adds 0.005% (the sample is drawn on the same address keys, so it can barely help here; location
+matching left for the full data). Surname agreement (any of the primary family's surnames 1–5 = buyer 1 or 2 surname, hashed):
+2–3% in the files before the sale (−4 to −1 years), 82.3% in the first file after it, 84.2% one year later, then 70%, 65%, 60%,
+56%, 52% at +2…+6 years (later moves and resales). Seller surname: 46–55% before, 4.8% in the first file after, ~2% later.
+Residential individual-buyer and SFR subsets within 1–2 pp. Files: `~/ptax_explore/da_link/da_match_1pct.sql`,
+`surname_by_rel_1pct.csv` on Bouchet; full-data version `da_match_full.sql` (job via run_sql.sbatch).
+Prior addresses of matched buyers (1% building sample + `da_bld1pct_fampos`, i.e. every record of the families and persons ever at
+the sampled buildings): of deeds whose buyer surname matches the primary family in the first file after the sale (11.9k–36.0k a
+year), the family (same `family_id`) or one of its persons (`individual_id_1..5`) is found at another address in a file whose
+cut-off precedes the sale for 38% (2011), 43–45% (2013–21), 41% (2022), 32% (2023); by `family_id` alone 32–39%; in a file within
+15 months before the sale 34–41% (2011–21; lower in 2022–23 because the 2022 file is dropped). Seen before only at the purchased
+address 2–4%; not seen anywhere before 52–60%. Residential individual-buyer subset within 0.5 pp. File:
+`~/ptax_explore/da_link/prior_addr_1pct.sql`, `prior_addr_1pct.csv` on Bouchet.
+Full data (job 36382132, 4.6 min, 16c/320G; `da_match_full.sql`, `surname_by_rel_full.csv`, `coverage_full.csv`): 47.8M priced
+arm's-length deeds 2011–20 with a buyer surname; a primary family in the first file 0–11 months after the sale for 69.9%
+(residential individual-buyer 76.2%, others 21.4%); round 2 (tax-roll address) adds 1.1 pp. By year (res./indiv.) 73–84%, but 62.5%
+(2015) and 64.1% (2017): the 2016 and 2018 files come 14 months after the previous one, so some sales have no file 0–11 months later;
+2021–23 36–40% (2022 file dropped). Surname agreement: buyer 2.0–3.4% before the sale, 81.9% in the first file after, 83.8% at +1,
+then 69%, 65%, 60%, 56%, 53%; seller 46–55% before, 4.9% after — the same as the 1% sample.
+Earlier Data Axle address vs the deed's buyer mailing address (1% sample, sales 2011–21; tracked buyers = surname match in the first
+file after the sale, 293k): 43.8% have an earlier address elsewhere; of those, 85.5% have the mailing address = the property. Where
+the mailing address is complete and differs from the property (17.9k), it equals the latest earlier Data Axle address
+(zip5 + street + house number) for 65.7% (62–69% by year; 67.1% any earlier address); same ZIP 74.3% (76.1% any earlier ZIP).
+File: `~/ptax_explore/da_link/prior_mail_1pct.sql` on Bouchet.
+Two-round past address (1% sample, priced arm's-length deeds 2011–21; round 1 = latest earlier Data Axle address elsewhere of the
+matched buyer family/persons, round 2 = deed buyer mailing address if complete and ≠ property): tracked buyers (surname match,
+293k) 59.1% linked (43.8% round 1 + 15.3% mailing only; both available 6.1%); all deeds 48.9% (25.5% round 1, 23.4% mailing only);
+residential individual-buyer deeds 48.1%. Where both exist and disagree (6.2k), the two origin ZIPs are the same ZIP for 25%,
+< 10 km apart for 39%, < 50 km for 67%, 50–500 km 15%, ≥ 500 km 18% (ZIP centroids; median 17 km, p75 172, p90 1,324).
+Distance of linked moves (residential individual-buyer, 227k): ZIP centroids 24.6% same ZIP, 17.4% other state, 74% < 50 km
+(round 1: 15.2% other state, 78% < 50 km; round 2: 20.1%, 69%). Migration-PUMA level vs ACS owner householders who moved
+(2015–19): same MIGPUMA 61.2% vs 63.3%, other state 17.5% vs 15.8%, < 50 km 72.4% vs 73.6%, p75 67 vs 57 km, p90 874 vs 728 km;
+cross-unit median 136 vs 147 km (deed mailing only, full data 2015–19: 59.4%, 18.9%, 68.9%, p75 92, p90 1,070). Files:
+`two_round_1pct.sql` (Bouchet), `dist_q23.sql`, `q3_distance_cdf.png` (scratch).
+
+**Linked table on Bouchet (2026-12-09).** `/nfs/roberts/project/pi_johng/jr2728/ptax_link/link.duckdb`: `da_cl` (Data Axle ↔ deed
+lookup, `code/build/dataaxle/o_da_cl_link.sql`, job 36388851, 7.7 min) and `linked` (`o_linked.sql`, adds the SOM CL-mortgage → HMDA
+link imported as parquet; md5-checked after an interrupted copy). One row per priced arm's-length deed 2012–2024, 81.0M deeds:
+Data Axle primary family in a file 0–24 months after the sale 65.6% (2012–22 70–76%; 2023 25%, 2024 none — files end 2023-06);
+buyer surname match (tracked) 51.0%; earlier Data Axle address 22.1% (43.4% of tracked); past address from either round 49.9%;
+CL purchase mortgage 63.6%; HMDA loan 43.2%; HMDA and tracked 31.9%; HMDA and past address 22.1% (residential individual buyers
+29.5%; 2012–22 27–34%). With the 2022 quarterly replacement, 2021–22 sales reach 71–73% matched.
+
+LLMA (servicer data, SOM) coverage, 1% clip-hash sample of CL first-lien mortgages (type P/R) vs all LLMA originations:
+LLMA has 204M first liens, origination dates at month level (all on the 1st), 5-digit ZIP, exact original balance; it ends in
+2022 (2023: 0.15M, 2024: none). LLMA originations per year relative to CL first liens: 2012 66%, 2015 46%, 2018 39%, 2021 32%,
+2022 21% (≥ 100% in 2003). Share of CL first liens with an LLMA loan of the same ZIP, origination month ±1 and exact balance:
+purchase loans 56% (2012), 43% (2014–17), 32–37% (2018–21), 24% (2022); unique match 28–46%. Files: `llma_cov.sql` (SOM).
+Full-data LLMA check (job 4554759, 49 s; `llma_cov_full.sql`, `llma_cov_full.csv` on SOM) matches the 1% sample within 1 pp:
+CL purchase first liens with an LLMA match 56% (2012), 43% (2014–17), 32–36% (2018–21), 24% (2022), 3% (2023), 0 (2024);
+unique match 46% (2012), 34–36% (2014–17), 28–32% (2018–21), 20% (2022).
+
+### 4.56 Back-of-envelope check of Lomonosov (2022): do no-longer-itemisers take smaller loans? (SOM, 2026-12-09)
+Paper (NJ Middlesex, 2014–19, deeds × mortgages × HMDA): buyers TAXSIM-classified as itemising under 2017 law but not 2018 law cut
+loan/price by 4.3 pp vs itemisers with SALT < $10k; no change for itemisers above the cap. Our check: CL–HMDA linked owner-occupied
+first-lien purchases, residential, individual buyers, deed years 2014–19 (14.8M linked; 7.6M after requiring income, a CL tax bill
+in sale year to +2 and loan/price 0.05–1.2). Classification (rough, no TAXSIM): joint filer if HMDA co-applicant present
+(co-applicant found for 99.8% via re-keyed raw LAR); income = HMDA income; state income tax = 2016 state × AGI-bin TAXSIM average
+rate (`soi_taxsim_bins.csv`); property tax = CL bill; mortgage interest at a fixed 80% LTV × 4% (keeps the outcome out of the
+classification); 2017 law itemise if PT + SIT + MI > $12,700 joint / $6,350 single; 2018 law if min(PT + SIT, 10k) + MI > $24k / $12k.
+Groups: C itemise both, SALT ≤ 10k; T1 stop itemising; T2 itemise both, SALT > 10k; N never itemise. Change in mean loan/price
+(first lien / sale price) from the 2014–17 mean, minus the change for C:
+
+| | 2018 T1 − C | 2019 T1 − C | 2018 T2 − C | 2018 N − C | 2018 ln loan, T1 − C |
+|---|---|---|---|---|---|
+| US | −0.22 pp | −0.68 pp | +0.77 pp | −0.28 pp | +0.7% |
+| NJ | +0.11 pp | +0.04 pp | +0.21 pp | +0.11 pp | +1.6% |
+
+No sign of the 4.3 pp drop: the US T1 − C gap is a tenth of it and the never-itemisers (who face no change) move the same way;
+in NJ the gap is zero. Caveats: our C is 6% joint (paper 3.7%), similar; classification error is large without TAXSIM and other
+deductions. Files: `code/validation/linked/som_tcja_ltv.sql` (SOM, job 4580732, 53 s), `output/validation/linked/tcja_ltv.csv` (group × year means, US and NJ).
+
+### 4.57 Data Axle modelled income (`find`) vs HMDA applicant income (Bouchet `linked`, 2026-12-09)
+Linked deeds 2012–23 with an HMDA loan (income > 0) and a buyer-surname Data Axle primary family in the file after the sale:
+25.5M purchases, all with `find` (censored 0.6%). `find` is stored in dollars ($5,000–$500,000). Pooled: median HMDA $86k vs
+Data Axle $81k; median ratio find/HMDA 0.94; corr of logs 0.48; Spearman 0.51 (within deed year); within ±25% of each other 33%,
+within a factor of 2 73%. Correlation in levels is ≈ 0 because of HMDA outliers (top bin mean $674k vs median $366k). By deed year
+the log correlation falls from 0.51–0.54 (2012–16) to 0.43–0.48 (2017–23) and the median ratio from 1.0–1.2 to 0.76–0.94, as
+HMDA incomes rise (median $75k → $112k) while `find` stays at $77–86k. Binscatter (20 quantile bins): `find` is compressed toward
+the middle, log slope ≈ 0.5 — buyers with HMDA income $28k have median `find` $38k, at $366k only $146k; the 45° line is crossed
+near $100k. Files: `code/validation/linked/inc_levels.sql` (job 36437553, 47 s; ran as `da_link/inc_cmp.sql`), `output/validation/linked/inc_levels_{stats,bins}.csv`;
+plot `output/validation/linked/inc_levels_binscatter.png`.
+
+### 4.58 Repeat appearances in the linked table (Bouchet `linked`, 2026-12-09)
+Deed, CL mortgage and HMDA ids are each unique (81.0M deeds, 51.5M mortgages, 35.0M HMDA records). People repeat: of 38.1M Data Axle
+families matched to a deed with the buyer's surname (41.3M deeds), 7.3% appear on more than one deed (14.5% of tracked deeds;
+2.48M twice, 0.26M three times, 49k four or more). Of the multi-deed families: 2.21M (4.73M deeds) buy different parcels more than a
+year apart (genuine repeat purchases); 0.28M (0.61M deeds) buy different parcels on the same date (multi-parcel purchases);
+0.14M (0.30M deeds) have several deeds for the same parcel on the same date (duplicate deed records of one sale); 0.16M other.
+317k families are the primary family at 2+ parcels in the same post-sale file (693k deeds) — one household cannot live at two
+addresses, so these are parcels sharing an address key (multi-parcel lots, condos without unit). With HMDA linked: 25.8M deeds,
+24.4M families (5.5% of deeds are a family's second or later appearance). Job 36437952 (`code/validation/linked/repeat_buyers.sql`, 25 s).
+
+### 4.59 Repeat buyers: change in HMDA income vs change in Data Axle `find` (Bouchet `linked`, 2026-12-09)
+Families on two consecutive HMDA-linked purchases > 1 year apart at different parcels, both with a buyer-surname Data Axle match:
+1.37M pairs (1.27M families), median gap 4 years; the two Data Axle files always differ. Median change HMDA +$28k, Data Axle +$33k;
+HMDA income rises in 81% of pairs, Data Axle in 70%; same sign 67%. Correlation of log changes 0.22 (slope of Data Axle on HMDA
+0.32); Spearman of dollar changes 0.23; Pearson in dollars or percent ≈ 0.01 (HMDA outliers). Binscatter (20 bins of the HMDA
+change): Data Axle rises by +15–20% / +$15k even where HMDA income is flat or falling, and only +95% / +$67k in the top bin
+(HMDA +277% / +$230k); bin medians cross the 45° line near +45% / +$40k; the p25–p75 band is ±50–80 pp wide in every bin.
+Files: `code/validation/linked/inc_changes.sql` (job 36438262, 43 s), `output/validation/linked/inc_changes_{stats,bins}.csv`; plots
+`output/validation/linked/inc_changes_{pct,raw}.png` (`inc_binscatters.R`).
