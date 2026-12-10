@@ -1,0 +1,140 @@
+==== Specification 'level': event studies on the county's 2017-18 change in the post-itemisation state income tax rate dtau18 (pp), TY2011-2022, ref 2016,
+without FL and TX; county FE and year or state x year FE, weighted by 2016 SOI returns, SE clustered by state
+Counties 2,820; dtau18: weighted mean 0.8771, weighted SD 0.5721, unweighted SD 0.3439, share of its weighted variance within states 0.40
+
+-- County and year FE, weighted by 2016 returns
+                            returns_k    returns_top_k           top_share
+Dependent Var.:             returns_k    returns_top_k           top_share
+                                                                          
+dtau18 x year = 2011   -16.18 (11.55) -16.19** (6.663)  -1.064*** (0.2488)
+dtau18 x year = 2012  -23.59* (14.04) -12.98** (5.315) -0.8600*** (0.2035)
+dtau18 x year = 2013   -15.20 (10.12) -10.26** (4.289) -0.6744*** (0.1618)
+dtau18 x year = 2014   -7.220 (6.306) -5.736** (2.753) -0.3973*** (0.1129)
+dtau18 x year = 2015 3.245*** (1.073)   -1.693 (1.097)  -0.1397** (0.0583)
+dtau18 x year = 2017   7.664* (3.885)  4.715** (1.870)  0.2750*** (0.0760)
+dtau18 x year = 2018   7.805* (4.128)  9.644** (3.847)  0.5577*** (0.1618)
+dtau18 x year = 2019    12.52 (12.81)  11.33** (5.347)  0.6814*** (0.2192)
+dtau18 x year = 2020    39.02 (25.51)   11.58* (6.848)     0.4862 (0.3309)
+dtau18 x year = 2021    9.067 (12.11)  24.16** (11.17)   1.224*** (0.4395)
+dtau18 x year = 2022   -2.104 (5.329)  28.17** (12.05)   1.397*** (0.4464)
+Fixed-Effects:       ---------------- ---------------- -------------------
+county                            Yes              Yes                 Yes
+year                              Yes              Yes                 Yes
+____________________ ________________ ________________ ___________________
+S.E.: Clustered             by: state        by: state           by: state
+Observations                   33,814           32,177              32,177
+R2                             0.9987           0.9462              0.9643
+Within R2                      0.0632           0.2305              0.2615
+---
+Signif. codes: 0 '***' 0.01 '**' 0.05 '*' 0.1 ' ' 1
+Joint tests (Wald, clustered): pre-period 2011-2015 and 2017 = 0, post-period 2018-2022 = 0
+  returns_k      pre: F 12.47, p 0.000 | post: F 22.06, p 0.000
+  returns_top_k  pre: F 18.92, p 0.000 | post: F 19.21, p 0.000
+  top_share      pre: F 48.36, p 0.000 | post: F 17.07, p 0.000
+
+-- County and state × year FE, weighted by 2016 returns
+                             returns_k     returns_top_k           top_share
+Dependent Var.:              returns_k     returns_top_k           top_share
+                                                                            
+dtau18 x year = 2011    -5.929 (7.494) -17.30*** (4.857)  -1.770*** (0.3381)
+dtau18 x year = 2012  -14.43** (6.456) -13.77*** (3.856)  -1.351*** (0.2704)
+dtau18 x year = 2013   -8.843* (4.488) -10.89*** (3.124)  -1.068*** (0.2143)
+dtau18 x year = 2014    -2.933 (2.476) -5.816*** (2.128) -0.5914*** (0.1516)
+dtau18 x year = 2015 4.169*** (0.9636)  -1.672* (0.9221) -0.2256*** (0.0746)
+dtau18 x year = 2017  5.777*** (1.298)  5.366*** (1.296)  0.4780*** (0.1032)
+dtau18 x year = 2018  6.823*** (1.377)  10.95*** (2.557)  0.9889*** (0.2032)
+dtau18 x year = 2019     5.742 (5.984)  12.26*** (4.049)   1.182*** (0.2994)
+dtau18 x year = 2020     15.58 (10.53)   11.82** (5.564)   0.9710** (0.4567)
+dtau18 x year = 2021    -3.921 (6.138)  24.54*** (7.659)   2.257*** (0.5721)
+dtau18 x year = 2022    -6.857 (8.766)  28.67*** (7.883)   2.519*** (0.5924)
+Fixed-Effects:       ----------------- ----------------- -------------------
+county                             Yes               Yes                 Yes
+state-year                         Yes               Yes                 Yes
+____________________ _________________ _________________ ___________________
+S.E.: Clustered              by: state         by: state           by: state
+Observations                    33,802            32,165              32,165
+R2                              0.9993            0.9677              0.9795
+Within R2                       0.0127            0.1773              0.4264
+---
+Signif. codes: 0 '***' 0.01 '**' 0.05 '*' 0.1 ' ' 1
+Joint tests (Wald, clustered): pre-period 2011-2015 and 2017 = 0, post-period 2018-2022 = 0
+  returns_k      pre: F 46.58, p 0.000 | post: F 76.00, p 0.000
+  returns_top_k  pre: F 46.22, p 0.000 | post: F 72.71, p 0.000
+  top_share      pre: F 100.59, p 0.000 | post: F 238.50, p 0.000
+
+Outcome means (2016, weighted by 2016 returns):
+   returns_k returns_top_k top_share
+       <num>         <num>     <num>
+1:   534.929        30.572     4.688
+
+==== Specification 'log_ntr': event studies on the county's 2017-18 log change of the net-of-tax rate dN18 = log((100 - tau18) / (100 - tau17)), TY2011-2022, ref 2016,
+without FL and TX; county FE and year or state x year FE, weighted by 2016 SOI returns, SE clustered by state
+Counties 2,820; dN18: weighted mean -0.0091, weighted SD 0.0060, unweighted SD 0.0036, share of its weighted variance within states 0.41
+Coefficients of top_share are multiplied by 0.01 in the csv and figure (raw coefficients below)
+Top class published as zero (missing in log): 12 county-years
+
+-- County and year FE, weighted by 2016 returns
+                               l_ret             l_top         top_share
+Dependent Var.:                l_ret             l_top         top_share
+                                                                        
+dN18 x year = 2011   0.6227 (0.6611)   -0.2815 (2.209)  101.6*** (23.33)
+dN18 x year = 2012   0.6070 (0.5482)     2.624 (1.896)  82.06*** (19.09)
+dN18 x year = 2013   0.2595 (0.4370)     1.034 (1.483)  64.34*** (15.18)
+dN18 x year = 2014  -0.0527 (0.3182)     1.509 (1.202)  37.92*** (10.62)
+dN18 x year = 2015  -0.2377 (0.1478)   0.3969 (0.6712)   13.36** (5.507)
+dN18 x year = 2017   0.0753 (0.1066)   0.8116 (0.5094) -26.29*** (7.138)
+dN18 x year = 2018   0.2176 (0.2137) 2.804*** (0.8871) -53.30*** (15.20)
+dN18 x year = 2019 1.796*** (0.3652)  4.521*** (1.243) -65.15*** (20.63)
+dN18 x year = 2020 2.802*** (0.4031)  8.514*** (1.875)    -46.86 (31.40)
+dN18 x year = 2021 2.922*** (0.3996)  12.69*** (1.735) -117.1*** (41.32)
+dN18 x year = 2022 2.791*** (0.5956)  14.32*** (1.355) -133.3*** (41.89)
+Fixed-Effects:     ----------------- ----------------- -----------------
+county                           Yes               Yes               Yes
+year                             Yes               Yes               Yes
+__________________ _________________ _________________ _________________
+S.E.: Clustered            by: state         by: state         by: state
+Observations                  33,814            32,171            32,177
+R2                            0.9996            0.9981            0.9645
+Within R2                     0.0460            0.0930            0.2659
+---
+Signif. codes: 0 '***' 0.01 '**' 0.05 '*' 0.1 ' ' 1
+Joint tests (Wald, clustered): pre-period 2011-2015 and 2017 = 0, post-period 2018-2022 = 0
+  l_ret          pre: F 10.03, p 0.000 | post: F 17.62, p 0.000
+  l_top          pre: F 15.78, p 0.000 | post: F 72.59, p 0.000
+  top_share      pre: F 49.93, p 0.000 | post: F 17.41, p 0.000
+
+-- County and state × year FE, weighted by 2016 returns
+                              l_ret             l_top         top_share
+Dependent Var.:               l_ret             l_top         top_share
+                                                                       
+dN18 x year = 2011  0.7325 (0.7498)    -1.234 (1.444)  166.8*** (31.40)
+dN18 x year = 2012  0.7678 (0.6981)     1.559 (1.948)  127.4*** (25.16)
+dN18 x year = 2013  0.4641 (0.5297)    0.1615 (1.275)  100.7*** (19.94)
+dN18 x year = 2014  0.0222 (0.4060)    0.9678 (1.238)  55.77*** (14.15)
+dN18 x year = 2015 -0.2104 (0.2058)   0.7787 (0.6425)  21.29*** (6.980)
+dN18 x year = 2017 -0.0750 (0.2254) 1.105*** (0.3330) -45.12*** (9.611)
+dN18 x year = 2018 -0.2436 (0.4229) 3.105*** (0.4647) -93.31*** (18.91)
+dN18 x year = 2019  1.457* (0.7603) 5.319*** (0.7166) -111.6*** (27.95)
+dN18 x year = 2020 3.883*** (1.266)  10.60*** (1.011)  -91.97** (42.97)
+dN18 x year = 2021  3.287** (1.458)  16.25*** (2.011) -212.7*** (53.22)
+dN18 x year = 2022    2.187 (1.589)  18.45*** (2.446) -237.1*** (55.04)
+Fixed-Effects:     ---------------- ----------------- -----------------
+county                          Yes               Yes               Yes
+state-year                      Yes               Yes               Yes
+__________________ ________________ _________________ _________________
+S.E.: Clustered           by: state         by: state         by: state
+Observations                 33,802            32,159            32,165
+R2                           0.9998            0.9987            0.9796
+Within R2                    0.0407            0.0970            0.4280
+---
+Signif. codes: 0 '***' 0.01 '**' 0.05 '*' 0.1 ' ' 1
+Joint tests (Wald, clustered): pre-period 2011-2015 and 2017 = 0, post-period 2018-2022 = 0
+  l_ret          pre: F 18.34, p 0.000 | post: F 215.28, p 0.000
+  l_top          pre: F 18.98, p 0.000 | post: F 91.75, p 0.000
+  top_share      pre: F 98.21, p 0.000 | post: F 235.03, p 0.000
+
+Outcome means (2016, weighted by 2016 returns):
+    l_ret l_top top_share
+    <num> <num>     <num>
+1: 12.084 8.809     4.688
+

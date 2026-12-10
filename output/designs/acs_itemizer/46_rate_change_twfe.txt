@@ -1,0 +1,46 @@
+Change in the county's post-itemisation state income tax rate (pp of AGI), TY2012-2022, county and year FE, SE clustered by state (51)
+County-years: 34,545 (counties 3,155); top class folded (b, c missing): 1,578
+
+== Weighted by 2016 SOI returns (county-years without a 2016 county code: 20) ==
+                      (a) returns (b) top-class .. (c) top-class..
+Dependent Var.:             d_tau            d_tau           d_tau
+                                                                  
+returns_k       -0.0001 (8.84e-5)                                 
+returns_top_k                     -0.0001 (0.0003)                
+top_share                                          0.0047 (0.0053)
+Fixed-Effects:  ----------------- ---------------- ---------------
+county                        Yes              Yes             Yes
+year                          Yes              Yes             Yes
+_______________ _________________ ________________ _______________
+S.E.: Clustered         by: state        by: state       by: state
+Observations               34,525           32,929          32,929
+R2                         0.4904           0.4907          0.4908
+Within R2                  0.0003             4e-5          0.0002
+
+                (a) on the (b)-..
+Dependent Var.:             d_tau
+                                 
+returns_k       -0.0001 (8.84e-5)
+returns_top_k                    
+top_share                        
+Fixed-Effects:  -----------------
+county                        Yes
+year                          Yes
+_______________ _________________
+S.E.: Clustered         by: state
+Observations               32,929
+R2                         0.4909
+Within R2                  0.0003
+---
+Signif. codes: 0 '***' 0.01 '**' 0.05 '*' 0.1 ' ' 1
+
+Regressors (county-years in the regression samples): mean, SD, within-county SD (after county and year FE)
+  returns_k      mean    48.491  SD   156.720  within SD   7.064
+  returns_top_k  mean     2.684  SD    11.619  within SD   2.899
+  top_share      mean     2.957  SD     2.427  within SD   0.621
+  d_tau          mean     0.028  SD     0.259
+
+Scale: one within-county SD of the regressor times the coefficient, in pp of d_tau
+  (a) returns              weighted within SD 34.583 -> -0.0043 pp
+  (b) top-class returns    weighted within SD 14.119 -> -0.0016 pp
+  (c) top-class share      weighted within SD 0.820 -> 0.0039 pp

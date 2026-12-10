@@ -1,0 +1,85 @@
+State-to-state flow (returns; log flow, or log odds of moving o -> d vs staying in o) on pair + year fixed effects and year x the pair differential (destination - origin) in the
+TY2017 -> TY2018 change of the effective state income tax rate; 2417 pairs of 50 states, 2012-2019, reference year 2017.
+dR by state: mean 0.59 pp, SD 0.32, range 0.02 to 1.22; pair differential SD 0.45 pp. SE clustered by origin and destination.
+
+Event study: b = log points per pp of differential, relative to 2017
+     outcome measure        weight     y       b     se
+      <char>  <char>        <char> <int>   <num>  <num>
+ 1: log flow    rate    unweighted  2012 -0.0045 0.0406
+ 2: log flow    rate    unweighted  2013  0.0065 0.0362
+ 3: log flow    rate    unweighted  2014 -0.0268 0.0318
+ 4: log flow    rate    unweighted  2015 -0.0244 0.0410
+ 5: log flow    rate    unweighted  2016 -0.0188 0.0193
+ 6: log flow    rate    unweighted  2017  0.0000 0.0000
+ 7: log flow    rate    unweighted  2018 -0.0021 0.0132
+ 8: log flow    rate    unweighted  2019 -0.0228 0.0172
+ 9: log flow    rate flow-weighted  2012  0.0936 0.0452
+10: log flow    rate flow-weighted  2013  0.0709 0.0356
+11: log flow    rate flow-weighted  2014  0.0109 0.0407
+12: log flow    rate flow-weighted  2015  0.0306 0.0457
+13: log flow    rate flow-weighted  2016  0.0042 0.0217
+14: log flow    rate flow-weighted  2017  0.0000 0.0000
+15: log flow    rate flow-weighted  2018  0.0140 0.0139
+16: log flow    rate flow-weighted  2019 -0.0067 0.0186
+17: log flow subsidy    unweighted  2012 -0.0486 0.0521
+18: log flow subsidy    unweighted  2013 -0.0327 0.0462
+19: log flow subsidy    unweighted  2014 -0.0665 0.0408
+20: log flow subsidy    unweighted  2015 -0.0759 0.0524
+21: log flow subsidy    unweighted  2016 -0.0342 0.0234
+22: log flow subsidy    unweighted  2017  0.0000 0.0000
+23: log flow subsidy    unweighted  2018 -0.0215 0.0172
+24: log flow subsidy    unweighted  2019 -0.0534 0.0222
+25: log flow subsidy flow-weighted  2012  0.0893 0.0516
+26: log flow subsidy flow-weighted  2013  0.0661 0.0394
+27: log flow subsidy flow-weighted  2014  0.0016 0.0458
+28: log flow subsidy flow-weighted  2015  0.0208 0.0522
+29: log flow subsidy flow-weighted  2016 -0.0009 0.0242
+30: log flow subsidy flow-weighted  2017  0.0000 0.0000
+31: log flow subsidy flow-weighted  2018  0.0096 0.0167
+32: log flow subsidy flow-weighted  2019 -0.0156 0.0223
+33: log odds    rate    unweighted  2012  0.0002 0.0398
+34: log odds    rate    unweighted  2013  0.0100 0.0357
+35: log odds    rate    unweighted  2014 -0.0261 0.0311
+36: log odds    rate    unweighted  2015 -0.0267 0.0410
+37: log odds    rate    unweighted  2016 -0.0212 0.0189
+38: log odds    rate    unweighted  2017  0.0000 0.0000
+39: log odds    rate    unweighted  2018 -0.0044 0.0122
+40: log odds    rate    unweighted  2019 -0.0280 0.0155
+41: log odds    rate flow-weighted  2012  0.1011 0.0419
+42: log odds    rate flow-weighted  2013  0.0773 0.0343
+43: log odds    rate flow-weighted  2014  0.0145 0.0394
+44: log odds    rate flow-weighted  2015  0.0304 0.0459
+45: log odds    rate flow-weighted  2016  0.0023 0.0211
+46: log odds    rate flow-weighted  2017  0.0000 0.0000
+47: log odds    rate flow-weighted  2018  0.0076 0.0133
+48: log odds    rate flow-weighted  2019 -0.0204 0.0171
+49: log odds subsidy    unweighted  2012 -0.0454 0.0511
+50: log odds subsidy    unweighted  2013 -0.0315 0.0456
+51: log odds subsidy    unweighted  2014 -0.0680 0.0402
+52: log odds subsidy    unweighted  2015 -0.0802 0.0526
+53: log odds subsidy    unweighted  2016 -0.0385 0.0231
+54: log odds subsidy    unweighted  2017  0.0000 0.0000
+55: log odds subsidy    unweighted  2018 -0.0215 0.0159
+56: log odds subsidy    unweighted  2019 -0.0556 0.0200
+57: log odds subsidy flow-weighted  2012  0.0957 0.0485
+58: log odds subsidy flow-weighted  2013  0.0711 0.0384
+59: log odds subsidy flow-weighted  2014  0.0040 0.0446
+60: log odds subsidy flow-weighted  2015  0.0193 0.0527
+61: log odds subsidy flow-weighted  2016 -0.0037 0.0237
+62: log odds subsidy flow-weighted  2017  0.0000 0.0000
+63: log odds subsidy flow-weighted  2018  0.0035 0.0163
+64: log odds subsidy flow-weighted  2019 -0.0292 0.0211
+     outcome measure        weight     y       b     se
+      <char>  <char>        <char> <int>   <num>  <num>
+
+Pooled: coefficient on differential x (year >= 2018)
+    outcome measure        weight  b_post se_post n_pairs n_obs
+     <char>  <char>        <char>   <num>   <num>   <int> <int>
+1: log flow    rate    unweighted -0.0011  0.0238    2417 19336
+2: log flow    rate flow-weighted -0.0314  0.0262    2417 19336
+3: log flow subsidy    unweighted  0.0055  0.0292    2417 19336
+4: log flow subsidy flow-weighted -0.0325  0.0281    2417 19336
+5: log odds    rate    unweighted -0.0056  0.0218    2417 19336
+6: log odds    rate flow-weighted -0.0440  0.0239    2417 19336
+7: log odds subsidy    unweighted  0.0054  0.0267    2417 19336
+8: log odds subsidy flow-weighted -0.0439  0.0259    2417 19336

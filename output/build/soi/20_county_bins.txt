@@ -1,0 +1,47 @@
+County x AGI class bins (20_county_bins.R); classes with AGI > 0; folds merged or pooled with their receiver
+
+2011: 3142 counties x 6 classes; returns folded: interior/top classes merged into their receiver 306, classes lost to the under-$1 class 0 (counties 0), under-$1 class folded up 71 (receiver mean < $1 or above its class: 5); folded item cells (published returns) joint 92, n2 0, dependents 231, wages 127, interest 108, dividends 519, capgain 534, ira 1838, pensions 1066, unemp 3712, ss 1234, sit 2142, salestax 4522, retax 751
+2012: 3142 counties x 7 classes; returns folded: interior/top classes merged into their receiver 212, classes lost to the under-$1 class 0 (counties 0), under-$1 class folded up 70 (receiver mean < $1 or above its class: 22); folded item cells (published returns) joint 182, n2 0, dependents 276, wages 117, interest 167, dividends 756, capgain 852, ira 2075, pensions 1084, unemp 4040, ss 3184, sit 2711, salestax 4450, retax 1596
+2013: 3142 counties x 7 classes; returns folded: interior/top classes merged into their receiver 211, classes lost to the under-$1 class 7 (counties 1), under-$1 class folded up 65 (receiver mean < $1 or above its class: 21); folded item cells (published returns) joint 199, n2 0, dependents 280, wages 130, interest 196, dividends 798, capgain 755, ira 2073, pensions 1069, unemp 4138, ss 3175, sit 2727, salestax 4510, retax 1724
+2014: 3141 counties x 7 classes; returns folded: interior/top classes merged into their receiver 168, classes lost to the under-$1 class 0 (counties 0), under-$1 class folded up 75 (receiver mean < $1 or above its class: 29); folded item cells (published returns) joint 190, n2 0, dependents 275, wages 132, interest 218, dividends 810, capgain 760, ira 1983, pensions 1006, unemp 4482, ss 3068, sit 2955, salestax 4594, retax 1930
+2015: 3141 counties x 7 classes; returns folded: interior/top classes merged into their receiver 191, classes lost to the under-$1 class 0 (counties 0), under-$1 class folded up 62 (receiver mean < $1 or above its class: 21); folded item cells (published returns) joint 192, n2 0, dependents 266, elderly 401, wages 104, interest 216, dividends 798, capgain 761, ira 1927, pensions 968, unemp 4726, ss 2949, sit 2875, salestax 4494, retax 1834
+2016: 3141 counties x 7 classes; returns folded: interior/top classes merged into their receiver 223, classes lost to the under-$1 class 1 (counties 1), under-$1 class folded up 45 (receiver mean < $1 or above its class: 20); folded item cells (published returns) joint 174, n2 0, dependents 258, elderly 409, wages 83, interest 221, dividends 821, capgain 786, ira 1859, pensions 963, unemp 4932, ss 2967, sit 2800, salestax 4296, retax 1744, pptax 3211
+2017: 3141 counties x 7 classes; returns folded: interior/top classes merged into their receiver 203, classes lost to the under-$1 class 0 (counties 0), under-$1 class folded up 50 (receiver mean < $1 or above its class: 19); folded item cells (published returns) joint 178, n2 0, dependents 256, elderly 351, wages 88, interest 226, dividends 812, capgain 761, ira 1733, pensions 915, unemp 5175, ss 2911, sit 2853, salestax 4203, retax 1784, pptax 3260
+2018: 3141 counties x 7 classes; returns folded: interior/top classes merged into their receiver 163, classes lost to the under-$1 class 1 (counties 1), under-$1 class folded up 47 (receiver mean < $1 or above its class: 21); folded item cells (published returns) joint 204, n2 1, dependents 268, elderly 321, wages 88, interest 220, dividends 865, capgain 852, pens1750 583, unemp 4841, ss 2346, sit 4587, salestax 6275, retax 4463, pptax 5485, salt_lim 4121
+2019: 3142 counties x 7 classes; returns folded: interior/top classes merged into their receiver 142, classes lost to the under-$1 class 0 (counties 0), under-$1 class folded up 39 (receiver mean < $1 or above its class: 20); folded item cells (published returns) joint 207, n2 1, elderly 320, wages 94, interest 222, dividends 885, capgain 879, ira 1677, pensions 884, unemp 4904, ss 2375, sit 4667, salestax 6213, retax 4578, pptax 5553, salt_lim 4265
+2020: 3142 counties x 7 classes; returns folded: interior/top classes merged into their receiver 118, classes lost to the under-$1 class 0 (counties 0), under-$1 class folded up 16 (receiver mean < $1 or above its class: 10); folded item cells (published returns) joint 196, n2 0, elderly 303, wages 84, interest 190, dividends 801, capgain 771, ira 1965, pensions 811, unemp 2314, ss 2342, sit 4822, salestax 6230, retax 4773, pptax 5651, salt_lim 4368
+2021: 3143 counties x 7 classes; returns folded: interior/top classes merged into their receiver 73, classes lost to the under-$1 class 1 (counties 1), under-$1 class folded up 22 (receiver mean < $1 or above its class: 13); folded item cells (published returns) joint 193, n2 1, elderly 178, wages 67, interest 144, dividends 681, capgain 551, ira 1276, pensions 595, unemp 3169, ss 2023, sit 4578, salestax 5928, retax 4532, pptax 5274, salt_lim 4109
+2022: 3143 counties x 7 classes; returns folded: interior/top classes merged into their receiver 61, classes lost to the under-$1 class 2 (counties 1), under-$1 class folded up 88 (receiver mean < $1 or above its class: 34); folded item cells (published returns) joint 239, n2 0, elderly 209, wages 57, interest 177, dividends 856, capgain 778, ira 1511, pensions 711, unemp 5341, ss 2202, sit 4885, salestax 6349, retax 4871, pptax 5780, salt_lim 4438
+
+Rows 258,682; county-years 37,700; bins per county-year:      1     2     3     4     5     6     7     10     4    17    26   308  4376 32959 
+Merged bins by members (all years):
+          members     N
+           <char> <int>
+ 1:           7-8  1530
+ 2:           6-7   244
+ 3:         6-7-8    53
+ 4:           5-6    26
+ 5:           2-3    16
+ 6: 2-3-4-5-6-7-8     9
+ 7:           4-5     8
+ 8:         5-6-7     8
+ 9:       4-5-6-7     7
+10:       5-6-7-8     7
+
+Bins with a negative share of wages, interest, dividends, pensions, unemployment or Social Security: 0 (mean_ok = 0: 0)
+
+Ratios outside [0, 1] (joint, elderly per return) or shares of AGI outside [-1, 2] (mean_ok bins):
+     year joint_out elderly_out wage_share_out na_wages na_sit
+    <int>     <int>       <int>          <int>    <int>  <int>
+ 1:  2011         0           0              0        0      0
+ 2:  2012         0           0              1        0      0
+ 3:  2013         0           0              2        0      0
+ 4:  2014         2           0              1        0      0
+ 5:  2015         0           0              0        0      0
+ 6:  2016         0           0              7        0      0
+ 7:  2017         4           0              6        0      0
+ 8:  2018         1           0              8        0      0
+ 9:  2019         0           0              7        0      0
+10:  2020         1           0             10        0      0
+11:  2021         5           0             10        0      0
+12:  2022         1           0              7        0      0

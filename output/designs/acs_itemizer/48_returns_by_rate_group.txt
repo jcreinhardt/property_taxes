@@ -1,0 +1,49 @@
+County groups fixed at TY2017 (tau = post-itemisation state income tax rate, pp of AGI; population July 1, 2017)
+      grp counties states  pop_m pop_share tau_min tau_max
+   <char>    <int>  <int>  <num>     <num>   <num>   <num>
+1:   zero      596      9  69.85      21.5   0.000   0.000
+2:    low     1323     32 127.65      39.3   0.001   2.837
+3:   high     1222     29 127.61      39.3   2.837   5.673
+Median split between tau 2.837 and 2.837 pp; Connecticut's counties are all in group 'high'
+Zero-rate states (all counties):  AK FL NV NH SD TX WA WY 
+States split between zero and positive:  TN 
+States split between the two halves:  AL AR CA DE GA ID IL KS KY MO NE NJ NY NC OK SC UT VT 
+
+Total returns (millions) and index 2017 = 100:
+Key: <year>
+     year   high    low   zero
+    <int>  <num>  <num>  <num>
+ 1:  2011 57.602 57.428 30.252
+ 2:  2012 57.223 57.129 29.935
+ 3:  2013 57.769 57.645 30.423
+ 4:  2014 58.322 58.031 30.696
+ 5:  2015 59.124 58.598 31.256
+ 6:  2016 59.186 58.554 31.348
+ 7:  2017 59.974 59.248 32.439
+ 8:  2018 60.333 59.579 32.724
+ 9:  2019 61.585 61.057 34.182
+10:  2020 64.077 63.479 35.618
+11:  2021 62.254 61.792 34.666
+12:  2022 62.136 61.469 35.103
+Key: <year>
+     year  high   low  zero
+    <int> <num> <num> <num>
+ 1:  2011  96.0  96.9  93.3
+ 2:  2012  95.4  96.4  92.3
+ 3:  2013  96.3  97.3  93.8
+ 4:  2014  97.2  97.9  94.6
+ 5:  2015  98.6  98.9  96.4
+ 6:  2016  98.7  98.8  96.6
+ 7:  2017 100.0 100.0 100.0
+ 8:  2018 100.6 100.6 100.9
+ 9:  2019 102.7 103.1 105.4
+10:  2020 106.8 107.1 109.8
+11:  2021 103.8 104.3 106.9
+12:  2022 103.6 103.7 108.2
+
+Growth of total returns (%):
+      grp g2011_17 g2017_19 g2017_22
+   <char>    <num>    <num>    <num>
+1:   high     4.12     2.69     3.60
+2:    low     3.17     3.05     3.75
+3:   zero     7.23     5.37     8.21

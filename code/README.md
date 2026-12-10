@@ -25,7 +25,7 @@ code/
 │   ├── acs_itemizer/     SOI-calibrated itemiser imputation in the ACS microdata; out-migration by origin x household cell
 │   ├── assessment_lag/   how much effective-rate variation is assessment ratio vs nominal rate; levy offset; tracking
 │   └── border_parcel/    parcel-level border event studies: local fits at 5-km boundary points, fixed bandwidth, CTY aggregation
-├── validation/   data checks that belong to no design: dataaxle/, corelogic/, coverage/, linked/ (move-and-purchase dataset)
+├── validation/   data checks that belong to no design: dataaxle/, corelogic/, coverage/, acs/, soi/, linked/ (move-and-purchase dataset)
 ├── paper/        figures for text/
 └── archive/      retired code by date: 2026-10-gen1 (2025 designs), 2026-10-household-salt-cap, 2026-10-superseded
 ```

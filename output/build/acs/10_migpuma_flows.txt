@@ -1,0 +1,59 @@
+Migration PUMAs by year (current residence; origins of within- and between-state movers):
+     year n_now n_orig
+    <int> <int>  <int>
+ 1:  2012   982    982
+ 2:  2013   982    982
+ 3:  2014   982    982
+ 4:  2015   982    982
+ 5:  2016   982    982
+ 6:  2017   982    982
+ 7:  2018   982    982
+ 8:  2019   982    982
+ 9:  2020   982    982
+10:  2021   982    982
+
+Summed to states vs build/acs/09: 23458 cells, max abs difference persons 0.000000, households 0.000000, records 0
+
+== Off-diagonal cells between the 982 migration PUMAs (963,342 ordered pairs) ==
+Key: <year>
+     year nonzero_cells share_nonzero share_cells_within_state hh_records
+    <int>         <int>         <num>                    <num>      <int>
+ 1:  2012         44358        0.0460                    0.345      43260
+ 2:  2013         45212        0.0469                    0.340      46296
+ 3:  2014         45136        0.0469                    0.339      46902
+ 4:  2015         45439        0.0472                    0.340      47775
+ 5:  2016         45374        0.0471                    0.339      49003
+ 6:  2017         45741        0.0475                    0.339      50500
+ 7:  2018         45815        0.0476                    0.343      51928
+ 8:  2019         45769        0.0475                    0.341      51796
+ 9:  2020         40999        0.0426                    0.371      36932
+10:  2021         45708        0.0474                    0.340      52638
+    median_records_nonzero cells_ge20_hh flow_share_cells_ge20 movers_hh_m
+                     <num>         <int>                 <num>       <num>
+ 1:                      1           126                 0.109        4.90
+ 2:                      1           135                 0.109        5.09
+ 3:                      1           143                 0.113        5.14
+ 4:                      1           133                 0.109        5.24
+ 5:                      1           139                 0.110        5.32
+ 6:                      1           160                 0.121        5.40
+ 7:                      1           163                 0.119        5.56
+ 8:                      1           161                 0.118        5.58
+ 9:                      1           102                 0.093        5.35
+10:                      1           182                 0.130        6.15
+    within_state_hh_m
+                <num>
+ 1:              2.60
+ 2:              2.67
+ 3:              2.71
+ 4:              2.76
+ 5:              2.81
+ 6:              2.89
+ 7:              2.96
+ 8:              3.00
+ 9:              2.86
+10:              3.26
+
+== Size of a migration PUMA: households living there a year ago (stayers + movers out), 2019 ==
+   units min_hh  p10_hh median_hh  max_hh median_records
+   <int>  <num>   <num>     <num>   <num>          <num>
+1:   982  29954 43061.1   64084.5 3345135          753.5
