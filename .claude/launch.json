@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "salt-dashboard",
+      "runtimeExecutable": "Rscript",
+      "runtimeArgs": ["-e", "shiny::runApp('code/dashboard', port = 8765, launch.browser = FALSE)"],
+      "port": 8765
+    }
+  ]
+}

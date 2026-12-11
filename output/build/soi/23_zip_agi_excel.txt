@@ -1,0 +1,565 @@
+SOI ZIP x AGI class from the state Excel files (23_zip_agi_excel.py)
+starred zero -> NA (collapsed into another class of the ZIP); starred cells holding a value keep it; unstarred text -> NA; plain zeros kept.
+Files the IRS does not have (CSV values used, no stars, stars_unreliable = 1): 11zp21md.xls
+
+2011: 26 kept variables (Excel column other than the CSV position: none); classes $1 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more
+  rows 194817 (27483 total rows, 167334 class rows); vs CSV: class rows not in the CSV 0, CSV rows not in the Excel files 0; cells compared 4287348, mismatches 273, starred where the CSV is nonzero 1136074
+  starred cells 1136345 (holding a value, kept: 267); unstarred text cells 0; ZIP class rows with N1 = 0 unstarred 1195
+  ZIP class rows, starred zero (NA) / plain zero: N1 20140/1195, MARS2 24260/1196, N2 20144/1195, NUMDEP 24742/1203, A00100 20121/1195, N00200 21512/1195, A00200 21512/1195, N00300 26500/1195, A00300 26500/1195, N00600 44594/1215, A00600 44594/1215, N01000 50279/1225, A01000 50283/1226, A01400 63309/1321, A01700 42313/1205, A02300 70203/4807, N02500 55553/1321, A02500 55553/1321, N04470 37666/1282, A04470 37666/1282, N18425 56240/1813, A18425 56240/1813, N18450 90206/4764, A18450 90206/4764, N18500 42842/1367, A18500 42842/1367
+    me 4973 stub 1 A01000: excel 8.0 csv 3.0
+    me 4973 stub 1 A01400: excel 342.0 csv 299.0
+    me 4973 stub 2 A00600: excel 74.0 csv 46.0
+    me 4973 stub 2 A01000: excel 194.0 csv 157.0
+    me 4973 stub 2 A02300: excel 128.0 csv 99.0
+2012: 26 kept variables (Excel column other than the CSV position: ['N04470', 'A04470', 'N18425', 'A18425', 'N18450', 'A18450', 'N18500', 'A18500']); classes $1 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more
+  rows 194740 (27820 total rows, 166920 class rows); vs CSV: class rows not in the CSV 20, CSV rows not in the Excel files 0; cells compared 4339400, mismatches 0, starred where the CSV is nonzero 0
+  starred cells 824457 (holding a value, kept: 0); unstarred text cells 520; ZIP class rows with N1 = 0 unstarred 1384
+  ZIP class rows, starred zero (NA) / plain zero: N1 15977/1384, MARS2 21489/1547, N2 15978/1384, NUMDEP 22401/1554, A00100 15977/1384, N00200 18741/1449, A00200 18741/1449, N00300 26416/2502, A00300 26416/2502, N00600 35515/12145, A00600 35515/12145, N01000 39163/14793, A01000 39163/14793, A01400 41331/24354, A01700 38121/3749, A02300 53954/24295, N02500 46916/7339, A02500 46916/7339, N04470 30602/9226, A04470 30602/9226, N18425 36220/23341, A18425 36220/23341, N18450 34414/64040, A18450 34414/64040, N18500 31553/14299, A18500 31553/14299
+2013: 26 kept variables (Excel column other than the CSV position: none); classes $1 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more
+  rows 194530 (27790 total rows, 166740 class rows); vs CSV: class rows not in the CSV 0, CSV rows not in the Excel files 0; cells compared 4335240, mismatches 0, starred where the CSV is nonzero 0
+  starred cells 832795 (holding a value, kept: 0); unstarred text cells 0; ZIP class rows with N1 = 0 unstarred 1055
+  ZIP class rows, starred zero (NA) / plain zero: N1 15918/1055, MARS2 21741/1165, N2 15919/1055, NUMDEP 22444/1187, A00100 15918/1055, N00200 18567/1087, A00200 18567/1087, N00300 27506/2343, A00300 27506/2353, N00600 36078/11670, A00600 36078/11672, N01000 37780/12737, A01000 37780/12947, A01400 42340/22621, A01700 36812/5331, A02300 55582/26384, N02500 46898/5730, A02500 46898/5730, N04470 31608/9297, A04470 31608/9297, N18425 37294/22794, A18425 37294/22794, N18450 34516/65047, A18450 34516/65047, N18500 32729/14414, A18500 32729/14414
+2014: 26 kept variables (Excel column other than the CSV position: none); classes $1 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more
+  rows 194509 (27787 total rows, 166722 class rows); vs CSV: class rows not in the CSV 0, CSV rows not in the Excel files 0; cells compared 4334772, mismatches 0, starred where the CSV is nonzero 0
+  starred cells 829300 (holding a value, kept: 0); unstarred text cells 0; ZIP class rows with N1 = 0 unstarred 685
+  ZIP class rows, starred zero (NA) / plain zero: N1 15335/685, MARS2 21623/749, N2 15339/685, NUMDEP 22397/778, A00100 15335/685, N00200 18209/685, A00200 18209/685, N00300 27955/2001, A00300 27956/2011, N00600 36022/11264, A00600 36022/11265, N01000 37714/11635, A01000 37714/11713, A01400 41687/21701, A01700 36105/4567, A02300 55324/32711, N02500 46060/4548, A02500 46060/4548, N04470 32140/9583, A04470 32140/9583, N18425 37684/23959, A18425 37684/23959, N18450 33870/66356, A18450 33870/66356, N18500 33337/15031, A18500 33337/15031
+2015: 27 kept variables (Excel column other than the CSV position: none); classes $1 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more
+  rows 194460 (27780 total rows, 166680 class rows); vs CSV: class rows not in the CSV 0, CSV rows not in the Excel files 18; cells compared 4500360, mismatches 397, starred where the CSV is nonzero 0
+  starred cells 855406 (holding a value, kept: 39870); unstarred text cells 0; ZIP class rows with N1 = 0 unstarred 701
+  ZIP class rows, starred zero (NA) / plain zero: N1 14275/701, MARS2 20433/794, N2 14278/701, NUMDEP 21098/783, ELDERLY 31926/1190, A00100 14275/701, N00200 16961/701, A00200 16961/701, N00300 26800/2204, A00300 26800/2219, N00600 34476/11513, A00600 34476/11513, N01000 35737/12505, A01000 35737/12623, A01400 39150/21397, A01700 34209/4317, A02300 52883/35954, N02500 43096/4403, A02500 43096/4403, N04470 30273/9830, A04470 30273/9830, N18425 35681/23638, A18425 35681/23638, N18450 31875/67575, A18450 31875/67575, N18500 31516/15319, A18500 31516/15319
+    va 0 stub 1 MARS2: excel 141110.0 csv 140960.0
+    va 0 stub 1 NUMDEP: excel 528490.0 csv 528310.0
+    va 0 stub 1 ELDERLY: excel 218620.0 csv 218850.0
+    va 0 stub 1 N00200: excel 1030730.0 csv 1030750.0
+    va 0 stub 1 A00200: excel 12661404.0 csv 12662283.0
+    wy 0 stub 1 MARS2: excel 10090.0 csv 10080.0
+    wy 0 stub 1 NUMDEP: excel 27650.0 csv 27670.0
+    wy 0 stub 1 ELDERLY: excel 18130.0 csv 18120.0
+    wy 0 stub 1 N00300: excel 14460.0 csv 14440.0
+    wy 0 stub 1 A00300: excel 9207.0 csv 9190.0
+2016: 29 kept variables (Excel column other than the CSV position: none); classes $1 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more
+  rows 194411 (27773 total rows, 166638 class rows); vs CSV: class rows not in the CSV 96, CSV rows not in the Excel files 13254; cells compared 4829718, mismatches 16353, starred where the CSV is nonzero 6
+  starred cells 914712 (holding a value, kept: 0); unstarred text cells 696; ZIP class rows with N1 = 0 unstarred 927
+  ZIP class rows, starred zero (NA) / plain zero: N1 14888/927, MARS2 21226/1104, N2 14890/927, NUMDEP 21789/1153, ELDERLY 32593/1617, A00100 14888/927, N00200 17404/988, A00200 17404/988, N00300 27743/2863, A00300 27745/2882, N00600 35345/12546, A00600 35345/12546, N01000 37005/13792, A01000 37005/14015, A01400 40580/21117, A01700 35167/4911, A02300 54693/39238, N02500 44125/4964, A02500 44125/4964, N04470 31448/9994, A04470 31448/9994, N18425 37037/23516, A18425 37037/23516, N18450 34044/65237, A18450 34044/65237, N18500 32573/15473, A18500 32573/15473, N18800 35165/44650, A18800 35165/44653
+    al 0 stub 1 N1: excel 815450.0 csv 815440.0
+    al 0 stub 1 MARS2: excel 105300.0 csv 105350.0
+    al 0 stub 1 N2: excel 1296930.0 csv 1296920.0
+    al 0 stub 1 NUMDEP: excel 491320.0 csv 491310.0
+    al 0 stub 1 ELDERLY: excel 150810.0 csv 150920.0
+    ak 0 stub 1 MARS2: excel 9340.0 csv 9260.0
+    ak 0 stub 1 NUMDEP: excel 36680.0 csv 36690.0
+    ak 0 stub 1 ELDERLY: excel 15360.0 csv 15620.0
+    ak 0 stub 1 A00100: excel 1274202.0 csv 1274200.0
+    ak 0 stub 1 N00200: excel 84450.0 csv 84470.0
+2017: 29 kept variables (Excel column other than the CSV position: none); classes $1 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more
+  rows 194320 (27760 total rows, 166560 class rows); vs CSV: class rows not in the CSV 23, CSV rows not in the Excel files 0; cells compared 4829573, mismatches 0, starred where the CSV is nonzero 0
+  starred cells 907244 (holding a value, kept: 0); unstarred text cells 667; ZIP class rows with N1 = 0 unstarred 656
+  ZIP class rows, starred zero (NA) / plain zero: N1 14222/656, MARS2 21107/764, N2 14226/656, NUMDEP 21488/757, ELDERLY 31540/1033, A00100 14222/656, N00200 16966/657, A00200 16966/657, N00300 27180/2321, A00300 27181/2339, N00600 35259/11966, A00600 35259/11966, N01000 36409/12351, A01000 36409/12425, A01400 39882/19828, A01700 34793/4281, A02300 53273/44308, N02500 43508/3748, A02500 43508/3748, N04470 31444/9564, A04470 31444/9564, N18425 37293/23282, A18425 37293/23282, N18450 34545/62905, A18450 34545/62905, N18500 32785/15061, A18500 32785/15061, N18800 35746/42929, A18800 35746/42930
+2018: 30 kept variables (Excel column other than the CSV position: none); classes $1 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more
+  rows 193620 (27660 total rows, 165960 class rows); vs CSV: class rows not in the CSV 25, CSV rows not in the Excel files 0; cells compared 4978050, mismatches 15654, starred where the CSV is nonzero 2495
+  starred cells 890918 (holding a value, kept: 0); unstarred text cells 390; ZIP class rows with N1 = 0 unstarred 495
+  ZIP class rows, starred zero (NA) / plain zero: N1 13033/495, MARS2 20458/600, N2 13035/495, NUMDEP 20623/605, ELDERLY 29702/905, A00100 13033/495, N00200 15838/496, A00200 15838/496, N00300 25608/2014, A00300 25609/2018, N00600 35000/11358, A00600 35000/11358, N01000 36400/12112, A01000 36400/12174, A01750 30533/2007, A02300 51753/48845, N02500 41713/3017, A02500 41713/3017, N04470 33730/43830, A04470 33730/43830, N18425 35846/61297, A18425 35846/61297, N18450 25892/93480, A18450 25892/93480, N18500 33167/51350, A18500 33167/51350, N18800 31882/79567, A18800 31882/79568, N18460 34102/46470, A18460 34102/46470
+    or 97442 stub 1 N1: excel 340.0 csv 290.0
+    or 97442 stub 1 MARS2: excel 90.0 csv 80.0
+    or 97442 stub 1 NUMDEP: excel 110.0 csv 140.0
+    or 97442 stub 1 ELDERLY: excel 120.0 csv 100.0
+    or 97442 stub 1 A00100: excel 4398.0 csv 3882.0
+2019: 30 kept variables (Excel column other than the CSV position: none); classes $1 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more
+  rows 193865 (27695 total rows, 166170 class rows); vs CSV: class rows not in the CSV 11, CSV rows not in the Excel files 0; cells compared 4984770, mismatches 0, starred where the CSV is nonzero 0
+  starred cells 904351 (holding a value, kept: 0); unstarred text cells 330; ZIP class rows with N1 = 0 unstarred 448
+  ZIP class rows, starred zero (NA) / plain zero: N1 12673/448, MARS2 20522/581, N2 12681/448, ELDERLY 29089/827, A00100 12673/448, N00200 15338/449, A00200 15338/449, N00300 24786/1978, A00300 24786/1982, N00600 34819/11684, A00600 34819/11685, N01000 36253/12304, A01000 36253/12411, A01400 38647/18338, A01700 33362/3882, A02300 51853/49463, N02500 40908/2859, A02500 40908/2859, N04470 34018/45442, A04470 34018/45441, N18425 35528/62976, A18425 35528/62976, N18450 25465/95604, A18450 25465/95604, N18500 33091/53347, A18500 33091/53347, N18800 31734/80405, A18800 31734/80405, N18460 34253/46738, A18460 34253/46738
+2020: 30 kept variables (Excel column other than the CSV position: none); classes $1 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more
+  rows 194208 (27744 total rows, 166464 class rows); vs CSV: class rows not in the CSV 12, CSV rows not in the Excel files 0; cells compared 4993560, mismatches 0, starred where the CSV is nonzero 0
+  starred cells 876943 (holding a value, kept: 0); unstarred text cells 360; ZIP class rows with N1 = 0 unstarred 376
+  ZIP class rows, starred zero (NA) / plain zero: N1 12054/376, MARS2 20163/487, N2 12057/376, ELDERLY 28613/717, A00100 12054/376, N00200 14753/380, A00200 14753/380, N00300 25033/1644, A00300 25034/1666, N00600 34148/11098, A00600 34148/11101, N01000 34857/11604, A01000 34857/11707, A01400 39544/22687, A01700 32227/3628, A02300 43889/8959, N02500 40160/2597, A02500 40160/2597, N04470 33039/49139, A04470 33039/49139, N18425 34539/66407, A18425 34539/66407, N18450 24751/98560, A18450 24751/98560, N18500 32033/57489, A18500 32033/57489, N18800 31108/83876, A18800 31108/83877, N18460 33519/49813, A18460 33519/49813
+2021: 30 kept variables (Excel column other than the CSV position: none); classes $1 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more
+  rows 193935 (27705 total rows, 166230 class rows); vs CSV: class rows not in the CSV 9, CSV rows not in the Excel files 0; cells compared 4986630, mismatches 0, starred where the CSV is nonzero 0
+  starred cells 847992 (holding a value, kept: 0); unstarred text cells 270; ZIP class rows with N1 = 0 unstarred 206
+  ZIP class rows, starred zero (NA) / plain zero: N1 10384/206, MARS2 19754/349, N2 10391/206, ELDERLY 26228/588, A00100 10384/206, N00200 13475/207, A00200 13475/207, N00300 23801/1298, A00300 23810/1338, N00600 33241/10493, A00600 33241/10493, N01000 32546/9179, A01000 32546/9211, A01400 37085/19091, A01700 31469/3510, A02300 40675/34624, N02500 36522/4380, A02500 36522/4380, N04470 33194/50163, A04470 33194/50163, N18425 34751/67523, A18425 34751/67523, N18450 25385/99179, A18450 25385/99179, N18500 32584/58922, A18500 32584/58922, N18800 31315/85284, A18800 31315/85284, N18460 33690/50663, A18460 33690/50663
+2022: 30 kept variables (Excel column other than the CSV position: none); classes $1 under $25,000 | $25,000 under $50,000 | $50,000 under $75,000 | $75,000 under $100,000 | $100,000 under $200,000 | $200,000 or more
+  rows 193830 (27690 total rows, 166140 class rows); vs CSV: class rows not in the CSV 9, CSV rows not in the Excel files 0; cells compared 4983930, mismatches 0, starred where the CSV is nonzero 0
+  starred cells 796475 (holding a value, kept: 0); unstarred text cells 270; ZIP class rows with N1 = 0 unstarred 727
+  ZIP class rows, starred zero (NA) / plain zero: N1 8891/727, MARS2 18157/1622, N2 8895/727, ELDERLY 23764/2148, A00100 8891/727, N00200 11709/936, A00200 11709/936, N00300 21753/3013, A00300 21756/3026, N00600 31076/12422, A00600 31076/12422, N01000 31638/12135, A01000 31638/12339, A01400 34849/19812, A01700 28671/5476, A02300 36885/68253, N02500 33290/6118, A02500 33290/6118, N04470 31908/50986, A04470 31908/50986, N18425 33679/68008, A18425 33679/68008, N18450 24590/99243, A18450 24590/99243, N18500 30991/60211, A18500 30991/60211, N18800 30397/86175, A18800 30397/86175, N18460 32393/51256, A18460 32393/51256
+
+Files with unreliable stars (> 1% of starred cells nonzero or > 1% of N1 = 0 ZIP class rows unstarred): 478
+ year state  starred  starred_nonzero  starred_zero_N1  n1_zero_unstarred
+ 2011    AL    24100                4              439                 29
+ 2011    AZ     6405                1              114                  4
+ 2011    AR    31598                2              651                 63
+ 2011    CA    30662               17              536                 21
+ 2011    CO    14800                5              270                  8
+ 2011    CT     3722                6               35                  1
+ 2011    DC      228                3                0                  0
+ 2011    FL    15689                6              199                  7
+ 2011    GA    22184                3              395                 10
+ 2011    ID    11296                0              228                 14
+ 2011    IL    52708               15              878                 45
+ 2011    IN    26670                9              418                 22
+ 2011    IA    50482                9              920                 36
+ 2011    KS    39163                4              800                 36
+ 2011    KY    41223                2              783                104
+ 2011    LA    19564                3              279                  8
+ 2011    ME    20133                3              384                 32
+ 2011    MD        0                0                0                  0
+ 2011    MA     7661                5               75                  2
+ 2011    MI    27193               12              529                 24
+ 2011    MN    36475                5              658                 24
+ 2011    MS    18725                2              353                 25
+ 2011    MO    52259                6             1094                 97
+ 2011    MT    15546                0              331                 16
+ 2011    NE    33832                3              625                 29
+ 2011    NV     3307                0               52                  3
+ 2011    NH     8569                5              100                  2
+ 2011    NJ     6240                6               72                  4
+ 2011    NM    13526                2              277                 22
+ 2011    NY    52588               15              945                 57
+ 2011    NC    21481                6              393                 21
+ 2011    ND    25147                0              427                  8
+ 2011    OH    34458               16              596                 29
+ 2011    OK    30760                4              530                 28
+ 2011    OR    15367                6              294                 15
+ 2011    PA    51804               21              924                 62
+ 2011    SC    13100                8              238                 19
+ 2011    SD    23954                1              454                 17
+ 2011    TN    25938                8              447                 24
+ 2011    TX    60897               10              842                 25
+ 2011    UT     7316                1              131                 11
+ 2011    VT    13857                4              249                 15
+ 2011    VA    32844                8              580                 34
+ 2011    WA    16865                6              282                 15
+ 2011    WV    39653                6              672                 94
+ 2011    WI    24211                5              448                 29
+ 2011    WY     6797                0              120                  4
+ 2012    AL    20085                0              387                 25
+ 2012    AK     1431                0               24                  1
+ 2012    AZ     5377                0              100                  3
+ 2012    AR    21877                0              532                 50
+ 2012    CA    25164                0              429                 14
+ 2012    CO    10467                0              200                  4
+ 2012    CT     3370                0               32                  3
+ 2012    FL    12907                0              167                  5
+ 2012    GA    18688                0              337                 11
+ 2012    ID     9093                0              180                  5
+ 2012    IL    41002                0              729                 24
+ 2012    IN    20807                0              354                 19
+ 2012    KS    27044                0              603                 15
+ 2012    KY    25253                0              641                107
+ 2012    LA    14527                0              224                  5
+ 2012    ME    16155                0              337                 17
+ 2012    MD     8557                0              116                  5
+ 2012    MA     6467                0               76                  2
+ 2012    MI    23827                0              434                 12
+ 2012    MN    27883                0              501                 17
+ 2012    MS    14875                0              287                 20
+ 2012    MO    37862                0              885                 79
+ 2012    MT     9893                0              246                  8
+ 2012    NE    22281                0              463                 10
+ 2012    NJ     5573                0               67                  4
+ 2012    NM     8582                0              214                 19
+ 2012    NY    44150                0              820                 48
+ 2012    NC    18391                0              343                 11
+ 2012    OH        0                0                0                514
+ 2012    OK    22830                0              421                  9
+ 2012    OR    10540                0              232                 15
+ 2012    PA    39691                0              771                 53
+ 2012    SC    10885                0              206                 14
+ 2012    SD    12943                0              325                 12
+ 2012    TN    19850                0              380                 22
+ 2012    TX    42047                0              650                 19
+ 2012    UT     5109                0              113                  7
+ 2012    VT    11015                0              218                  9
+ 2012    VA    24641                0              509                 20
+ 2012    WA    12244                0              215                 16
+ 2012    WV    22229                0              537                 98
+ 2012    WI    19916                0              379                 23
+ 2012    WY     4640                0               89                  2
+ 2013    AL    20135                0              362                 22
+ 2013    AK     1441                0               25                  1
+ 2013    AZ     5323                0               96                  3
+ 2013    AR    21507                0              509                 40
+ 2013    CA    24556                0              413                 16
+ 2013    CO    10341                0              207                  6
+ 2013    CT     3382                0               35                  2
+ 2013    FL    12785                0              157                  4
+ 2013    GA    18569                0              329                  7
+ 2013    ID        0                0                0                184
+ 2013    IL    41147                0              739                 25
+ 2013    IN    20816                0              359                 17
+ 2013    IA    38049                0              724                 19
+ 2013    KS    26237                0              588                 22
+ 2013    KY    25139                0              672                100
+ 2013    LA    14625                0              222                  5
+ 2013    ME    16122                0              321                 17
+ 2013    MD     8441                0              120                  3
+ 2013    MA     6305                0               68                  1
+ 2013    MI    23352                0              412                 14
+ 2013    MN    27637                0              495                 15
+ 2013    MS    14736                0              274                 16
+ 2013    MO    37343                0              859                 70
+ 2013    MT     9626                0              234                 11
+ 2013    NE    21940                0              455                 16
+ 2013    NV     2310                0               40                  4
+ 2013    NJ     5448                0               59                  5
+ 2013    NM     8258                0              206                 24
+ 2013    NY    43519                0              782                 45
+ 2013    NC    18264                0              328                 12
+ 2013    ND    13917                0              295                  6
+ 2013    OH    27479                0              492                 21
+ 2013    OK    22161                0              405                 13
+ 2013    OR    10320                0              218                 17
+ 2013    PA    39074                0              746                 52
+ 2013    SC    10749                0              203                 11
+ 2013    SD    12793                0              321                 12
+ 2013    TN    19844                0              362                 17
+ 2013    TX    41468                0              632                 20
+ 2013    UT     4925                0              105                  4
+ 2013    VT    10919                0              206                 13
+ 2013    VA    24363                0              498                 23
+ 2013    WA    12180                0              215                 14
+ 2013    WV    22286                0              558                 86
+ 2013    WI    19782                0              375                 17
+ 2013    WY     4511                0               84                  3
+ 2014    AL    19834                0              349                 15
+ 2014    AZ     5253                0               94                 11
+ 2014    AR    21306                0              502                 46
+ 2014    CA    24017                0              381                 11
+ 2014    CO    10219                0              187                  6
+ 2014    CT     3138                0               20                  2
+ 2014    FL    12656                0              138                  3
+ 2014    ID     8686                0              166                  6
+ 2014    IL    40905                0              710                 13
+ 2014    IN    20367                0              337                 13
+ 2014    IA    37794                0              683                 18
+ 2014    KS    25675                0              568                 15
+ 2014    KY    24488                0              648                 88
+ 2014    ME    15717                0              299                 17
+ 2014    MD     8382                0              108                  2
+ 2014    MA     6255                0               60                  1
+ 2014    MI    23147                0              400                  9
+ 2014    MN    27349                0              476                 13
+ 2014    MS    14491                0              259                 16
+ 2014    MO    36913                0              848                 54
+ 2014    MT     9516                0              226                  5
+ 2014    NE    21697                0              446                 10
+ 2014    NJ     5401                0               51                  2
+ 2014    NM     8163                0              197                 17
+ 2014    NY    43554                0              759                 31
+ 2014    NC    18085                0              315                 10
+ 2014    ND    13674                0              285                  8
+ 2014    OH    27189                0              458                 20
+ 2014    OK    21877                0              375                 11
+ 2014    OR     9650                0              211                 10
+ 2014    PA    38352                0              712                 36
+ 2014    SC    10361                0              188                 16
+ 2014    SD    12593                0              298                  9
+ 2014    TN    19522                0              347                 14
+ 2014    TX    40703                0              575                  9
+ 2014    UT     5047                0              111                  3
+ 2014    VT    10678                0              202                  6
+ 2014    VA    24304                0              476                 16
+ 2014    WA    11908                0              207                  9
+ 2014    WV    21923                0              553                 68
+ 2014    WI    19343                0              347                 11
+ 2014    WY     4394                0               77                  2
+ 2015    AL    20281                0              330                 22
+ 2015    AZ     5489                0               98                  4
+ 2015    AR    22132                0              483                 41
+ 2015    CA    24111                0              363                 12
+ 2015    CO    10308                0              188                  4
+ 2015    CT     3354                0               25                  1
+ 2015    FL    12803                0              123                  2
+ 2015    ID     9087                0              167                  2
+ 2015    IL    42349                0              711                 26
+ 2015    IN    21151                0              335                  8
+ 2015    IA    39165                0              680                 22
+ 2015    KS    26674                0              562                 22
+ 2015    KY    25697                0              634                 90
+ 2015    LA    14953                0              211                  4
+ 2015    ME    16274                0              290                  8
+ 2015    MD     8517                0              102                  4
+ 2015    MA     6196                0               51                  1
+ 2015    MI    23683                0              381                  4
+ 2015    MN    28283                0              466                 14
+ 2015    MS    14957                0              262                 11
+ 2015    MO    38127                0              807                 59
+ 2015    MT     9889                0              227                  4
+ 2015    NE    22758                0              454                 18
+ 2015    NV     2253                0               35                  2
+ 2015    NJ     5451                0               48                  4
+ 2015    NM     8343                0              197                 19
+ 2015    NY    44412                0              715                 33
+ 2015    NC    18497                0              300                  5
+ 2015    ND    14936                0              306                  9
+ 2015    OH    28186                0              452                 15
+ 2015    OK    22938                0              407                 14
+ 2015    OR    10099                0              203                  7
+ 2015    PA    39870            39870                0                 37
+ 2015    RI      997                0                9                  1
+ 2015    SC    10605                0              178                 13
+ 2015    SD    13052                0              291                 10
+ 2015    TN    19762                0              312                 12
+ 2015    TX    42142                0              580                 11
+ 2015    UT     5083                0               96                  6
+ 2015    VT    10924                0              195                  5
+ 2015    VA    24639                0              458                 15
+ 2015    WA    12170                0              193                 11
+ 2015    WV    22785                0              545                 74
+ 2015    WI    19988                0              327                 13
+ 2016    AL    22017                0              334                 15
+ 2016    AK     1605                0               22                  1
+ 2016    AZ     5818                0               94                  2
+ 2016    AR    23786                0              489                 40
+ 2016    CA    25919                0              347                 11
+ 2016    CO    10887                0              192                  8
+ 2016    CT     3504                0               19                  1
+ 2016    DE        0                0                0                  8
+ 2016    FL    14783                0              132                  2
+ 2016    ID     9622                0              173                  5
+ 2016    IL    44585                0              710                 27
+ 2016    IN    23427                0              323                 13
+ 2016    IA    42438                0              684                 23
+ 2016    KS    28537                0              584                 28
+ 2016    KY    27380                0              650                 83
+ 2016    LA    16440                0              220                  4
+ 2016    ME    17775                0              283                 10
+ 2016    MD     9730                0              101                  4
+ 2016    MA     6525                0               52                  2
+ 2016    MI    25677                0              370                  9
+ 2016    MN    31031                0              475                 15
+ 2016    MS    16234                0              260                 13
+ 2016    MO    41190                0              809                 52
+ 2016    MT    10800                0              232                  6
+ 2016    NE    24804                0              475                 14
+ 2016    NV     2413                0               40                  1
+ 2016    NJ     7480                0               49                  4
+ 2016    NM     9013                0              205                 15
+ 2016    NY    48215                0              696                 37
+ 2016    NC    19776                0              294                  5
+ 2016    ND    14892                0              304                  8
+ 2016    OH    30984                0              466                 11
+ 2016    OK    24948                0              436                 14
+ 2016    OR        0                0                0                206
+ 2016    PA    43529                0              687                 35
+ 2016    RI        0                0                0                 10
+ 2016    SC    11252                0              168                 12
+ 2016    SD    13645                0              309                 13
+ 2016    TN    21182                0              305                 17
+ 2016    TX    47047                0              627                 18
+ 2016    UT     5551                0              102                  4
+ 2016    VT    11328                0              180                  9
+ 2016    VA    26613                0              454                  8
+ 2016    WA    13134                0              200                  8
+ 2016    WV    24665                0              562                 75
+ 2016    WI    22068                0              325                 15
+ 2016    WY     5088                0               84                  3
+ 2017    AL    21625                0              325                 14
+ 2017    AK     1565                0               21                  1
+ 2017    AZ     5475                0               89                  6
+ 2017    AR    23550                0              483                 28
+ 2017    CA    24315                0              307                  9
+ 2017    CO    10467                0              165                 10
+ 2017    FL    13516                0              103                  2
+ 2017    GA    19482                0              270                  4
+ 2017    ID     9395                0              157                  8
+ 2017    IL    44116                0              703                 21
+ 2017    IN    22996                0              311                  9
+ 2017    IA    42598                0              686                 17
+ 2017    KS    28212                0              561                 28
+ 2017    KY    26697                0              609                 92
+ 2017    LA    16163                0              208                  3
+ 2017    ME    17396                0              264                 13
+ 2017    MI    25110                0              343                  6
+ 2017    MN    30553                0              445                 12
+ 2017    MS    16144                0              259                  9
+ 2017    MO    40715                0              772                 39
+ 2017    MT    10331                0              216                 10
+ 2017    NE    24489                0              457                 18
+ 2017    NJ     7360                0               44                  2
+ 2017    NM     8894                0              197                  8
+ 2017    NY    47214                0              653                 25
+ 2017    NC    18999                0              275                  6
+ 2017    ND    14843                0              313                  6
+ 2017    OH    30417                0              416                 13
+ 2017    OK    24302                0              394                 17
+ 2017    OR    10858                0              186                  6
+ 2017    PA    43135                0              644                 32
+ 2017    SC    10958                0              160                  9
+ 2017    SD    13645                0              305                 13
+ 2017    TN    20631                0              280                 17
+ 2017    TX    44616                0              561                 16
+ 2017    UT     5463                0               97                  6
+ 2017    VT    11087                0              172                  3
+ 2017    VA    26110                0              425                 20
+ 2017    WA    12523                0              174                  6
+ 2017    WV    23857                0              521                 77
+ 2017    WI    21421                0              293                 14
+ 2017    WY     5051                0               82                  1
+ 2018    AL    23342                0              307                 11
+ 2018    AZ     5820                0               78                  5
+ 2018    AR    20597                0              459                 22
+ 2018    CA    25772                0              288                  3
+ 2018    CO    10670                0              150                  4
+ 2018    FL    18374                0               94                  3
+ 2018    GA    22333                0              253                  7
+ 2018    ID     8704                0              152                  3
+ 2018    IL    39685                0              638                 15
+ 2018    IN    22529                0              286                 10
+ 2018    IA    35345                0              633                 11
+ 2018    KS    24378                0              492                 18
+ 2018    KY    23921                0              571                 87
+ 2018    LA    16385                0              175                  3
+ 2018    ME    16020                0              244                 10
+ 2018    MD    10660                0               92                  1
+ 2018    MA     8955                0               41                  1
+ 2018    MI    28280                0              314                  8
+ 2018    MS    16375                0              243                  8
+ 2018    MO    34821                0              714                 36
+ 2018    MT     9366                0              190                  6
+ 2018    NE    19452                0              411                  8
+ 2018    NV     2642                0               31                  2
+ 2018    NJ     9378                0               44                  3
+ 2018    NM     7618                0              179                  8
+ 2018    NY    47062                0              606                 17
+ 2018    NC    23017                0              245                  4
+ 2018    OH    31872                0              379                  5
+ 2018    OK    22402                0              377                  8
+ 2018    OR    10824                0              167                  3
+ 2018    PA    42036                0              580                 23
+ 2018    SC    12718                0              153                  6
+ 2018    SD    11096                0              260                  9
+ 2018    TN    19603                0              269                 10
+ 2018    TX    46412                0              501                 13
+ 2018    UT     5454                0               92                  3
+ 2018    VT     9977                0              161                  4
+ 2018    VA    27417                0              382                 13
+ 2018    WA    12884                0              162                  2
+ 2018    WV    19497                0              491                 68
+ 2018    WI    23975                0              268                  8
+ 2019    AL    23629                0              294                 11
+ 2019    AZ     5693                0               71                  4
+ 2019    AR    20331                0              444                 19
+ 2019    CA    26593                0              296                  9
+ 2019    CT     5141                0               17                  2
+ 2019    FL    18484                0               89                  3
+ 2019    GA    22790                0              239                  4
+ 2019    ID     8612                0              143                  3
+ 2019    IL    40460                0              641                  9
+ 2019    IN    23056                0              284                  9
+ 2019    IA    36203                0              615                 10
+ 2019    KS    24389                0              475                 13
+ 2019    KY    24252                0              553                 71
+ 2019    LA    16792                0              185                  3
+ 2019    ME    15843                0              237                  4
+ 2019    MD    10788                0               86                  1
+ 2019    MA     9308                0               38                  1
+ 2019    MI    28576                0              302                  4
+ 2019    MN    30116                0              400                  6
+ 2019    MS    16457                0              238                 11
+ 2019    MO    35453                0              688                 35
+ 2019    MT     9295                0              191                  5
+ 2019    NE    19579                0              398                  6
+ 2019    NH     7287                0               45                  1
+ 2019    NM     7838                0              182                  9
+ 2019    NY    48155                0              577                 12
+ 2019    NC    23299                0              232                  3
+ 2019    ND    11702                0              262                  4
+ 2019    OH    32224                0              359                  8
+ 2019    OK    22326                0              371                 13
+ 2019    OR    11178                0              169                  4
+ 2019    PA    42716                0              571                 21
+ 2019    SC    12864                0              147                  6
+ 2019    SD    11335                0              269                 10
+ 2019    TN    20024                0              249                 10
+ 2019    TX    47657                0              473                 10
+ 2019    UT     5479                0               82                  3
+ 2019    VT    10336                0              163                  3
+ 2019    VA    27498                0              359                 12
+ 2019    WA    13336                0              164                  3
+ 2019    WV    19938                0              487                 63
+ 2019    WI    24220                0              249                  8
+ 2019    WY     4298                0               72                  1
+ 2020    AL    22946                0              278                 11
+ 2020    AZ     5778                0               72                  3
+ 2020    AR    19986                0              432                 20
+ 2020    CA    25900                0              263                  6
+ 2020    CO    10539                0              146                  2
+ 2020    FL    17175                0               79                  3
+ 2020    IL    39585                0              608                 10
+ 2020    IN    22335                0              264                  7
+ 2020    KS    24393                0              463                  5
+ 2020    KY    23834                0              522                 74
+ 2020    LA    16168                0              187                  5
+ 2020    ME    15182                0              214                  6
+ 2020    MD    10243                0               75                  1
+ 2020    MN    28582                0              371                  5
+ 2020    MS    16093                0              242                  6
+ 2020    MO    34853                0              665                 18
+ 2020    MT     9360                0              190                  4
+ 2020    NE    19678                0              373                  6
+ 2020    NJ     9275                0               37                  3
+ 2020    NM     7948                0              178                  8
+ 2020    NY    45601                0              541                 10
+ 2020    NC    22619                0              212                  4
+ 2020    ND    11903                0              257                  4
+ 2020    OH    30621                0              334                 11
+ 2020    OK    22289                0              373                 14
+ 2020    PA    40777                0              566                 19
+ 2020    SC    12483                0              135                  7
+ 2020    SD    11366                0              244                  7
+ 2020    TN    19060                0              227                  6
+ 2020    TX    46571                0              464                  6
+ 2020    UT     5354                0               80                  2
+ 2020    VA    27241                0              354                  7
+ 2020    WA    12875                0              153                  4
+ 2020    WV    19680                0              490                 59
+ 2020    WI    22757                0              224                  3
+ 2020    WY     4258                0               68                  3
+ 2021    AL    22116                0              238                  8
+ 2021    AZ     5593                0               51                  3
+ 2021    AR    19269                0              383                 11
+ 2021    CA    25213                0              233                  5
+ 2021    ID     8015                0               95                  1
+ 2021    KY    22739                0              504                 48
+ 2021    LA    15634                0              173                  2
+ 2021    MD    10401                0               61                  1
+ 2021    MS    15726                0              219                  5
+ 2021    MO    33150                0              593                 14
+ 2021    MT     8996                0              185                  2
+ 2021    NM     7709                0              168                  4
+ 2021    NY    44241                0              455                  6
+ 2021    NC    22235                0              165                  2
+ 2021    ND    11170                0              250                  4
+ 2021    OH    29698                0              257                  6
+ 2021    OK    21628                0              352                  4
+ 2021    PA    39255                0              468                 11
+ 2021    SC    12143                0              119                  5
+ 2021    SD    10658                0              214                  3
+ 2021    VA    26069                0              295                  4
+ 2021    WV    18613                0              460                 41
+ 2021    WI    21785                0              166                  3
+ 2022    AZ     5592                0               50                  5
+ 2022    AR    18473                0              342                 14
+ 2022    ID        0                0                0                 93
+ 2022    IN    21075                0              182                  2
+ 2022    IA        0                0                0                451
+ 2022    KS    22944                0              375                  5
+ 2022    KY    22289                0              476                 32
+ 2022    ME    14366                0              181                  2
+ 2022    MI    26381                0              198                  3
+ 2022    MS    15389                0              191                  4
+ 2022    MO    32684                0              532                 12
+ 2022    MT     8799                0              166                  2
+ 2022    NM     7675                0              160                  6
+ 2022    OH    29437                0              213                  6
+ 2022    OK    21009                0              313                  4
+ 2022    OR    10036                0              119                  2
+ 2022    PA    39497                0              423                  7
+ 2022    SC    12027                0              111                  4
+ 2022    SD    10536                0              208                  3
+ 2022    TN    17968                0              177                  2
+ 2022    VA    25555                0              277                  7
+ 2022    WV    18371                0              416                 37
+ 2022    WI    21783                0              166                  5
+ 2022    WY     3897                0               51                  2
+
+wrote data/built/soi/zip_agi_excel.csv.gz

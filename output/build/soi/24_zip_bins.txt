@@ -1,0 +1,47 @@
+ZIP x AGI class bins (24_zip_bins.R); classes with AGI > 0 (bin 2 = $1-25k ... 7 = $200k+); folds merged or pooled with their receiver
+
+2011: 27787 ZIPs x 6 classes; returns folded: interior/top classes merged into their receiver 21340, classes lost (no receiver) 0 (ZIPs 0), placeholder class folded up 0 (receiver mean < $1 or above its class: 0); folded item cells (published returns) joint 4138, n2 4, dependents 4621, wages 1384, interest 6379, dividends 24472, capgain 30161, ira 43188, pensions 22192, unemp 50081, ss 35432, sit 36115, salestax 70080, retax 22719
+2012: 27718 ZIPs x 6 classes; returns folded: interior/top classes merged into their receiver 17381, classes lost (no receiver) 0 (ZIPs 0), placeholder class folded up 0 (receiver mean < $1 or above its class: 0); folded item cells (published returns) joint 5547, n2 1, dependents 6444, wages 2764, interest 10820, dividends 23218, capgain 27365, ira 32040, pensions 22922, unemp 42935, ss 32854, sit 24929, salestax 29777, retax 19609
+2013: 27688 ZIPs x 6 classes; returns folded: interior/top classes merged into their receiver 16973, classes lost (no receiver) 0 (ZIPs 0), placeholder class folded up 0 (receiver mean < $1 or above its class: 0); folded item cells (published returns) joint 5868, n2 1, dependents 6559, wages 2649, interest 12097, dividends 23878, capgain 25725, ira 32864, pensions 22456, unemp 45211, ss 32696, sit 26107, salestax 30258, retax 21031
+2014: 27685 ZIPs x 6 classes; returns folded: interior/top classes merged into their receiver 16020, classes lost (no receiver) 0 (ZIPs 0), placeholder class folded up 0 (receiver mean < $1 or above its class: 0); folded item cells (published returns) joint 6322, n2 4, dependents 7095, wages 2874, interest 13209, dividends 24394, capgain 26039, ira 32668, pensions 22264, unemp 46851, ss 32237, sit 27269, salestax 30316, retax 22395
+2015: 27679 ZIPs x 6 classes; returns folded: interior/top classes merged into their receiver 14976, classes lost (no receiver) 0 (ZIPs 0), placeholder class folded up 0 (receiver mean < $1 or above its class: 0); folded item cells (published returns) joint 6210, n2 3, dependents 6860, elderly 17816, wages 2686, interest 13179, dividends 23860, capgain 25204, ira 30931, pensions 21322, unemp 45832, ss 30229, sit 26146, salestax 28719, retax 21542
+2016: 27671 ZIPs x 6 classes; returns folded: interior/top classes merged into their receiver 15839, classes lost (no receiver) 0 (ZIPs 0), placeholder class folded up 0 (receiver mean < $1 or above its class: 0); folded item cells (published returns) joint 6382, n2 2, dependents 6930, elderly 17883, wages 2516, interest 13605, dividends 24363, capgain 26248, ira 31746, pensions 21738, unemp 47618, ss 30694, sit 27130, salestax 30567, retax 22139, pptax 28990
+2017: 27658 ZIPs x 6 classes; returns folded: interior/top classes merged into their receiver 14901, classes lost (no receiver) 0 (ZIPs 0), placeholder class folded up 0 (receiver mean < $1 or above its class: 0); folded item cells (published returns) joint 6943, n2 4, dependents 7304, elderly 17451, wages 2744, interest 13657, dividends 24833, capgain 25984, ira 31436, pensions 21978, unemp 47648, ss 30497, sit 27752, salestax 31351, retax 22870, pptax 29886
+2018: 27558 ZIPs x 6 classes; returns folded: interior/top classes merged into their receiver 13541, classes lost (no receiver) 0 (ZIPs 0), placeholder class folded up 0 (receiver mean < $1 or above its class: 0); folded item cells (published returns) joint 7480, n2 2, dependents 7631, elderly 16806, wages 2805, interest 13194, dividends 25452, capgain 26956, pens1750 18125, unemp 47412, ss 29634, sit 33158, salestax 25511, retax 30350, pptax 30608, salt_lim 30735
+2019: 27593 ZIPs x 6 classes; returns folded: interior/top classes merged into their receiver 13132, classes lost (no receiver) 0 (ZIPs 0), placeholder class folded up 0 (receiver mean < $1 or above its class: 0); folded item cells (published returns) joint 7912, n2 8, elderly 16541, wages 2665, interest 12732, dividends 25672, capgain 27149, ira 31111, pensions 21962, unemp 47751, ss 29133, sit 33223, salestax 25180, retax 30690, pptax 30700, salt_lim 31100
+2020: 27642 ZIPs x 6 classes; returns folded: interior/top classes merged into their receiver 12442, classes lost (no receiver) 0 (ZIPs 0), placeholder class folded up 0 (receiver mean < $1 or above its class: 0); folded item cells (published returns) joint 8165, n2 3, elderly 16671, wages 2701, interest 13523, dividends 25506, capgain 26274, ira 33391, pensions 21391, unemp 34189, ss 28953, sit 33002, salestax 24564, retax 30521, pptax 30478, salt_lim 31282
+2021: 27603 ZIPs x 6 classes; returns folded: interior/top classes merged into their receiver 10599, classes lost (no receiver) 0 (ZIPs 0), placeholder class folded up 0 (receiver mean < $1 or above its class: 0); folded item cells (published returns) joint 9436, n2 7, elderly 15963, wages 3091, interest 13884, dividends 26024, capgain 24952, ira 31812, pensions 22277, unemp 36144, ss 27486, sit 33917, salestax 25290, retax 31816, pptax 30984, salt_lim 32419
+2022: 27588 ZIPs x 6 classes; returns folded: interior/top classes merged into their receiver 9627, classes lost (no receiver) 0 (ZIPs 0), placeholder class folded up 0 (receiver mean < $1 or above its class: 0); folded item cells (published returns) joint 9324, n2 4, elderly 14999, wages 2818, interest 13422, dividends 24972, capgain 25421, ira 30249, pensions 20813, unemp 35670, ss 25468, sit 32985, salestax 24519, retax 30391, pptax 30148, salt_lim 31333
+
+Rows 1,814,449; ZIP-years 331,870; bins per ZIP-year:       1      2      3      4      5      6      51   1214   9654  22927  96844 201180 
+Merged bins by members (all years):
+        members      N
+         <char>  <int>
+ 1:         6-7 104720
+ 2:       5-6-7  17658
+ 3:         4-5   8399
+ 4:     4-5-6-7   6535
+ 5:         3-4   3076
+ 6:   3-4-5-6-7   1124
+ 7:         2-3    559
+ 8:       3-4-5    105
+ 9: 2-3-4-5-6-7     51
+10:         5-6     49
+
+Bins with a negative share of wages, interest, dividends, pensions, unemployment or Social Security: 6 (mean_ok = 0: 0)
+
+Ratios outside [0, 1] (joint, elderly per return) or shares of AGI outside [-1, 2] (mean_ok bins):
+     year joint_out elderly_out wage_share_out na_wages na_sit
+    <int>     <int>       <int>          <int>    <int>  <int>
+ 1:  2011        15           0              3        0      0
+ 2:  2012        29           0              2        0      0
+ 3:  2013        32           0              0        0      0
+ 4:  2014        13           0              0        0      0
+ 5:  2015        59          11              2        0      0
+ 6:  2016        28          11              1        0      0
+ 7:  2017         9           0              0        0      0
+ 8:  2018         7           0              0        0      0
+ 9:  2019         8           0              2        0      0
+10:  2020         3           0              0        0      0
+11:  2021         1           0              1        0      0
+12:  2022        88          55              9        0      0

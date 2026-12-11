@@ -1,0 +1,60 @@
+331864 ZIP-year fits (1 cores; this run 0.1 min); failed: 6
+Fit by year (median / max over ZIPs): largest gap in bin shares, largest |log(fitted / SOI bin mean)|; top bin mean fitted / SOI; alpha; ZIP-years with < 3 bins
+     year  fits share_gap_med share_gap_max logmean_gap_med logmean_gap_p99
+    <int> <int>         <num>         <num>           <num>           <num>
+ 1:  2011 27786        0.0113  8.514754e+04           0.105           0.348
+ 2:  2012 27718        0.0124  3.753685e+04           0.113           0.330
+ 3:  2013 27688        0.0118  1.199000e-01           0.109           0.318
+ 4:  2014 27684        0.0120  5.285959e+03           0.107           0.317
+ 5:  2015 27677        0.0122  2.997375e+04           0.104           5.563
+ 6:  2016 27671        0.0119  1.165000e-01           0.098           0.307
+ 7:  2017 27657        0.0120  6.186572e+04           0.096           0.303
+ 8:  2018 27557        0.0124  3.053797e+11           0.094           0.304
+ 9:  2019 27593        0.0124  4.714161e+05           0.087           0.299
+10:  2020 27642        0.0127  2.956667e+04           0.082           0.290
+11:  2021 27603        0.0134  5.537174e+04           0.083           0.285
+12:  2022 27588        0.0132  1.360000e-01           0.077           0.287
+    top_ratio_med top_ratio_p01 alpha_med alpha_p01 lt3_bins
+            <num>         <num>     <num>     <num>    <int>
+ 1:         0.984         0.747      3.02      1.31      782
+ 2:         0.979         0.737      2.69      1.26       77
+ 3:         0.984         0.755      2.89      1.32       69
+ 4:         0.984         0.759      2.79      1.29       58
+ 5:         0.985         0.765      2.80      1.30       51
+ 6:         0.986         0.771      2.87      1.32       65
+ 7:         0.986         0.777      2.80      1.30       39
+ 8:         0.987         0.782      2.75      1.29       26
+ 9:         0.988         0.789      2.75      1.31       29
+10:         0.988         0.794      2.62      1.27       30
+11:         0.987         0.812      2.35      1.23       20
+12:         0.988         0.822      2.44      1.26       18
+
+Points by year: mean / SOI bin mean in adjusted bins (min, max); all inside their bin; bins not adjusted (mean not usable, SOI mean outside the bin); adjustment |.| median, p99, max
+     year ratio_min ratio_max inside not_adj not_adj_meanbad not_adj_outside
+    <num>     <num>     <num> <lgcl>   <num>           <num>           <num>
+ 1:  2011        NA        NA     NA     162               0             162
+ 2:  2012        NA        NA     NA     435               0             435
+ 3:  2013        NA        NA     NA     436               0             436
+ 4:  2014        NA        NA     NA     435               0             435
+ 5:  2015        NA        NA     NA    1202               0            1202
+ 6:  2016        NA        NA     NA     415               0             415
+ 7:  2017        NA        NA     NA     415               0             415
+ 8:  2018        NA        NA     NA     473               0             473
+ 9:  2019        NA        NA     NA     468               0             468
+10:  2020        NA        NA     NA     459               0             459
+11:  2021        NA        NA     NA     509               0             509
+12:  2022         1         1     NA     478               0             478
+    adj_med adj_p99 adj_max
+      <num>   <num>   <num>
+ 1:  0.0426  0.6349     Inf
+ 2:  0.0606  0.7788  3.3091
+ 3:  0.0580  0.7639  4.1744
+ 4:  0.0570  0.7594     Inf
+ 5:  0.0557  0.7543     Inf
+ 6:  0.0539  0.7399  4.8672
+ 7:  0.0523  0.7301  3.1282
+ 8:  0.0508  0.7241  3.4557
+ 9:  0.0481  0.7126     Inf
+10:  0.0460  0.6904     Inf
+11:  0.0450  0.6608     Inf
+12:  0.0416  0.6637  2.3462
