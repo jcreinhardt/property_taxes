@@ -15,6 +15,7 @@ code/
 │   ├── dataaxle/         quarterly-file conversion; move-out and family-move extracts (Bouchet)
 │   ├── geo/              state borders, tract/parcel -> border pair and side, drive-time neighbours
 │   ├── exposure/         SALT exposure measures (stub, delta, components, per owner)
+│   ├── bls/              BLS QCEW county wages and wage growth
 │   └── altos/            Altos rental listings (Bouchet SQL) -> ZIP / county / tract rent panels
 ├── designs/      (b) one folder per identification strategy; outcomes (prices, revenue, migration, enrolment) live inside
 │   ├── exposure_did/     exposure x year event studies at county / ZIP / state / district / parcel
@@ -26,6 +27,7 @@ code/
 │   ├── assessment_lag/   how much effective-rate variation is assessment ratio vs nominal rate; levy offset; tracking
 │   └── border_parcel/    parcel-level border event studies: local fits at 5-km boundary points, fixed bandwidth, CTY aggregation
 ├── validation/   data checks that belong to no design: dataaxle/, corelogic/, coverage/, acs/, soi/
+├── dashboard/    Shiny app: event studies of filers / people / income on the 2017-18 rate change, any unit x sample x outcome x controls
 ├── paper/        figures for text/
 └── archive/      retired code by date: 2026-10-gen1 (2025 designs), 2026-10-household-salt-cap, 2026-10-superseded
 ```

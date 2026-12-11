@@ -1,0 +1,921 @@
+type,fe,controls,oid,outcome,agi_class,year,b,se
+pooled,county + year,none,l_ret_all,l_ret,all,,1.91737094852283,0.512484231616103
+pooled,county + year,age,l_ret_all,l_ret,all,,1.23537415153169,0.387039557356943
+pooled,county + state^year,none,l_ret_all,l_ret,all,,1.86509541376808,1.30796418729244
+pooled,county + state^year,age,l_ret_all,l_ret,all,,1.99667101627284,0.811607336228984
+pooled,county + year,none,l_pers_all,l_pers,all,,2.45295235532624,0.605884213261707
+pooled,county + year,age,l_pers_all,l_pers,all,,1.96547498790454,0.815997488099003
+pooled,county + state^year,none,l_pers_all,l_pers,all,,1.16174513938921,0.992438868111339
+pooled,county + state^year,age,l_pers_all,l_pers,all,,1.23154146929924,0.866242727662421
+pooled,county + year,none,l_ret_top,l_ret,$200k+,,7.65815767483705,2.1927030642311
+pooled,county + year,age,l_ret_top,l_ret,$200k+,,6.55251507800549,2.0756171514078
+pooled,county + state^year,none,l_ret_top,l_ret,$200k+,,10.2052510823622,0.644799272926241
+pooled,county + state^year,age,l_ret_top,l_ret,$200k+,,12.8403229754347,1.15884526344633
+pooled,county + year,none,l_pers_top,l_pers,$200k+,,9.12293631427408,2.01102177311495
+pooled,county + year,age,l_pers_top,l_pers,$200k+,,7.39876946904842,1.91068355814523
+pooled,county + state^year,none,l_pers_top,l_pers,$200k+,,12.2633107829034,0.681586289285964
+pooled,county + state^year,age,l_pers_top,l_pers,$200k+,,14.4265454779259,0.950145061578485
+pooled,county + year,none,l_pers_c1,l_pers,No AGI,,12.5769111894315,2.57174954839332
+pooled,county + year,age,l_pers_c1,l_pers,No AGI,,13.3103998791284,2.9159983661002
+pooled,county + state^year,none,l_pers_c1,l_pers,No AGI,,18.6869606008943,3.1301512580968
+pooled,county + state^year,age,l_pers_c1,l_pers,No AGI,,22.0283562991254,3.08770653261052
+pooled,county + year,none,l_ret_c1,l_ret,No AGI,,14.5103685113318,2.07264222218458
+pooled,county + year,age,l_ret_c1,l_ret,No AGI,,14.6243194146143,2.62421905112811
+pooled,county + state^year,none,l_ret_c1,l_ret,No AGI,,22.1934238859934,3.75340739488196
+pooled,county + state^year,age,l_ret_c1,l_ret,No AGI,,26.1365459764626,3.66535673819513
+pooled,county + year,none,l_pers_c2,l_pers,$1–10k,,3.14482361611463,1.05681650714644
+pooled,county + year,age,l_pers_c2,l_pers,$1–10k,,2.18402643926639,0.888815600305253
+pooled,county + state^year,none,l_pers_c2,l_pers,$1–10k,,1.49297514627723,0.960814544870909
+pooled,county + state^year,age,l_pers_c2,l_pers,$1–10k,,0.973962282403661,0.810322170759417
+pooled,county + year,none,l_ret_c2,l_ret,$1–10k,,3.16102248427653,0.79179475256853
+pooled,county + year,age,l_ret_c2,l_ret,$1–10k,,2.28164281089737,1.06367675844518
+pooled,county + state^year,none,l_ret_c2,l_ret,$1–10k,,1.5668759496755,1.16770054723841
+pooled,county + state^year,age,l_ret_c2,l_ret,$1–10k,,1.77744437895503,0.83404592216047
+pooled,county + year,none,l_pers_c3,l_pers,$10–25k,,4.74887689704951,2.23787254958877
+pooled,county + year,age,l_pers_c3,l_pers,$10–25k,,3.94497496611403,2.6666919350316
+pooled,county + state^year,none,l_pers_c3,l_pers,$10–25k,,2.91714377235975,1.18582170947423
+pooled,county + state^year,age,l_pers_c3,l_pers,$10–25k,,1.86109239251389,1.43332398785735
+pooled,county + year,none,l_ret_c3,l_ret,$10–25k,,3.09574239580021,1.42947968527738
+pooled,county + year,age,l_ret_c3,l_ret,$10–25k,,1.67283071563062,1.70415759433894
+pooled,county + state^year,none,l_ret_c3,l_ret,$10–25k,,2.33666842129145,1.84159740987172
+pooled,county + state^year,age,l_ret_c3,l_ret,$10–25k,,0.715026934568619,1.51044117043098
+pooled,county + year,none,l_pers_c4,l_pers,$25–50k,,3.70687257504223,2.53124218443769
+pooled,county + year,age,l_pers_c4,l_pers,$25–50k,,2.54627335947269,2.57895741202783
+pooled,county + state^year,none,l_pers_c4,l_pers,$25–50k,,6.03957367517162,2.31304507352737
+pooled,county + state^year,age,l_pers_c4,l_pers,$25–50k,,4.82724310245308,1.80261823129884
+pooled,county + year,none,l_ret_c4,l_ret,$25–50k,,4.11470195800461,0.825479949313321
+pooled,county + year,age,l_ret_c4,l_ret,$25–50k,,1.5842406817237,0.791240460076548
+pooled,county + state^year,none,l_ret_c4,l_ret,$25–50k,,7.9665259498104,2.42733148781156
+pooled,county + state^year,age,l_ret_c4,l_ret,$25–50k,,5.66124534801071,1.56077823179897
+pooled,county + year,none,l_pers_c5,l_pers,$50–75k,,1.55337620392222,0.995869496813655
+pooled,county + year,age,l_pers_c5,l_pers,$50–75k,,0.875748000476411,0.717754974195835
+pooled,county + state^year,none,l_pers_c5,l_pers,$50–75k,,3.39633560774843,2.35959903882214
+pooled,county + state^year,age,l_pers_c5,l_pers,$50–75k,,2.99720442326681,0.80350704268562
+pooled,county + year,none,l_ret_c5,l_ret,$50–75k,,2.4400923341899,0.590688415917763
+pooled,county + year,age,l_ret_c5,l_ret,$50–75k,,1.48110318472863,0.704985585315017
+pooled,county + state^year,none,l_ret_c5,l_ret,$50–75k,,4.69203019379667,1.92965302802447
+pooled,county + state^year,age,l_ret_c5,l_ret,$50–75k,,4.31990102374371,0.764389511330545
+pooled,county + year,none,l_pers_c6,l_pers,$75–100k,,4.17687913842425,1.30381860737413
+pooled,county + year,age,l_pers_c6,l_pers,$75–100k,,2.76806716235716,0.993303490937597
+pooled,county + state^year,none,l_pers_c6,l_pers,$75–100k,,6.52754673954337,3.03902033760016
+pooled,county + state^year,age,l_pers_c6,l_pers,$75–100k,,6.20237393848963,1.26928416922295
+pooled,county + year,none,l_ret_c6,l_ret,$75–100k,,2.81721541082004,0.776309144231687
+pooled,county + year,age,l_ret_c6,l_ret,$75–100k,,2.25979737441119,0.809570226178653
+pooled,county + state^year,none,l_ret_c6,l_ret,$75–100k,,5.08349032910095,2.07975486122294
+pooled,county + state^year,age,l_ret_c6,l_ret,$75–100k,,5.73530761829619,0.778568945869488
+pooled,county + year,none,l_pers_c7,l_pers,$100–200k,,13.8574780927395,1.8216285688275
+pooled,county + year,age,l_pers_c7,l_pers,$100–200k,,9.5754589496262,1.46157619598849
+pooled,county + state^year,none,l_pers_c7,l_pers,$100–200k,,16.1020285779367,4.10928548568668
+pooled,county + state^year,age,l_pers_c7,l_pers,$100–200k,,14.2521563252997,2.35486247694855
+pooled,county + year,none,l_ret_c7,l_ret,$100–200k,,10.4132291213192,1.40724980966911
+pooled,county + year,age,l_ret_c7,l_ret,$100–200k,,7.64512993765347,1.05738579924564
+pooled,county + state^year,none,l_ret_c7,l_ret,$100–200k,,12.6316696814182,2.82186073282238
+pooled,county + state^year,age,l_ret_c7,l_ret,$100–200k,,12.4017701179258,1.51219918752222
+event study,county + year,none,l_ret_all,l_ret,all,2011,0.622676814590389,0.661082053982444
+event study,county + year,none,l_ret_all,l_ret,all,2012,0.606960017386567,0.548238145899247
+event study,county + year,none,l_ret_all,l_ret,all,2013,0.259531860250614,0.437047303578674
+event study,county + year,none,l_ret_all,l_ret,all,2014,-0.0527496231627764,0.31821550140335
+event study,county + year,none,l_ret_all,l_ret,all,2015,-0.237656873423868,0.147763051449474
+event study,county + year,none,l_ret_all,l_ret,all,2016,0,0
+event study,county + year,none,l_ret_all,l_ret,all,2017,0.0753387019142203,0.106582000107505
+event study,county + year,none,l_ret_all,l_ret,all,2018,0.217574978507331,0.213731258070062
+event study,county + year,none,l_ret_all,l_ret,all,2019,1.7964890214024,0.365244681126362
+event study,county + year,none,l_ret_all,l_ret,all,2020,2.80181660143241,0.403093739073987
+event study,county + year,none,l_ret_all,l_ret,all,2021,2.92224042500315,0.399559642035409
+event study,county + year,none,l_ret_all,l_ret,all,2022,2.79104013682782,0.595565465258
+event study,county + year,age,l_ret_all,l_ret,all,2011,0.629629755120746,0.662163776142971
+event study,county + year,age,l_ret_all,l_ret,all,2012,0.557396654499688,0.475347951584723
+event study,county + year,age,l_ret_all,l_ret,all,2013,0.24209100005832,0.381551754368228
+event study,county + year,age,l_ret_all,l_ret,all,2014,0.0660098605549312,0.295170857247547
+event study,county + year,age,l_ret_all,l_ret,all,2015,-0.0723545432803623,0.15699428423518
+event study,county + year,age,l_ret_all,l_ret,all,2016,0,0
+event study,county + year,age,l_ret_all,l_ret,all,2017,0.0807599453395497,0.076443629414895
+event study,county + year,age,l_ret_all,l_ret,all,2018,0.233507629772991,0.220768578786723
+event study,county + year,age,l_ret_all,l_ret,all,2019,1.30703838113267,0.284108832123314
+event study,county + year,age,l_ret_all,l_ret,all,2020,2.00601671015876,0.365829115554704
+event study,county + year,age,l_ret_all,l_ret,all,2021,1.86137733998135,0.300836329331005
+event study,county + year,age,l_ret_all,l_ret,all,2022,1.85792825120995,0.642109869296993
+event study,county + state^year,none,l_ret_all,l_ret,all,2011,0.732495295569835,0.749805376221857
+event study,county + state^year,none,l_ret_all,l_ret,all,2012,0.767845962991801,0.698089785194797
+event study,county + state^year,none,l_ret_all,l_ret,all,2013,0.464135500077481,0.529743494813255
+event study,county + state^year,none,l_ret_all,l_ret,all,2014,0.0221849229496364,0.406012843042693
+event study,county + state^year,none,l_ret_all,l_ret,all,2015,-0.210400255673706,0.205766629878054
+event study,county + state^year,none,l_ret_all,l_ret,all,2016,0,0
+event study,county + state^year,none,l_ret_all,l_ret,all,2017,-0.0749846524938154,0.225435541113453
+event study,county + state^year,none,l_ret_all,l_ret,all,2018,-0.243629621850439,0.422940243060535
+event study,county + state^year,none,l_ret_all,l_ret,all,2019,1.45677394890345,0.760293363076447
+event study,county + state^year,none,l_ret_all,l_ret,all,2020,3.88299070520572,1.26640076741346
+event study,county + state^year,none,l_ret_all,l_ret,all,2021,3.28673528132403,1.4576109062942
+event study,county + state^year,none,l_ret_all,l_ret,all,2022,2.18747786048675,1.58900355813261
+event study,county + state^year,age,l_ret_all,l_ret,all,2011,-0.242623334079015,0.58909845687952
+event study,county + state^year,age,l_ret_all,l_ret,all,2012,0.0790896368740768,0.479381313767847
+event study,county + state^year,age,l_ret_all,l_ret,all,2013,-0.0562455873081393,0.412979889265344
+event study,county + state^year,age,l_ret_all,l_ret,all,2014,-0.189470150445877,0.346382672926436
+event study,county + state^year,age,l_ret_all,l_ret,all,2015,-0.159739248909725,0.215009428424696
+event study,county + state^year,age,l_ret_all,l_ret,all,2016,0,0
+event study,county + state^year,age,l_ret_all,l_ret,all,2017,0.0597223105654414,0.149864212016935
+event study,county + state^year,age,l_ret_all,l_ret,all,2018,0.0731884926089589,0.268985685272549
+event study,county + state^year,age,l_ret_all,l_ret,all,2019,1.48311453918177,0.421661152986097
+event study,county + state^year,age,l_ret_all,l_ret,all,2020,3.74480392023225,0.697966777195735
+event study,county + state^year,age,l_ret_all,l_ret,all,2021,2.6283774265335,0.928991091606323
+event study,county + state^year,age,l_ret_all,l_ret,all,2022,1.70794691483819,1.03194222725417
+event study,county + year,none,l_pers_all,l_pers,all,2011,0.364525647809318,0.542995678786234
+event study,county + year,none,l_pers_all,l_pers,all,2012,0.268584346306835,0.428430183751743
+event study,county + year,none,l_pers_all,l_pers,all,2013,-0.0152908110880488,0.343007645272915
+event study,county + year,none,l_pers_all,l_pers,all,2014,-0.242100980544933,0.254442703132974
+event study,county + year,none,l_pers_all,l_pers,all,2015,-0.358602463905816,0.137562790392253
+event study,county + year,none,l_pers_all,l_pers,all,2016,0,0
+event study,county + year,none,l_pers_all,l_pers,all,2017,0.132899000472707,0.110178380825762
+event study,county + year,none,l_pers_all,l_pers,all,2018,0.576892071936904,0.356820470745059
+event study,county + year,none,l_pers_all,l_pers,all,2019,1.9690479349838,0.344959017871847
+event study,county + year,none,l_pers_all,l_pers,all,2020,2.95311622568919,0.449092399909383
+event study,county + year,none,l_pers_all,l_pers,all,2021,3.48787819914581,0.631408408187886
+event study,county + year,none,l_pers_all,l_pers,all,2022,3.42683187489537,0.881745115735182
+event study,county + year,age,l_pers_all,l_pers,all,2011,0.159312304981363,0.666145381479213
+event study,county + year,age,l_pers_all,l_pers,all,2012,0.113958851227928,0.470531226773468
+event study,county + year,age,l_pers_all,l_pers,all,2013,-0.0640559729664755,0.3905728499375
+event study,county + year,age,l_pers_all,l_pers,all,2014,-0.0713975424015753,0.316120018810036
+event study,county + year,age,l_pers_all,l_pers,all,2015,-0.135214454186362,0.20035078473181
+event study,county + year,age,l_pers_all,l_pers,all,2016,0,0
+event study,county + year,age,l_pers_all,l_pers,all,2017,0.155227064997743,0.124509826646746
+event study,county + year,age,l_pers_all,l_pers,all,2018,0.641998930987595,0.471926931680563
+event study,county + year,age,l_pers_all,l_pers,all,2019,1.61915350299203,0.484683743708163
+event study,county + year,age,l_pers_all,l_pers,all,2020,2.40041299367049,0.550476176342619
+event study,county + year,age,l_pers_all,l_pers,all,2021,2.63139442913592,0.800173680249679
+event study,county + year,age,l_pers_all,l_pers,all,2022,2.67181613708704,1.14353627831386
+event study,county + state^year,none,l_pers_all,l_pers,all,2011,1.43572301575933,0.694523373612742
+event study,county + state^year,none,l_pers_all,l_pers,all,2012,1.03898761604187,0.63910698211018
+event study,county + state^year,none,l_pers_all,l_pers,all,2013,0.670777896520147,0.503468649153116
+event study,county + state^year,none,l_pers_all,l_pers,all,2014,0.192104716747889,0.380743825774216
+event study,county + state^year,none,l_pers_all,l_pers,all,2015,-0.159583487649313,0.183298836382709
+event study,county + state^year,none,l_pers_all,l_pers,all,2016,0,0
+event study,county + state^year,none,l_pers_all,l_pers,all,2017,-0.107278247168437,0.221058141440392
+event study,county + state^year,none,l_pers_all,l_pers,all,2018,-0.171417471327202,0.35161749161247
+event study,county + state^year,none,l_pers_all,l_pers,all,2019,1.12009538314364,0.587242609862398
+event study,county + state^year,none,l_pers_all,l_pers,all,2020,2.67525651429254,0.768746723957064
+event study,county + state^year,none,l_pers_all,l_pers,all,2021,2.57455184543581,0.986983278754392
+event study,county + state^year,none,l_pers_all,l_pers,all,2022,1.83206181578961,1.12888459741724
+event study,county + state^year,age,l_pers_all,l_pers,all,2011,0.399943566280842,0.564262613840987
+event study,county + state^year,age,l_pers_all,l_pers,all,2012,0.367857507601331,0.493230682572217
+event study,county + state^year,age,l_pers_all,l_pers,all,2013,0.225101561404637,0.422790413072864
+event study,county + state^year,age,l_pers_all,l_pers,all,2014,0.13848656363215,0.366654407469872
+event study,county + state^year,age,l_pers_all,l_pers,all,2015,-0.00679686268861421,0.230839617598004
+event study,county + state^year,age,l_pers_all,l_pers,all,2016,0,0
+event study,county + state^year,age,l_pers_all,l_pers,all,2017,0.0128976566140494,0.182206687152692
+event study,county + state^year,age,l_pers_all,l_pers,all,2018,0.117936813806108,0.333267609135262
+event study,county + state^year,age,l_pers_all,l_pers,all,2019,1.15645632208177,0.515321608522866
+event study,county + state^year,age,l_pers_all,l_pers,all,2020,2.54157208459485,0.646973960997709
+event study,county + state^year,age,l_pers_all,l_pers,all,2021,1.92082696970431,0.930928735149583
+event study,county + state^year,age,l_pers_all,l_pers,all,2022,1.24682265618358,1.03803701519944
+event study,county + year,none,l_ret_top,l_ret,$200k+,2011,-0.281497429607021,2.20948645684131
+event study,county + year,none,l_ret_top,l_ret,$200k+,2012,2.62377225715411,1.8959105210739
+event study,county + year,none,l_ret_top,l_ret,$200k+,2013,1.03388043002839,1.48267853008325
+event study,county + year,none,l_ret_top,l_ret,$200k+,2014,1.50865451264717,1.2015639840682
+event study,county + year,none,l_ret_top,l_ret,$200k+,2015,0.396949887874553,0.671214870951003
+event study,county + year,none,l_ret_top,l_ret,$200k+,2016,0,0
+event study,county + year,none,l_ret_top,l_ret,$200k+,2017,0.811573372748025,0.509361566740911
+event study,county + year,none,l_ret_top,l_ret,$200k+,2018,2.80425053457714,0.887070131870982
+event study,county + year,none,l_ret_top,l_ret,$200k+,2019,4.52052191765673,1.24346028888258
+event study,county + year,none,l_ret_top,l_ret,$200k+,2020,8.5144698552386,1.87451570538813
+event study,county + year,none,l_ret_top,l_ret,$200k+,2021,12.6913545371543,1.73493186895533
+event study,county + year,none,l_ret_top,l_ret,$200k+,2022,14.3213276757868,1.35453562676438
+event study,county + year,age,l_ret_top,l_ret,$200k+,2011,-0.296546030559883,2.23414421085202
+event study,county + year,age,l_ret_top,l_ret,$200k+,2012,1.70002519269645,1.90148132506656
+event study,county + year,age,l_ret_top,l_ret,$200k+,2013,0.615061158959454,1.48353083649449
+event study,county + year,age,l_ret_top,l_ret,$200k+,2014,1.19765198526452,1.1322992792856
+event study,county + year,age,l_ret_top,l_ret,$200k+,2015,0.381450060238142,0.642741601628506
+event study,county + year,age,l_ret_top,l_ret,$200k+,2016,0,0
+event study,county + year,age,l_ret_top,l_ret,$200k+,2017,1.02685390430219,0.506842756689545
+event study,county + year,age,l_ret_top,l_ret,$200k+,2018,2.74281779294826,0.846522029592863
+event study,county + year,age,l_ret_top,l_ret,$200k+,2019,4.29006628893755,1.23219740928744
+event study,county + year,age,l_ret_top,l_ret,$200k+,2020,7.28385174676029,1.78290337272761
+event study,county + year,age,l_ret_top,l_ret,$200k+,2021,9.8192425739152,1.48524514780146
+event study,county + year,age,l_ret_top,l_ret,$200k+,2022,12.0643887841531,0.972099501876375
+event study,county + state^year,none,l_ret_top,l_ret,$200k+,2011,-1.23361738083477,1.4435192639266
+event study,county + state^year,none,l_ret_top,l_ret,$200k+,2012,1.55930116265996,1.94761734518731
+event study,county + state^year,none,l_ret_top,l_ret,$200k+,2013,0.161548635121353,1.27530207949283
+event study,county + state^year,none,l_ret_top,l_ret,$200k+,2014,0.967848807421108,1.23798620320604
+event study,county + state^year,none,l_ret_top,l_ret,$200k+,2015,0.778735604044293,0.642458524475802
+event study,county + state^year,none,l_ret_top,l_ret,$200k+,2016,0,0
+event study,county + state^year,none,l_ret_top,l_ret,$200k+,2017,1.10533281816243,0.332951201316133
+event study,county + state^year,none,l_ret_top,l_ret,$200k+,2018,3.10496377072294,0.464691318243249
+event study,county + state^year,none,l_ret_top,l_ret,$200k+,2019,5.31894264672121,0.716617734692348
+event study,county + state^year,none,l_ret_top,l_ret,$200k+,2020,10.6045165723413,1.01051106868023
+event study,county + state^year,none,l_ret_top,l_ret,$200k+,2021,16.2473752222415,2.01093009126625
+event study,county + state^year,none,l_ret_top,l_ret,$200k+,2022,18.4489015995503,2.44623311486078
+event study,county + state^year,age,l_ret_top,l_ret,$200k+,2011,-5.37996738211801,1.88701318723058
+event study,county + state^year,age,l_ret_top,l_ret,$200k+,2012,-2.60742394666348,1.89607609601615
+event study,county + state^year,age,l_ret_top,l_ret,$200k+,2013,-2.71640878548623,1.34573292612162
+event study,county + state^year,age,l_ret_top,l_ret,$200k+,2014,-0.991890234221853,1.09631183211818
+event study,county + state^year,age,l_ret_top,l_ret,$200k+,2015,0.0897426968741746,0.646045420145964
+event study,county + state^year,age,l_ret_top,l_ret,$200k+,2016,0,0
+event study,county + state^year,age,l_ret_top,l_ret,$200k+,2017,1.93131502085973,0.542909780931877
+event study,county + state^year,age,l_ret_top,l_ret,$200k+,2018,4.03442041332696,0.684838951292711
+event study,county + state^year,age,l_ret_top,l_ret,$200k+,2019,6.61622491806276,1.00534804443085
+event study,county + state^year,age,l_ret_top,l_ret,$200k+,2020,11.5134674638296,0.958097487193345
+event study,county + state^year,age,l_ret_top,l_ret,$200k+,2021,16.1419063541921,1.20234168934829
+event study,county + state^year,age,l_ret_top,l_ret,$200k+,2022,19.4575609305589,1.83793974636396
+event study,county + year,none,l_pers_top,l_pers,$200k+,2011,-0.658245976761466,2.10961363799083
+event study,county + year,none,l_pers_top,l_pers,$200k+,2012,1.89091724556277,1.79611055940454
+event study,county + year,none,l_pers_top,l_pers,$200k+,2013,0.549288639960476,1.3998854017178
+event study,county + year,none,l_pers_top,l_pers,$200k+,2014,1.11223874676338,1.1549051146003
+event study,county + year,none,l_pers_top,l_pers,$200k+,2015,0.306900796277406,0.653753037348239
+event study,county + year,none,l_pers_top,l_pers,$200k+,2016,0,0
+event study,county + year,none,l_pers_top,l_pers,$200k+,2017,1.01524294103369,0.487986335376654
+event study,county + year,none,l_pers_top,l_pers,$200k+,2018,3.50277398591898,0.804233994340144
+event study,county + year,none,l_pers_top,l_pers,$200k+,2019,5.32675735124716,1.13260814506434
+event study,county + year,none,l_pers_top,l_pers,$200k+,2020,9.52817795042477,1.67097326186907
+event study,county + year,none,l_pers_top,l_pers,$200k+,2021,14.0219972332749,1.56707256896492
+event study,county + year,none,l_pers_top,l_pers,$200k+,2022,16.4792759486905,1.22826696726397
+event study,county + year,age,l_pers_top,l_pers,$200k+,2011,-0.709848694564988,2.0869483782291
+event study,county + year,age,l_pers_top,l_pers,$200k+,2012,0.989680974935641,1.75964259498532
+event study,county + year,age,l_pers_top,l_pers,$200k+,2013,0.14497838523441,1.38030438103817
+event study,county + year,age,l_pers_top,l_pers,$200k+,2014,0.885726773155335,1.08521452558927
+event study,county + year,age,l_pers_top,l_pers,$200k+,2015,0.273353305038022,0.618932269659225
+event study,county + year,age,l_pers_top,l_pers,$200k+,2016,0,0
+event study,county + year,age,l_pers_top,l_pers,$200k+,2017,1.12618361592841,0.477887109608327
+event study,county + year,age,l_pers_top,l_pers,$200k+,2018,3.10421132233852,0.768205480369935
+event study,county + year,age,l_pers_top,l_pers,$200k+,2019,4.68283338301095,1.13173745116051
+event study,county + year,age,l_pers_top,l_pers,$200k+,2020,7.70212403092904,1.62435442226656
+event study,county + year,age,l_pers_top,l_pers,$200k+,2021,10.408684287898,1.40423601641845
+event study,county + year,age,l_pers_top,l_pers,$200k+,2022,13.1772771802344,1.05521077066843
+event study,county + state^year,none,l_pers_top,l_pers,$200k+,2011,-1.73223059464376,1.18976565168781
+event study,county + state^year,none,l_pers_top,l_pers,$200k+,2012,0.753082020524452,1.74716943744095
+event study,county + state^year,none,l_pers_top,l_pers,$200k+,2013,-0.417426315442663,1.2220882145657
+event study,county + state^year,none,l_pers_top,l_pers,$200k+,2014,0.610666586665851,1.2404188833756
+event study,county + state^year,none,l_pers_top,l_pers,$200k+,2015,0.786879976490821,0.659760968453723
+event study,county + state^year,none,l_pers_top,l_pers,$200k+,2016,0,0
+event study,county + state^year,none,l_pers_top,l_pers,$200k+,2017,1.45671192210906,0.186453824105085
+event study,county + state^year,none,l_pers_top,l_pers,$200k+,2018,4.40235617750436,0.451780774659558
+event study,county + state^year,none,l_pers_top,l_pers,$200k+,2019,6.62078040473818,0.402773562405821
+event study,county + state^year,none,l_pers_top,l_pers,$200k+,2020,12.056128003326,0.838341924642646
+event study,county + state^year,none,l_pers_top,l_pers,$200k+,2021,18.0799384364524,2.23824185860743
+event study,county + state^year,none,l_pers_top,l_pers,$200k+,2022,21.5441914052782,2.74498612026141
+event study,county + state^year,age,l_pers_top,l_pers,$200k+,2011,-6.29449453502224,1.57259580184492
+event study,county + state^year,age,l_pers_top,l_pers,$200k+,2012,-3.64215177020754,1.68170007444674
+event study,county + state^year,age,l_pers_top,l_pers,$200k+,2013,-3.4747147900398,1.21639837659839
+event study,county + state^year,age,l_pers_top,l_pers,$200k+,2014,-1.40794520762362,1.13138488580592
+event study,county + state^year,age,l_pers_top,l_pers,$200k+,2015,0.102840017022179,0.696216923338891
+event study,county + state^year,age,l_pers_top,l_pers,$200k+,2016,0,0
+event study,county + state^year,age,l_pers_top,l_pers,$200k+,2017,2.2477947815119,0.361860304833314
+event study,county + state^year,age,l_pers_top,l_pers,$200k+,2018,5.09457741367852,0.508741197703073
+event study,county + state^year,age,l_pers_top,l_pers,$200k+,2019,7.58649268307698,0.717546302091726
+event study,county + state^year,age,l_pers_top,l_pers,$200k+,2020,12.3794983526261,0.796164714742271
+event study,county + state^year,age,l_pers_top,l_pers,$200k+,2021,17.2045345059504,1.47146488222888
+event study,county + state^year,age,l_pers_top,l_pers,$200k+,2022,21.4621976795943,2.18136509477675
+event study,county + year,none,l_pers_c1,l_pers,No AGI,2011,-9.07551336766561,2.76259369599481
+event study,county + year,none,l_pers_c1,l_pers,No AGI,2012,-8.48926312809727,3.28391203232714
+event study,county + year,none,l_pers_c1,l_pers,No AGI,2013,-6.42873954859011,1.48009545199943
+event study,county + year,none,l_pers_c1,l_pers,No AGI,2014,-4.59994816751961,1.14553360154415
+event study,county + year,none,l_pers_c1,l_pers,No AGI,2015,-1.79134301630449,0.640155492437681
+event study,county + year,none,l_pers_c1,l_pers,No AGI,2016,0,0
+event study,county + year,none,l_pers_c1,l_pers,No AGI,2017,0.876212615833325,0.321191710216323
+event study,county + year,none,l_pers_c1,l_pers,No AGI,2018,2.3529921728839,0.407483939142328
+event study,county + year,none,l_pers_c1,l_pers,No AGI,2019,3.78100395095629,0.518200704081852
+event study,county + year,none,l_pers_c1,l_pers,No AGI,2020,14.462339187972,2.22261086920362
+event study,county + year,none,l_pers_c1,l_pers,No AGI,2021,19.1830061373312,2.96213614027409
+event study,county + year,none,l_pers_c1,l_pers,No AGI,2022,2.17187453370715,2.20606254091989
+event study,county + year,age,l_pers_c1,l_pers,No AGI,2011,-7.11045371266349,2.96281946727103
+event study,county + year,age,l_pers_c1,l_pers,No AGI,2012,-8.69000632905925,3.70471906019095
+event study,county + year,age,l_pers_c1,l_pers,No AGI,2013,-5.93922167259347,1.61198665306742
+event study,county + year,age,l_pers_c1,l_pers,No AGI,2014,-3.55690933518659,1.23132165088287
+event study,county + year,age,l_pers_c1,l_pers,No AGI,2015,-1.00797776246794,0.610880305349118
+event study,county + year,age,l_pers_c1,l_pers,No AGI,2016,0,0
+event study,county + year,age,l_pers_c1,l_pers,No AGI,2017,0.614029546333067,0.355383621910868
+event study,county + year,age,l_pers_c1,l_pers,No AGI,2018,1.6135986391449,0.49199927827872
+event study,county + year,age,l_pers_c1,l_pers,No AGI,2019,4.084195669957,0.805497948715562
+event study,county + year,age,l_pers_c1,l_pers,No AGI,2020,17.5342259270412,3.24425447077221
+event study,county + year,age,l_pers_c1,l_pers,No AGI,2021,20.6190127723525,3.94833602492372
+event study,county + year,age,l_pers_c1,l_pers,No AGI,2022,4.46107530503625,2.17500786695594
+event study,county + state^year,none,l_pers_c1,l_pers,No AGI,2011,-11.704820852767,5.77580906827352
+event study,county + state^year,none,l_pers_c1,l_pers,No AGI,2012,-6.72884592836474,3.10941868622527
+event study,county + state^year,none,l_pers_c1,l_pers,No AGI,2013,-5.228296682719,2.4569909277173
+event study,county + state^year,none,l_pers_c1,l_pers,No AGI,2014,-2.87662741873117,2.00228211433326
+event study,county + state^year,none,l_pers_c1,l_pers,No AGI,2015,-1.10810936745793,1.07051299128097
+event study,county + state^year,none,l_pers_c1,l_pers,No AGI,2016,0,0
+event study,county + state^year,none,l_pers_c1,l_pers,No AGI,2017,0.868538701781881,0.489359335204152
+event study,county + state^year,none,l_pers_c1,l_pers,No AGI,2018,3.45517667792637,1.0322109567947
+event study,county + state^year,none,l_pers_c1,l_pers,No AGI,2019,5.7173947502957,1.06085558705489
+event study,county + state^year,none,l_pers_c1,l_pers,No AGI,2020,26.8599663304985,2.54071782127541
+event study,county + state^year,none,l_pers_c1,l_pers,No AGI,2021,28.7740029717811,3.02321053717021
+event study,county + state^year,none,l_pers_c1,l_pers,No AGI,2022,9.72107125572739,1.90384469848925
+event study,county + state^year,age,l_pers_c1,l_pers,No AGI,2011,-7.44278667483682,4.39871043888137
+event study,county + state^year,age,l_pers_c1,l_pers,No AGI,2012,-6.42133086016548,2.37521977903825
+event study,county + state^year,age,l_pers_c1,l_pers,No AGI,2013,-4.85465465015113,1.95758844357281
+event study,county + state^year,age,l_pers_c1,l_pers,No AGI,2014,-1.57920332250251,1.74837992217212
+event study,county + state^year,age,l_pers_c1,l_pers,No AGI,2015,-0.273783036641957,0.827647356678672
+event study,county + state^year,age,l_pers_c1,l_pers,No AGI,2016,0,0
+event study,county + state^year,age,l_pers_c1,l_pers,No AGI,2017,0.973036764321948,0.468831384989697
+event study,county + state^year,age,l_pers_c1,l_pers,No AGI,2018,2.99697364665688,1.03927759820748
+event study,county + state^year,age,l_pers_c1,l_pers,No AGI,2019,8.43560313598325,1.33122523448924
+event study,county + state^year,age,l_pers_c1,l_pers,No AGI,2020,35.738602158862,4.48960283238209
+event study,county + state^year,age,l_pers_c1,l_pers,No AGI,2021,34.4228189913005,4.42522371029846
+event study,county + state^year,age,l_pers_c1,l_pers,No AGI,2022,14.9506358601842,1.78514164681603
+event study,county + year,none,l_ret_c1,l_ret,No AGI,2011,-11.7709194475954,1.81815346008121
+event study,county + year,none,l_ret_c1,l_ret,No AGI,2012,-9.48624196244941,2.05600109458276
+event study,county + year,none,l_ret_c1,l_ret,No AGI,2013,-6.53861798562008,1.06236184921194
+event study,county + year,none,l_ret_c1,l_ret,No AGI,2014,-4.08399246831743,0.903404330444383
+event study,county + year,none,l_ret_c1,l_ret,No AGI,2015,-1.43227789182103,0.517830811296273
+event study,county + year,none,l_ret_c1,l_ret,No AGI,2016,0,0
+event study,county + year,none,l_ret_c1,l_ret,No AGI,2017,1.44315745197119,0.366506868889472
+event study,county + year,none,l_ret_c1,l_ret,No AGI,2018,3.02117905663558,0.454949034390988
+event study,county + year,none,l_ret_c1,l_ret,No AGI,2019,6.26817664044317,0.811280558657102
+event study,county + year,none,l_ret_c1,l_ret,No AGI,2020,17.9112626959169,2.31203961847175
+event study,county + year,none,l_ret_c1,l_ret,No AGI,2021,18.6381258022503,2.50335072644189
+event study,county + year,none,l_ret_c1,l_ret,No AGI,2022,4.07733464397454,2.51080678194852
+event study,county + year,age,l_ret_c1,l_ret,No AGI,2011,-8.7719537654415,1.8431056280766
+event study,county + year,age,l_ret_c1,l_ret,No AGI,2012,-8.98103174269505,2.22486095912801
+event study,county + year,age,l_ret_c1,l_ret,No AGI,2013,-6.00349682208763,1.08833213422953
+event study,county + year,age,l_ret_c1,l_ret,No AGI,2014,-3.23250051101363,1.01996670965421
+event study,county + year,age,l_ret_c1,l_ret,No AGI,2015,-0.911717194220902,0.540898906509647
+event study,county + year,age,l_ret_c1,l_ret,No AGI,2016,0,0
+event study,county + year,age,l_ret_c1,l_ret,No AGI,2017,0.839065997332155,0.395288088742924
+event study,county + year,age,l_ret_c1,l_ret,No AGI,2018,1.96277945300526,0.476581064971205
+event study,county + year,age,l_ret_c1,l_ret,No AGI,2019,6.3095765495435,1.28826876715802
+event study,county + year,age,l_ret_c1,l_ret,No AGI,2020,19.9719435018869,3.52469338070658
+event study,county + year,age,l_ret_c1,l_ret,No AGI,2021,19.3517930001214,3.9348959778077
+event study,county + year,age,l_ret_c1,l_ret,No AGI,2022,6.27924452635847,2.52670328279512
+event study,county + state^year,none,l_ret_c1,l_ret,No AGI,2011,-15.4246141699875,6.68458333446948
+event study,county + state^year,none,l_ret_c1,l_ret,No AGI,2012,-9.14729440124808,3.47259696689062
+event study,county + state^year,none,l_ret_c1,l_ret,No AGI,2013,-5.9364181898243,2.37027668155948
+event study,county + state^year,none,l_ret_c1,l_ret,No AGI,2014,-2.29810419905124,1.77509067115737
+event study,county + state^year,none,l_ret_c1,l_ret,No AGI,2015,-0.724945862981219,0.859067364234732
+event study,county + state^year,none,l_ret_c1,l_ret,No AGI,2016,0,0
+event study,county + state^year,none,l_ret_c1,l_ret,No AGI,2017,1.90685405759763,0.5843240614632
+event study,county + state^year,none,l_ret_c1,l_ret,No AGI,2018,4.59197040853286,1.28708747076574
+event study,county + state^year,none,l_ret_c1,l_ret,No AGI,2019,9.67766046269649,1.14931450838206
+event study,county + state^year,none,l_ret_c1,l_ret,No AGI,2020,32.2568492524787,3.53495574544481
+event study,county + state^year,none,l_ret_c1,l_ret,No AGI,2021,29.1504653570519,3.51489800582393
+event study,county + state^year,none,l_ret_c1,l_ret,No AGI,2022,12.8777326352764,2.48079596656315
+event study,county + state^year,age,l_ret_c1,l_ret,No AGI,2011,-11.9385581917905,4.88758469082679
+event study,county + state^year,age,l_ret_c1,l_ret,No AGI,2012,-9.53514592479072,2.36468688214864
+event study,county + state^year,age,l_ret_c1,l_ret,No AGI,2013,-6.24864238224506,1.79051407613797
+event study,county + state^year,age,l_ret_c1,l_ret,No AGI,2014,-1.46254866484302,1.66507600438929
+event study,county + state^year,age,l_ret_c1,l_ret,No AGI,2015,-0.22055420774258,0.748811649594365
+event study,county + state^year,age,l_ret_c1,l_ret,No AGI,2016,0,0
+event study,county + state^year,age,l_ret_c1,l_ret,No AGI,2017,1.93856958069815,0.515365863971381
+event study,county + state^year,age,l_ret_c1,l_ret,No AGI,2018,4.20149232201842,1.12425320315814
+event study,county + state^year,age,l_ret_c1,l_ret,No AGI,2019,13.1743381036972,1.81657912256625
+event study,county + state^year,age,l_ret_c1,l_ret,No AGI,2020,40.9339056290376,5.04621025139262
+event study,county + state^year,age,l_ret_c1,l_ret,No AGI,2021,34.6518641795554,4.27776762973144
+event study,county + state^year,age,l_ret_c1,l_ret,No AGI,2022,18.4321061941815,2.10837202528799
+event study,county + year,none,l_pers_c2,l_pers,$1–10k,2012,-2.53781759998272,1.17083063906619
+event study,county + year,none,l_pers_c2,l_pers,$1–10k,2013,-2.25245276350059,0.671742436417061
+event study,county + year,none,l_pers_c2,l_pers,$1–10k,2014,-2.30175983398696,0.549911780989088
+event study,county + year,none,l_pers_c2,l_pers,$1–10k,2015,-1.6433100278387,0.403591360286567
+event study,county + year,none,l_pers_c2,l_pers,$1–10k,2016,0,0
+event study,county + year,none,l_pers_c2,l_pers,$1–10k,2017,0.14731171240962,0.459222966379535
+event study,county + year,none,l_pers_c2,l_pers,$1–10k,2018,0.839097492623958,0.717867020283067
+event study,county + year,none,l_pers_c2,l_pers,$1–10k,2019,2.37398407667665,1.43527262313938
+event study,county + year,none,l_pers_c2,l_pers,$1–10k,2020,-1.35566496326374,1.39464958134356
+event study,county + year,none,l_pers_c2,l_pers,$1–10k,2021,8.90158736728489,2.27889674246345
+event study,county + year,none,l_pers_c2,l_pers,$1–10k,2022,-2.11874647518368,1.16522514414169
+event study,county + year,age,l_pers_c2,l_pers,$1–10k,2012,-2.4408160656447,1.38841609633993
+event study,county + year,age,l_pers_c2,l_pers,$1–10k,2013,-1.99259508852745,0.798770798503673
+event study,county + year,age,l_pers_c2,l_pers,$1–10k,2014,-1.80634145148238,0.675907371101187
+event study,county + year,age,l_pers_c2,l_pers,$1–10k,2015,-1.42465877824795,0.569757527467258
+event study,county + year,age,l_pers_c2,l_pers,$1–10k,2016,0,0
+event study,county + year,age,l_pers_c2,l_pers,$1–10k,2017,-0.137851435154046,0.407838827515876
+event study,county + year,age,l_pers_c2,l_pers,$1–10k,2018,0.1663967980582,0.539150148298159
+event study,county + year,age,l_pers_c2,l_pers,$1–10k,2019,1.37036950985355,1.10544542649041
+event study,county + year,age,l_pers_c2,l_pers,$1–10k,2020,-1.7151347734447,1.14471481410293
+event study,county + year,age,l_pers_c2,l_pers,$1–10k,2021,6.75793081579666,2.04054282125682
+event study,county + year,age,l_pers_c2,l_pers,$1–10k,2022,-2.10603770641261,0.822218503964257
+event study,county + state^year,none,l_pers_c2,l_pers,$1–10k,2012,-3.46119469410689,0.559199395453032
+event study,county + state^year,none,l_pers_c2,l_pers,$1–10k,2013,-2.27452710442186,0.344239969415558
+event study,county + state^year,none,l_pers_c2,l_pers,$1–10k,2014,-1.25303816172366,0.374993455639207
+event study,county + state^year,none,l_pers_c2,l_pers,$1–10k,2015,-0.316010788522436,0.128891211034719
+event study,county + state^year,none,l_pers_c2,l_pers,$1–10k,2016,0,0
+event study,county + state^year,none,l_pers_c2,l_pers,$1–10k,2017,0.749787278499142,0.185711299355929
+event study,county + state^year,none,l_pers_c2,l_pers,$1–10k,2018,1.1764358977155,0.276229485060502
+event study,county + state^year,none,l_pers_c2,l_pers,$1–10k,2019,2.63731799754967,0.668109228876766
+event study,county + state^year,none,l_pers_c2,l_pers,$1–10k,2020,-2.86444402325814,1.41004460975216
+event study,county + state^year,none,l_pers_c2,l_pers,$1–10k,2021,2.68255394589166,1.17952795108531
+event study,county + state^year,none,l_pers_c2,l_pers,$1–10k,2022,-1.62326751560211,1.41656864326931
+event study,county + state^year,age,l_pers_c2,l_pers,$1–10k,2012,-2.86939427909874,1.06658704065284
+event study,county + state^year,age,l_pers_c2,l_pers,$1–10k,2013,-1.55957399721803,0.675337799987314
+event study,county + state^year,age,l_pers_c2,l_pers,$1–10k,2014,-0.517608193574385,0.524744563330156
+event study,county + state^year,age,l_pers_c2,l_pers,$1–10k,2015,-0.0189569685980125,0.217212344911551
+event study,county + state^year,age,l_pers_c2,l_pers,$1–10k,2016,0,0
+event study,county + state^year,age,l_pers_c2,l_pers,$1–10k,2017,0.806389353966815,0.348993134376948
+event study,county + state^year,age,l_pers_c2,l_pers,$1–10k,2018,0.985180740737638,0.428255893079541
+event study,county + state^year,age,l_pers_c2,l_pers,$1–10k,2019,2.44622141520143,0.600658403232229
+event study,county + state^year,age,l_pers_c2,l_pers,$1–10k,2020,-2.00963110753948,0.997078293362353
+event study,county + state^year,age,l_pers_c2,l_pers,$1–10k,2021,1.00354177520527,0.357784910184064
+event study,county + state^year,age,l_pers_c2,l_pers,$1–10k,2022,-1.0407733095097,0.878475473824487
+event study,county + year,none,l_ret_c2,l_ret,$1–10k,2012,-1.12581603464192,0.649334088739304
+event study,county + year,none,l_ret_c2,l_ret,$1–10k,2013,-1.44782636563344,0.362884690743232
+event study,county + year,none,l_ret_c2,l_ret,$1–10k,2014,-1.57889934526262,0.307067268190318
+event study,county + year,none,l_ret_c2,l_ret,$1–10k,2015,-1.12844501658982,0.221511285837887
+event study,county + year,none,l_ret_c2,l_ret,$1–10k,2016,0,0
+event study,county + year,none,l_ret_c2,l_ret,$1–10k,2017,0.220493891719829,0.34414696589266
+event study,county + year,none,l_ret_c2,l_ret,$1–10k,2018,0.735995800008227,0.505488679838517
+event study,county + year,none,l_ret_c2,l_ret,$1–10k,2019,2.77708938225359,1.04861630539795
+event study,county + year,none,l_ret_c2,l_ret,$1–10k,2020,1.01367383672153,1.27750997578777
+event study,county + year,none,l_ret_c2,l_ret,$1–10k,2021,7.74104280398865,1.53718485190339
+event study,county + year,none,l_ret_c2,l_ret,$1–10k,2022,-0.625924799476901,1.066395281199
+event study,county + year,age,l_ret_c2,l_ret,$1–10k,2012,-1.00812609406225,0.832660655087669
+event study,county + year,age,l_ret_c2,l_ret,$1–10k,2013,-1.22747357616633,0.561375775936743
+event study,county + year,age,l_ret_c2,l_ret,$1–10k,2014,-1.40641999576414,0.508285030487012
+event study,county + year,age,l_ret_c2,l_ret,$1–10k,2015,-1.14801482155822,0.386919844035447
+event study,county + year,age,l_ret_c2,l_ret,$1–10k,2016,0,0
+event study,county + year,age,l_ret_c2,l_ret,$1–10k,2017,0.0298600553833575,0.280839610873566
+event study,county + year,age,l_ret_c2,l_ret,$1–10k,2018,0.360449802750025,0.473403700180719
+event study,county + year,age,l_ret_c2,l_ret,$1–10k,2019,1.96188603501977,0.899471376103776
+event study,county + year,age,l_ret_c2,l_ret,$1–10k,2020,0.171471708400781,1.48486419199913
+event study,county + year,age,l_ret_c2,l_ret,$1–10k,2021,5.66556262037857,1.83997416683372
+event study,county + year,age,l_ret_c2,l_ret,$1–10k,2022,-0.679751401214621,1.35518811248318
+event study,county + state^year,none,l_ret_c2,l_ret,$1–10k,2012,-0.798859600413228,0.682933044770614
+event study,county + state^year,none,l_ret_c2,l_ret,$1–10k,2013,-0.314563528498177,0.419239654211065
+event study,county + state^year,none,l_ret_c2,l_ret,$1–10k,2014,-0.0105908444015359,0.280434913186187
+event study,county + state^year,none,l_ret_c2,l_ret,$1–10k,2015,0.171726669016249,0.116639173679823
+event study,county + state^year,none,l_ret_c2,l_ret,$1–10k,2016,0,0
+event study,county + state^year,none,l_ret_c2,l_ret,$1–10k,2017,0.0696948585154757,0.187773766971455
+event study,county + state^year,none,l_ret_c2,l_ret,$1–10k,2018,0.383882554181127,0.272200762968097
+event study,county + state^year,none,l_ret_c2,l_ret,$1–10k,2019,2.50536852760866,0.780542468175695
+event study,county + state^year,none,l_ret_c2,l_ret,$1–10k,2020,1.53387484212204,2.40821880186488
+event study,county + state^year,none,l_ret_c2,l_ret,$1–10k,2021,3.73194823411935,0.864309489241606
+event study,county + state^year,none,l_ret_c2,l_ret,$1–10k,2022,-1.06022093255058,1.2559584081834
+event study,county + state^year,age,l_ret_c2,l_ret,$1–10k,2012,-0.64335160878938,0.72734797235109
+event study,county + state^year,age,l_ret_c2,l_ret,$1–10k,2013,0.0389910122057661,0.458313105515638
+event study,county + state^year,age,l_ret_c2,l_ret,$1–10k,2014,0.192550054572713,0.324074510394985
+event study,county + state^year,age,l_ret_c2,l_ret,$1–10k,2015,0.181635991953167,0.167759797161959
+event study,county + state^year,age,l_ret_c2,l_ret,$1–10k,2016,0,0
+event study,county + state^year,age,l_ret_c2,l_ret,$1–10k,2017,0.210827429332384,0.222822706888178
+event study,county + state^year,age,l_ret_c2,l_ret,$1–10k,2018,0.601460333835288,0.335792572981877
+event study,county + state^year,age,l_ret_c2,l_ret,$1–10k,2019,2.55521388449856,0.54604631006682
+event study,county + state^year,age,l_ret_c2,l_ret,$1–10k,2020,2.72081244010266,1.51020212176554
+event study,county + state^year,age,l_ret_c2,l_ret,$1–10k,2021,2.61443817272789,0.604073884096197
+event study,county + state^year,age,l_ret_c2,l_ret,$1–10k,2022,0.358730838301584,0.743344634641789
+event study,county + year,none,l_pers_c3,l_pers,$10–25k,2012,-2.09380512080245,2.108556666875
+event study,county + year,none,l_pers_c3,l_pers,$10–25k,2013,-2.53738472536214,1.59683967597921
+event study,county + year,none,l_pers_c3,l_pers,$10–25k,2014,-2.72538526149629,1.3048509099899
+event study,county + year,none,l_pers_c3,l_pers,$10–25k,2015,-1.62597281262611,0.823361348696877
+event study,county + year,none,l_pers_c3,l_pers,$10–25k,2016,0,0
+event study,county + year,none,l_pers_c3,l_pers,$10–25k,2017,0.881574002595221,0.562121548301902
+event study,county + year,none,l_pers_c3,l_pers,$10–25k,2018,2.33900793976207,1.29878131496472
+event study,county + year,none,l_pers_c3,l_pers,$10–25k,2019,4.44328401093397,1.32642648671032
+event study,county + year,none,l_pers_c3,l_pers,$10–25k,2020,1.93357830071881,0.914452550211064
+event study,county + year,none,l_pers_c3,l_pers,$10–25k,2021,4.82410163304073,1.38553627362419
+event study,county + year,none,l_pers_c3,l_pers,$10–25k,2022,3.48665005344441,2.31312339614165
+event study,county + year,age,l_pers_c3,l_pers,$10–25k,2012,-1.76772971005733,2.26112787724376
+event study,county + year,age,l_pers_c3,l_pers,$10–25k,2013,-2.11784431520921,1.71272321212745
+event study,county + year,age,l_pers_c3,l_pers,$10–25k,2014,-2.22032766846708,1.40976255549962
+event study,county + year,age,l_pers_c3,l_pers,$10–25k,2015,-1.37581723196027,0.897669713028519
+event study,county + year,age,l_pers_c3,l_pers,$10–25k,2016,0,0
+event study,county + year,age,l_pers_c3,l_pers,$10–25k,2017,0.788339454358911,0.626028223920815
+event study,county + year,age,l_pers_c3,l_pers,$10–25k,2018,2.21474031585346,1.51283796979624
+event study,county + year,age,l_pers_c3,l_pers,$10–25k,2019,3.51572648077551,1.65710034279687
+event study,county + year,age,l_pers_c3,l_pers,$10–25k,2020,1.46162962286255,1.18359491811615
+event study,county + year,age,l_pers_c3,l_pers,$10–25k,2021,3.9860329976058,1.8828519216382
+event study,county + year,age,l_pers_c3,l_pers,$10–25k,2022,2.99442874825022,2.65193853657631
+event study,county + state^year,none,l_pers_c3,l_pers,$10–25k,2012,-3.44128685463956,1.27582447127954
+event study,county + state^year,none,l_pers_c3,l_pers,$10–25k,2013,-3.17905618947463,0.925324824415466
+event study,county + state^year,none,l_pers_c3,l_pers,$10–25k,2014,-2.82178568200292,0.697668127627226
+event study,county + state^year,none,l_pers_c3,l_pers,$10–25k,2015,-1.48932304853869,0.365288053101627
+event study,county + state^year,none,l_pers_c3,l_pers,$10–25k,2016,0,0
+event study,county + state^year,none,l_pers_c3,l_pers,$10–25k,2017,0.780210203564455,0.380285909583946
+event study,county + state^year,none,l_pers_c3,l_pers,$10–25k,2018,1.69268891454496,0.716056556525242
+event study,county + state^year,none,l_pers_c3,l_pers,$10–25k,2019,3.16059124402503,0.958827797425258
+event study,county + state^year,none,l_pers_c3,l_pers,$10–25k,2020,-0.557780675361007,0.828600267826148
+event study,county + state^year,none,l_pers_c3,l_pers,$10–25k,2021,1.44416746736111,0.582326288140193
+event study,county + state^year,none,l_pers_c3,l_pers,$10–25k,2022,0.37143581338855,1.48624317684132
+event study,county + state^year,age,l_pers_c3,l_pers,$10–25k,2012,-2.86457548959581,1.44659390843356
+event study,county + state^year,age,l_pers_c3,l_pers,$10–25k,2013,-2.64571083179985,1.02980821482431
+event study,county + state^year,age,l_pers_c3,l_pers,$10–25k,2014,-2.07609309364511,0.834576854323802
+event study,county + state^year,age,l_pers_c3,l_pers,$10–25k,2015,-1.09188942361,0.464333161921956
+event study,county + state^year,age,l_pers_c3,l_pers,$10–25k,2016,0,0
+event study,county + state^year,age,l_pers_c3,l_pers,$10–25k,2017,0.62607661789859,0.362705807932203
+event study,county + state^year,age,l_pers_c3,l_pers,$10–25k,2018,1.53553117739664,0.818911110929834
+event study,county + state^year,age,l_pers_c3,l_pers,$10–25k,2019,2.21388405277323,1.11591596140089
+event study,county + state^year,age,l_pers_c3,l_pers,$10–25k,2020,-1.11782693223906,0.609117078105669
+event study,county + state^year,age,l_pers_c3,l_pers,$10–25k,2021,0.488603440572357,0.929786570682387
+event study,county + state^year,age,l_pers_c3,l_pers,$10–25k,2022,-0.563326736606919,1.20227851093866
+event study,county + year,none,l_ret_c3,l_ret,$10–25k,2012,-0.507091996982858,0.834810435795444
+event study,county + year,none,l_ret_c3,l_ret,$10–25k,2013,-1.21365378494552,0.67922596743573
+event study,county + year,none,l_ret_c3,l_ret,$10–25k,2014,-1.5480535660983,0.630136631052635
+event study,county + year,none,l_ret_c3,l_ret,$10–25k,2015,-0.937706661559076,0.432625877246272
+event study,county + year,none,l_ret_c3,l_ret,$10–25k,2016,0,0
+event study,county + year,none,l_ret_c3,l_ret,$10–25k,2017,0.505903743648533,0.383864797790993
+event study,county + year,none,l_ret_c3,l_ret,$10–25k,2018,1.29287634456612,0.795988349353096
+event study,county + year,none,l_ret_c3,l_ret,$10–25k,2019,3.45834523369133,0.793647158619988
+event study,county + year,none,l_ret_c3,l_ret,$10–25k,2020,1.68067666186341,0.768245034880373
+event study,county + year,none,l_ret_c3,l_ret,$10–25k,2021,2.60552021709199,1.30319051027461
+event study,county + year,none,l_ret_c3,l_ret,$10–25k,2022,3.3798547275987,1.94534029980482
+event study,county + year,age,l_ret_c3,l_ret,$10–25k,2012,0.341237661866463,0.887026264103542
+event study,county + year,age,l_ret_c3,l_ret,$10–25k,2013,-0.450773332335015,0.734145726097096
+event study,county + year,age,l_ret_c3,l_ret,$10–25k,2014,-0.916172340573371,0.670670994363031
+event study,county + year,age,l_ret_c3,l_ret,$10–25k,2015,-0.603802342359959,0.462776778912603
+event study,county + year,age,l_ret_c3,l_ret,$10–25k,2016,0,0
+event study,county + year,age,l_ret_c3,l_ret,$10–25k,2017,0.35951008800098,0.428768278313656
+event study,county + year,age,l_ret_c3,l_ret,$10–25k,2018,0.925101945667571,0.951450192692683
+event study,county + year,age,l_ret_c3,l_ret,$10–25k,2019,2.23228397524387,1.03465554894448
+event study,county + year,age,l_ret_c3,l_ret,$10–25k,2020,0.806780408139498,0.941376278649864
+event study,county + year,age,l_ret_c3,l_ret,$10–25k,2021,1.54054845575034,1.62809376122354
+event study,county + year,age,l_ret_c3,l_ret,$10–25k,2022,1.80911766927935,2.28697133061866
+event study,county + state^year,none,l_ret_c3,l_ret,$10–25k,2012,-2.41166124738192,1.3359080239105
+event study,county + state^year,none,l_ret_c3,l_ret,$10–25k,2013,-2.48437808825059,1.0261033623415
+event study,county + state^year,none,l_ret_c3,l_ret,$10–25k,2014,-2.24695024937245,0.816210460770393
+event study,county + state^year,none,l_ret_c3,l_ret,$10–25k,2015,-1.168769147557,0.440165334851584
+event study,county + state^year,none,l_ret_c3,l_ret,$10–25k,2016,0,0
+event study,county + state^year,none,l_ret_c3,l_ret,$10–25k,2017,0.441103499325215,0.387088344372551
+event study,county + state^year,none,l_ret_c3,l_ret,$10–25k,2018,0.759950551633695,0.857433875720819
+event study,county + state^year,none,l_ret_c3,l_ret,$10–25k,2019,2.397469743594,1.21207892090315
+event study,county + state^year,none,l_ret_c3,l_ret,$10–25k,2020,0.413018232953766,1.18771936707734
+event study,county + state^year,none,l_ret_c3,l_ret,$10–25k,2021,0.846596427620365,1.49028375405122
+event study,county + state^year,none,l_ret_c3,l_ret,$10–25k,2022,0.695229052919652,1.94998096671398
+event study,county + state^year,age,l_ret_c3,l_ret,$10–25k,2012,-1.62775154159581,1.17403976599608
+event study,county + state^year,age,l_ret_c3,l_ret,$10–25k,2013,-1.82339559556955,0.902899085110431
+event study,county + state^year,age,l_ret_c3,l_ret,$10–25k,2014,-1.59259237248358,0.762869530117277
+event study,county + state^year,age,l_ret_c3,l_ret,$10–25k,2015,-0.783040800491442,0.415091146290403
+event study,county + state^year,age,l_ret_c3,l_ret,$10–25k,2016,0,0
+event study,county + state^year,age,l_ret_c3,l_ret,$10–25k,2017,0.232500981648274,0.293451580274345
+event study,county + state^year,age,l_ret_c3,l_ret,$10–25k,2018,0.339655837921188,0.718227845651873
+event study,county + state^year,age,l_ret_c3,l_ret,$10–25k,2019,1.17169644615919,0.981192145307397
+event study,county + state^year,age,l_ret_c3,l_ret,$10–25k,2020,-0.677408788847866,0.964833074051564
+event study,county + state^year,age,l_ret_c3,l_ret,$10–25k,2021,-0.543289740157149,1.25683063750521
+event study,county + state^year,age,l_ret_c3,l_ret,$10–25k,2022,-1.43264639313551,1.33049641210141
+event study,county + year,none,l_pers_c4,l_pers,$25–50k,2011,-1.43136720821443,0.289335189184637
+event study,county + year,none,l_pers_c4,l_pers,$25–50k,2012,-0.942720358953094,0.228505458222473
+event study,county + year,none,l_pers_c4,l_pers,$25–50k,2013,-0.92080011735905,0.290991869713076
+event study,county + year,none,l_pers_c4,l_pers,$25–50k,2014,-0.853896126176207,0.3543870259213
+event study,county + year,none,l_pers_c4,l_pers,$25–50k,2015,-0.500706065480629,0.314195350625423
+event study,county + year,none,l_pers_c4,l_pers,$25–50k,2016,0,0
+event study,county + year,none,l_pers_c4,l_pers,$25–50k,2017,0.273506729344503,0.450484484692916
+event study,county + year,none,l_pers_c4,l_pers,$25–50k,2018,0.708017553119014,1.41180847210292
+event study,county + year,none,l_pers_c4,l_pers,$25–50k,2019,2.44353406182067,1.95831756676835
+event study,county + year,none,l_pers_c4,l_pers,$25–50k,2020,2.81431393810233,2.55816367780851
+event study,county + year,none,l_pers_c4,l_pers,$25–50k,2021,2.85396008325588,3.25422115369745
+event study,county + year,none,l_pers_c4,l_pers,$25–50k,2022,6.66033769844531,3.27931359683965
+event study,county + year,age,l_pers_c4,l_pers,$25–50k,2011,-0.602703762613104,0.416856775677633
+event study,county + year,age,l_pers_c4,l_pers,$25–50k,2012,-0.315248904911034,0.278235460968389
+event study,county + year,age,l_pers_c4,l_pers,$25–50k,2013,-0.426005596977726,0.297144636280523
+event study,county + year,age,l_pers_c4,l_pers,$25–50k,2014,-0.357146851133143,0.330954031015724
+event study,county + year,age,l_pers_c4,l_pers,$25–50k,2015,-0.147549577459941,0.296973518893724
+event study,county + year,age,l_pers_c4,l_pers,$25–50k,2016,0,0
+event study,county + year,age,l_pers_c4,l_pers,$25–50k,2017,0.213261537819248,0.448273511996098
+event study,county + year,age,l_pers_c4,l_pers,$25–50k,2018,0.694452936274854,1.43849859776888
+event study,county + year,age,l_pers_c4,l_pers,$25–50k,2019,1.9220172989383,2.00976242895158
+event study,county + year,age,l_pers_c4,l_pers,$25–50k,2020,2.22310002922763,2.59809146692893
+event study,county + year,age,l_pers_c4,l_pers,$25–50k,2021,2.02733145388004,3.23201148856226
+event study,county + year,age,l_pers_c4,l_pers,$25–50k,2022,4.73628368692132,3.56108517844919
+event study,county + state^year,none,l_pers_c4,l_pers,$25–50k,2011,-3.30483925160088,0.607896302170283
+event study,county + state^year,none,l_pers_c4,l_pers,$25–50k,2012,-2.53766261617814,0.901710659601777
+event study,county + state^year,none,l_pers_c4,l_pers,$25–50k,2013,-2.19190860797234,0.745873842032623
+event study,county + state^year,none,l_pers_c4,l_pers,$25–50k,2014,-1.93857829094511,0.68042721690536
+event study,county + state^year,none,l_pers_c4,l_pers,$25–50k,2015,-1.21549859670421,0.404355840526216
+event study,county + state^year,none,l_pers_c4,l_pers,$25–50k,2016,0,0
+event study,county + state^year,none,l_pers_c4,l_pers,$25–50k,2017,0.784312529469672,0.482237297096168
+event study,county + state^year,none,l_pers_c4,l_pers,$25–50k,2018,1.47756743995563,1.02579205036803
+event study,county + state^year,none,l_pers_c4,l_pers,$25–50k,2019,3.60288076022064,1.69507522573119
+event study,county + state^year,none,l_pers_c4,l_pers,$25–50k,2020,4.21446582846709,1.91625274260885
+event study,county + state^year,none,l_pers_c4,l_pers,$25–50k,2021,5.73656783909324,2.62749644807606
+event study,county + state^year,none,l_pers_c4,l_pers,$25–50k,2022,7.84028278645141,2.6493153639647
+event study,county + state^year,age,l_pers_c4,l_pers,$25–50k,2011,-2.64862828886196,0.54285699656509
+event study,county + state^year,age,l_pers_c4,l_pers,$25–50k,2012,-2.07393137237486,0.487862452468536
+event study,county + state^year,age,l_pers_c4,l_pers,$25–50k,2013,-1.80002449604267,0.483993370397747
+event study,county + state^year,age,l_pers_c4,l_pers,$25–50k,2014,-1.44632198354052,0.544543783186437
+event study,county + state^year,age,l_pers_c4,l_pers,$25–50k,2015,-0.847825856518569,0.407035231137111
+event study,county + state^year,age,l_pers_c4,l_pers,$25–50k,2016,0,0
+event study,county + state^year,age,l_pers_c4,l_pers,$25–50k,2017,0.721627519773869,0.399703671304294
+event study,county + state^year,age,l_pers_c4,l_pers,$25–50k,2018,1.55298924734026,0.822841120919681
+event study,county + state^year,age,l_pers_c4,l_pers,$25–50k,2019,3.31869182134211,1.34612291682028
+event study,county + state^year,age,l_pers_c4,l_pers,$25–50k,2020,3.25959162124234,1.58604615027566
+event study,county + state^year,age,l_pers_c4,l_pers,$25–50k,2021,4.83200059647622,2.22009929435841
+event study,county + state^year,age,l_pers_c4,l_pers,$25–50k,2022,5.50147856884229,2.31633952877479
+event study,county + year,none,l_ret_c4,l_ret,$25–50k,2011,-1.9900459892536,1.06884492787001
+event study,county + year,none,l_ret_c4,l_ret,$25–50k,2012,-1.18802730360725,0.743639615456469
+event study,county + year,none,l_ret_c4,l_ret,$25–50k,2013,-1.0362922364908,0.478189716029085
+event study,county + year,none,l_ret_c4,l_ret,$25–50k,2014,-0.79834273005037,0.272777153579644
+event study,county + year,none,l_ret_c4,l_ret,$25–50k,2015,-0.441592530209545,0.114587901968594
+event study,county + year,none,l_ret_c4,l_ret,$25–50k,2016,0,0
+event study,county + year,none,l_ret_c4,l_ret,$25–50k,2017,0.416943270705883,0.167603089332962
+event study,county + year,none,l_ret_c4,l_ret,$25–50k,2018,0.732327740720474,0.505294449541089
+event study,county + year,none,l_ret_c4,l_ret,$25–50k,2019,2.6914889855302,0.68691596954489
+event study,county + year,none,l_ret_c4,l_ret,$25–50k,2020,3.23730976956773,1.07926944685031
+event study,county + year,none,l_ret_c4,l_ret,$25–50k,2021,3.12011174965017,1.53335813340931
+event study,county + year,none,l_ret_c4,l_ret,$25–50k,2022,7.27107891443393,1.68805490517396
+event study,county + year,age,l_ret_c4,l_ret,$25–50k,2011,-0.552840262422347,1.05371252004125
+event study,county + year,age,l_ret_c4,l_ret,$25–50k,2012,-0.135825793563783,0.776538429460604
+event study,county + year,age,l_ret_c4,l_ret,$25–50k,2013,-0.233094884795379,0.495962098489101
+event study,county + year,age,l_ret_c4,l_ret,$25–50k,2014,-0.133117348604948,0.317586080546662
+event study,county + year,age,l_ret_c4,l_ret,$25–50k,2015,-0.0156825425144419,0.131625150688512
+event study,county + year,age,l_ret_c4,l_ret,$25–50k,2016,0,0
+event study,county + year,age,l_ret_c4,l_ret,$25–50k,2017,0.185338320540124,0.150397205926567
+event study,county + year,age,l_ret_c4,l_ret,$25–50k,2018,0.225245282577887,0.43913840075472
+event study,county + year,age,l_ret_c4,l_ret,$25–50k,2019,1.33458385049056,0.665103894451535
+event study,county + year,age,l_ret_c4,l_ret,$25–50k,2020,1.37120923406947,0.921750163565706
+event study,county + year,age,l_ret_c4,l_ret,$25–50k,2021,0.7983588360864,1.31619097651694
+event study,county + year,age,l_ret_c4,l_ret,$25–50k,2022,3.58700002431666,1.87388987303931
+event study,county + state^year,none,l_ret_c4,l_ret,$25–50k,2011,-4.01254977593408,0.715053584480586
+event study,county + state^year,none,l_ret_c4,l_ret,$25–50k,2012,-2.9183276575488,0.856949719238867
+event study,county + state^year,none,l_ret_c4,l_ret,$25–50k,2013,-2.61481628311919,0.726452838751561
+event study,county + state^year,none,l_ret_c4,l_ret,$25–50k,2014,-2.24726614854163,0.675754526693096
+event study,county + state^year,none,l_ret_c4,l_ret,$25–50k,2015,-1.35247166991313,0.408872925911299
+event study,county + state^year,none,l_ret_c4,l_ret,$25–50k,2016,0,0
+event study,county + state^year,none,l_ret_c4,l_ret,$25–50k,2017,0.984332219069659,0.430372019813806
+event study,county + state^year,none,l_ret_c4,l_ret,$25–50k,2018,1.93843320342241,0.845215483152196
+event study,county + state^year,none,l_ret_c4,l_ret,$25–50k,2019,4.54931617671025,1.53340058099135
+event study,county + state^year,none,l_ret_c4,l_ret,$25–50k,2020,6.4801953507991,2.27816371346534
+event study,county + state^year,none,l_ret_c4,l_ret,$25–50k,2021,8.01751754059911,3.00511908523164
+event study,county + state^year,none,l_ret_c4,l_ret,$25–50k,2022,10.298849325425,3.13846472479615
+event study,county + state^year,age,l_ret_c4,l_ret,$25–50k,2011,-3.16690846058138,0.60909456050714
+event study,county + state^year,age,l_ret_c4,l_ret,$25–50k,2012,-2.30968885323199,0.446648657433781
+event study,county + state^year,age,l_ret_c4,l_ret,$25–50k,2013,-2.14657339302695,0.429245023191943
+event study,county + state^year,age,l_ret_c4,l_ret,$25–50k,2014,-1.80276002592584,0.473827184037769
+event study,county + state^year,age,l_ret_c4,l_ret,$25–50k,2015,-0.993354615954908,0.342423893849481
+event study,county + state^year,age,l_ret_c4,l_ret,$25–50k,2016,0,0
+event study,county + state^year,age,l_ret_c4,l_ret,$25–50k,2017,0.792320012688618,0.312693821765397
+event study,county + state^year,age,l_ret_c4,l_ret,$25–50k,2018,1.59646684869266,0.529646997098097
+event study,county + state^year,age,l_ret_c4,l_ret,$25–50k,2019,3.57766245576133,0.936405149830672
+event study,county + state^year,age,l_ret_c4,l_ret,$25–50k,2020,4.34384020390207,1.43149016406558
+event study,county + state^year,age,l_ret_c4,l_ret,$25–50k,2021,5.65002663665156,2.05026060747079
+event study,county + state^year,age,l_ret_c4,l_ret,$25–50k,2022,6.39020862397189,2.33142940163798
+event study,county + year,none,l_pers_c5,l_pers,$50–75k,2011,0.603954108563361,0.948081574413003
+event study,county + year,none,l_pers_c5,l_pers,$50–75k,2012,0.836299789280705,0.821173329851462
+event study,county + year,none,l_pers_c5,l_pers,$50–75k,2013,0.617713967474117,0.582072082955077
+event study,county + year,none,l_pers_c5,l_pers,$50–75k,2014,0.445479459314759,0.38964796128304
+event study,county + year,none,l_pers_c5,l_pers,$50–75k,2015,0.00261603076986194,0.166307660206206
+event study,county + year,none,l_pers_c5,l_pers,$50–75k,2016,0,0
+event study,county + year,none,l_pers_c5,l_pers,$50–75k,2017,0.0304688931076675,0.132757162686956
+event study,county + year,none,l_pers_c5,l_pers,$50–75k,2018,0.351573746323707,0.475563381819043
+event study,county + year,none,l_pers_c5,l_pers,$50–75k,2019,1.24632280202671,0.747580383396888
+event study,county + year,none,l_pers_c5,l_pers,$50–75k,2020,2.26443417890403,1.19141235021435
+event study,county + year,none,l_pers_c5,l_pers,$50–75k,2021,2.39542985800617,1.41748261343232
+event study,county + year,none,l_pers_c5,l_pers,$50–75k,2022,3.3618228364178,1.38738072236621
+event study,county + year,age,l_pers_c5,l_pers,$50–75k,2011,0.70411159759879,0.841876524643777
+event study,county + year,age,l_pers_c5,l_pers,$50–75k,2012,0.929103574794653,0.776437530659096
+event study,county + year,age,l_pers_c5,l_pers,$50–75k,2013,0.714540422655708,0.513964140081193
+event study,county + year,age,l_pers_c5,l_pers,$50–75k,2014,0.657106410658191,0.42066566608109
+event study,county + year,age,l_pers_c5,l_pers,$50–75k,2015,0.32175433943266,0.186948470211025
+event study,county + year,age,l_pers_c5,l_pers,$50–75k,2016,0,0
+event study,county + year,age,l_pers_c5,l_pers,$50–75k,2017,-0.00083929722548637,0.183756979549779
+event study,county + year,age,l_pers_c5,l_pers,$50–75k,2018,0.328964406390422,0.449380446730759
+event study,county + year,age,l_pers_c5,l_pers,$50–75k,2019,0.875170011579357,0.668842178742293
+event study,county + year,age,l_pers_c5,l_pers,$50–75k,2020,1.43078621376091,0.991356541803834
+event study,county + year,age,l_pers_c5,l_pers,$50–75k,2021,1.6680258388222,1.20929710572492
+event study,county + year,age,l_pers_c5,l_pers,$50–75k,2022,2.47794809882008,1.3825912602001
+event study,county + state^year,none,l_pers_c5,l_pers,$50–75k,2011,0.603462818945297,1.51545028090615
+event study,county + state^year,none,l_pers_c5,l_pers,$50–75k,2012,0.648058247117927,1.11837442306177
+event study,county + state^year,none,l_pers_c5,l_pers,$50–75k,2013,0.340867476780959,0.918572931801088
+event study,county + state^year,none,l_pers_c5,l_pers,$50–75k,2014,-0.145082232872423,0.737011805660264
+event study,county + state^year,none,l_pers_c5,l_pers,$50–75k,2015,-0.417736293957415,0.390195926067174
+event study,county + state^year,none,l_pers_c5,l_pers,$50–75k,2016,0,0
+event study,county + state^year,none,l_pers_c5,l_pers,$50–75k,2017,0.227400144987675,0.311646623158899
+event study,county + state^year,none,l_pers_c5,l_pers,$50–75k,2018,0.797973661846728,0.893525106104591
+event study,county + state^year,none,l_pers_c5,l_pers,$50–75k,2019,2.12665602154658,1.42778146427606
+event study,county + state^year,none,l_pers_c5,l_pers,$50–75k,2020,4.174561635763,2.08722904743843
+event study,county + state^year,none,l_pers_c5,l_pers,$50–75k,2021,5.28863627316231,2.26940707223895
+event study,county + state^year,none,l_pers_c5,l_pers,$50–75k,2022,5.57931336057424,2.08997445763116
+event study,county + state^year,age,l_pers_c5,l_pers,$50–75k,2011,-0.0186962860769333,0.598678086759742
+event study,county + state^year,age,l_pers_c5,l_pers,$50–75k,2012,0.213265893952962,0.521612902887042
+event study,county + state^year,age,l_pers_c5,l_pers,$50–75k,2013,0.0505547824487788,0.416245290803067
+event study,county + state^year,age,l_pers_c5,l_pers,$50–75k,2014,-0.175020741048823,0.280263907409775
+event study,county + state^year,age,l_pers_c5,l_pers,$50–75k,2015,-0.133523258434801,0.223339233585535
+event study,county + state^year,age,l_pers_c5,l_pers,$50–75k,2016,0,0
+event study,county + state^year,age,l_pers_c5,l_pers,$50–75k,2017,0.300706320646922,0.178133591155499
+event study,county + state^year,age,l_pers_c5,l_pers,$50–75k,2018,0.948927029298154,0.382792387789636
+event study,county + state^year,age,l_pers_c5,l_pers,$50–75k,2019,2.0889101293449,0.575008636355646
+event study,county + state^year,age,l_pers_c5,l_pers,$50–75k,2020,3.00134429406321,0.962919186778984
+event study,county + state^year,age,l_pers_c5,l_pers,$50–75k,2021,4.58259065037809,0.918198906986758
+event study,county + state^year,age,l_pers_c5,l_pers,$50–75k,2022,4.64810920334974,0.794652199067548
+event study,county + year,none,l_ret_c5,l_ret,$50–75k,2011,0.404487188333,0.585340147726273
+event study,county + year,none,l_ret_c5,l_ret,$50–75k,2012,0.77967682409138,0.570145520282307
+event study,county + year,none,l_ret_c5,l_ret,$50–75k,2013,0.731564878783568,0.45950962496789
+event study,county + year,none,l_ret_c5,l_ret,$50–75k,2014,0.611622653260511,0.39066060397175
+event study,county + year,none,l_ret_c5,l_ret,$50–75k,2015,0.178328163709136,0.20146083751047
+event study,county + year,none,l_ret_c5,l_ret,$50–75k,2016,0,0
+event study,county + year,none,l_ret_c5,l_ret,$50–75k,2017,0.270980093060516,0.152742181963806
+event study,county + year,none,l_ret_c5,l_ret,$50–75k,2018,0.5959032371546,0.249849509913885
+event study,county + year,none,l_ret_c5,l_ret,$50–75k,2019,1.62254575736135,0.363735154410626
+event study,county + year,none,l_ret_c5,l_ret,$50–75k,2020,3.05289585794811,0.534409872951497
+event study,county + year,none,l_ret_c5,l_ret,$50–75k,2021,3.78887150235234,0.618588093141448
+event study,county + year,none,l_ret_c5,l_ret,$50–75k,2022,5.33863395001674,0.814607958659137
+event study,county + year,age,l_ret_c5,l_ret,$50–75k,2011,0.192437283185838,0.504147466078012
+event study,county + year,age,l_ret_c5,l_ret,$50–75k,2012,0.558420382947787,0.512116371946501
+event study,county + year,age,l_ret_c5,l_ret,$50–75k,2013,0.493215199585288,0.410196058543026
+event study,county + year,age,l_ret_c5,l_ret,$50–75k,2014,0.559510621178973,0.406494893309069
+event study,county + year,age,l_ret_c5,l_ret,$50–75k,2015,0.337391234216696,0.212754383375223
+event study,county + year,age,l_ret_c5,l_ret,$50–75k,2016,0,0
+event study,county + year,age,l_ret_c5,l_ret,$50–75k,2017,0.231741774897204,0.169864308630194
+event study,county + year,age,l_ret_c5,l_ret,$50–75k,2018,0.521020981510588,0.25730089989758
+event study,county + year,age,l_ret_c5,l_ret,$50–75k,2019,1.14966390282135,0.402374391782103
+event study,county + year,age,l_ret_c5,l_ret,$50–75k,2020,1.74281164159807,0.563317823851984
+event study,county + year,age,l_ret_c5,l_ret,$50–75k,2021,2.23644915652132,0.78029184994635
+event study,county + year,age,l_ret_c5,l_ret,$50–75k,2022,3.48908364001254,0.986350120130266
+event study,county + state^year,none,l_ret_c5,l_ret,$50–75k,2011,0.633027254579015,1.09418175834426
+event study,county + state^year,none,l_ret_c5,l_ret,$50–75k,2012,0.658993207722447,0.859726058464002
+event study,county + state^year,none,l_ret_c5,l_ret,$50–75k,2013,0.439803518244409,0.7067151336358
+event study,county + state^year,none,l_ret_c5,l_ret,$50–75k,2014,0.0475861387987449,0.578505331225217
+event study,county + state^year,none,l_ret_c5,l_ret,$50–75k,2015,-0.252060484608783,0.323497868451793
+event study,county + state^year,none,l_ret_c5,l_ret,$50–75k,2016,0,0
+event study,county + state^year,none,l_ret_c5,l_ret,$50–75k,2017,0.495452456921811,0.286026761770883
+event study,county + state^year,none,l_ret_c5,l_ret,$50–75k,2018,1.04565913334052,0.674515804241891
+event study,county + state^year,none,l_ret_c5,l_ret,$50–75k,2019,2.64255083062219,1.17933664961384
+event study,county + state^year,none,l_ret_c5,l_ret,$50–75k,2020,5.75797798969453,1.83879982439894
+event study,county + state^year,none,l_ret_c5,l_ret,$50–75k,2021,7.40425727622368,1.9563696721938
+event study,county + state^year,none,l_ret_c5,l_ret,$50–75k,2022,8.18731249457505,1.81732943479837
+event study,county + state^year,age,l_ret_c5,l_ret,$50–75k,2011,-0.480301905919107,0.698166483490896
+event study,county + state^year,age,l_ret_c5,l_ret,$50–75k,2012,-0.274701841748843,0.646669012708703
+event study,county + state^year,age,l_ret_c5,l_ret,$50–75k,2013,-0.385751185857524,0.522933840971081
+event study,county + state^year,age,l_ret_c5,l_ret,$50–75k,2014,-0.37708008912614,0.348380124948032
+event study,county + state^year,age,l_ret_c5,l_ret,$50–75k,2015,-0.214508442893649,0.240936333465097
+event study,county + state^year,age,l_ret_c5,l_ret,$50–75k,2016,0,0
+event study,county + state^year,age,l_ret_c5,l_ret,$50–75k,2017,0.591767095260265,0.16593425268151
+event study,county + state^year,age,l_ret_c5,l_ret,$50–75k,2018,1.25172738757324,0.339352689113199
+event study,county + state^year,age,l_ret_c5,l_ret,$50–75k,2019,2.62660733094511,0.452002051089766
+event study,county + state^year,age,l_ret_c5,l_ret,$50–75k,2020,4.31486040994749,0.695517162592807
+event study,county + state^year,age,l_ret_c5,l_ret,$50–75k,2021,6.10327272003522,0.703509260920125
+event study,county + state^year,age,l_ret_c5,l_ret,$50–75k,2022,6.64927485269451,0.668634007043792
+event study,county + year,none,l_pers_c6,l_pers,$75–100k,2011,-2.38368131432672,1.31026534915973
+event study,county + year,none,l_pers_c6,l_pers,$75–100k,2012,-1.59510558123082,1.03037693180879
+event study,county + year,none,l_pers_c6,l_pers,$75–100k,2013,-1.01132245607345,0.81730254138265
+event study,county + year,none,l_pers_c6,l_pers,$75–100k,2014,-0.326335735762048,0.6369664452215
+event study,county + year,none,l_pers_c6,l_pers,$75–100k,2015,-0.254325028843715,0.2514061181041
+event study,county + year,none,l_pers_c6,l_pers,$75–100k,2016,0,0
+event study,county + year,none,l_pers_c6,l_pers,$75–100k,2017,0.859702369957257,0.277584570581529
+event study,county + year,none,l_pers_c6,l_pers,$75–100k,2018,1.59461172704923,0.582849292195544
+event study,county + year,none,l_pers_c6,l_pers,$75–100k,2019,2.90171924430871,0.713449044417784
+event study,county + year,none,l_pers_c6,l_pers,$75–100k,2020,4.02246345427142,0.822967518135711
+event study,county + year,none,l_pers_c6,l_pers,$75–100k,2021,4.31476331684247,1.19915912118985
+event study,county + year,none,l_pers_c6,l_pers,$75–100k,2022,4.73161240442451,1.60343766852838
+event study,county + year,age,l_pers_c6,l_pers,$75–100k,2011,-1.82055060032127,0.887673150334007
+event study,county + year,age,l_pers_c6,l_pers,$75–100k,2012,-1.19896732315186,0.696240278018758
+event study,county + year,age,l_pers_c6,l_pers,$75–100k,2013,-0.757417854041215,0.555141859332943
+event study,county + year,age,l_pers_c6,l_pers,$75–100k,2014,-0.0982258824538032,0.530089055908101
+event study,county + year,age,l_pers_c6,l_pers,$75–100k,2015,0.0874035346165584,0.237100407874779
+event study,county + year,age,l_pers_c6,l_pers,$75–100k,2016,0,0
+event study,county + year,age,l_pers_c6,l_pers,$75–100k,2017,0.54280547170657,0.223610347140027
+event study,county + year,age,l_pers_c6,l_pers,$75–100k,2018,1.09356316174778,0.407087072225604
+event study,county + year,age,l_pers_c6,l_pers,$75–100k,2019,1.9360609205595,0.621827239165539
+event study,county + year,age,l_pers_c6,l_pers,$75–100k,2020,2.3965706524498,0.707876622298865
+event study,county + year,age,l_pers_c6,l_pers,$75–100k,2021,2.75591785722275,0.973554073130768
+event study,county + year,age,l_pers_c6,l_pers,$75–100k,2022,3.37096332780392,1.33602187738355
+event study,county + state^year,none,l_pers_c6,l_pers,$75–100k,2011,-1.85769862340591,1.86871699685902
+event study,county + state^year,none,l_pers_c6,l_pers,$75–100k,2012,-1.51871531610872,1.59197039358543
+event study,county + state^year,none,l_pers_c6,l_pers,$75–100k,2013,-1.07833942099227,1.1491192816876
+event study,county + state^year,none,l_pers_c6,l_pers,$75–100k,2014,-0.511290558357915,0.764846913378042
+event study,county + state^year,none,l_pers_c6,l_pers,$75–100k,2015,-0.49384944105984,0.400714713982546
+event study,county + state^year,none,l_pers_c6,l_pers,$75–100k,2016,0,0
+event study,county + state^year,none,l_pers_c6,l_pers,$75–100k,2017,1.24818811926603,0.619052004569518
+event study,county + state^year,none,l_pers_c6,l_pers,$75–100k,2018,2.29994814022637,1.20095642749204
+event study,county + state^year,none,l_pers_c6,l_pers,$75–100k,2019,4.32511149384472,1.56408360059676
+event study,county + state^year,none,l_pers_c6,l_pers,$75–100k,2020,6.62402914023068,2.38269291570457
+event study,county + state^year,none,l_pers_c6,l_pers,$75–100k,2021,8.3579705057209,3.1801369860784
+event study,county + state^year,none,l_pers_c6,l_pers,$75–100k,2022,8.13279299974246,3.44219954749235
+event study,county + state^year,age,l_pers_c6,l_pers,$75–100k,2011,-3.24389893684396,0.735854890087048
+event study,county + state^year,age,l_pers_c6,l_pers,$75–100k,2012,-2.576692659628,0.666505968584851
+event study,county + state^year,age,l_pers_c6,l_pers,$75–100k,2013,-1.87416268671139,0.514916895180487
+event study,county + state^year,age,l_pers_c6,l_pers,$75–100k,2014,-0.940314513724932,0.473787304248543
+event study,county + state^year,age,l_pers_c6,l_pers,$75–100k,2015,-0.300380188705732,0.302101492918536
+event study,county + state^year,age,l_pers_c6,l_pers,$75–100k,2016,0,0
+event study,county + state^year,age,l_pers_c6,l_pers,$75–100k,2017,1.11787632696024,0.296334178364338
+event study,county + state^year,age,l_pers_c6,l_pers,$75–100k,2018,2.17302729272918,0.558343550598081
+event study,county + state^year,age,l_pers_c6,l_pers,$75–100k,2019,3.99361027492456,0.686456903203833
+event study,county + state^year,age,l_pers_c6,l_pers,$75–100k,2020,5.0019324284153,1.14933077542416
+event study,county + state^year,age,l_pers_c6,l_pers,$75–100k,2021,7.14483077901214,1.41534860588293
+event study,county + state^year,age,l_pers_c6,l_pers,$75–100k,2022,7.2762911409149,1.57129487238669
+event study,county + year,none,l_ret_c6,l_ret,$75–100k,2011,-1.04111432006826,0.834104684327723
+event study,county + year,none,l_ret_c6,l_ret,$75–100k,2012,-0.332930820021187,0.710540232854938
+event study,county + year,none,l_ret_c6,l_ret,$75–100k,2013,0.126236041476598,0.621812199251605
+event study,county + year,none,l_ret_c6,l_ret,$75–100k,2014,0.48418270162735,0.575117163309769
+event study,county + year,none,l_ret_c6,l_ret,$75–100k,2015,0.103829663687255,0.261784894710948
+event study,county + year,none,l_ret_c6,l_ret,$75–100k,2016,0,0
+event study,county + year,none,l_ret_c6,l_ret,$75–100k,2017,0.615473174163169,0.220208365391829
+event study,county + year,none,l_ret_c6,l_ret,$75–100k,2018,1.00379300393939,0.424965856958849
+event study,county + year,none,l_ret_c6,l_ret,$75–100k,2019,2.06848823595567,0.448119454820049
+event study,county + year,none,l_ret_c6,l_ret,$75–100k,2020,3.0843757007886,0.434608905686043
+event study,county + year,none,l_ret_c6,l_ret,$75–100k,2021,3.70522023058825,0.648570794215082
+event study,county + year,none,l_ret_c6,l_ret,$75–100k,2022,4.24345606031023,0.941017802784436
+event study,county + year,age,l_ret_c6,l_ret,$75–100k,2011,-1.20865146165171,0.588118971628498
+event study,county + year,age,l_ret_c6,l_ret,$75–100k,2012,-0.572627064637299,0.505693973734157
+event study,county + year,age,l_ret_c6,l_ret,$75–100k,2013,-0.154308204864743,0.468916436854821
+event study,county + year,age,l_ret_c6,l_ret,$75–100k,2014,0.332724581996316,0.492346100975207
+event study,county + year,age,l_ret_c6,l_ret,$75–100k,2015,0.281386076650925,0.263345123718237
+event study,county + year,age,l_ret_c6,l_ret,$75–100k,2016,0,0
+event study,county + year,age,l_ret_c6,l_ret,$75–100k,2017,0.49189309243622,0.170370435672416
+event study,county + year,age,l_ret_c6,l_ret,$75–100k,2018,0.907996462280509,0.279665854815609
+event study,county + year,age,l_ret_c6,l_ret,$75–100k,2019,1.61124573741848,0.51995488982614
+event study,county + year,age,l_ret_c6,l_ret,$75–100k,2020,2.02623325217232,0.659022826894008
+event study,county + year,age,l_ret_c6,l_ret,$75–100k,2021,2.65110345021373,0.805572814247985
+event study,county + year,age,l_ret_c6,l_ret,$75–100k,2022,3.54725776169963,1.04626479506005
+event study,county + state^year,none,l_ret_c6,l_ret,$75–100k,2011,-0.437972726647958,1.03397993359876
+event study,county + state^year,none,l_ret_c6,l_ret,$75–100k,2012,-0.301841169144161,0.953141910914979
+event study,county + state^year,none,l_ret_c6,l_ret,$75–100k,2013,-0.106340664575563,0.710253160219165
+event study,county + state^year,none,l_ret_c6,l_ret,$75–100k,2014,0.170766735004611,0.555000049781321
+event study,county + state^year,none,l_ret_c6,l_ret,$75–100k,2015,-0.230060826355438,0.352547189473564
+event study,county + state^year,none,l_ret_c6,l_ret,$75–100k,2016,0,0
+event study,county + state^year,none,l_ret_c6,l_ret,$75–100k,2017,0.952997535180197,0.430793010451104
+event study,county + state^year,none,l_ret_c6,l_ret,$75–100k,2018,1.53739448207261,0.833256167277888
+event study,county + state^year,none,l_ret_c6,l_ret,$75–100k,2019,3.32815527058575,0.98855777749494
+event study,county + state^year,none,l_ret_c6,l_ret,$75–100k,2020,5.96489943956666,1.79580430536032
+event study,county + state^year,none,l_ret_c6,l_ret,$75–100k,2021,7.52060403980461,2.38543090003851
+event study,county + state^year,none,l_ret_c6,l_ret,$75–100k,2022,7.2080160117556,2.38806226686606
+event study,county + state^year,age,l_ret_c6,l_ret,$75–100k,2011,-2.49723538399248,0.623037250889166
+event study,county + state^year,age,l_ret_c6,l_ret,$75–100k,2012,-1.97677264991495,0.513587789940924
+event study,county + state^year,age,l_ret_c6,l_ret,$75–100k,2013,-1.49087415457193,0.430732137216768
+event study,county + state^year,age,l_ret_c6,l_ret,$75–100k,2014,-0.727819900935437,0.446891602397644
+event study,county + state^year,age,l_ret_c6,l_ret,$75–100k,2015,-0.243974454961091,0.30474305645619
+event study,county + state^year,age,l_ret_c6,l_ret,$75–100k,2016,0,0
+event study,county + state^year,age,l_ret_c6,l_ret,$75–100k,2017,1.0077412819205,0.209640996485786
+event study,county + state^year,age,l_ret_c6,l_ret,$75–100k,2018,1.8475381979993,0.373084224611501
+event study,county + state^year,age,l_ret_c6,l_ret,$75–100k,2019,3.49431780894943,0.459992942770415
+event study,county + state^year,age,l_ret_c6,l_ret,$75–100k,2020,5.03169308078088,0.760941930322742
+event study,county + state^year,age,l_ret_c6,l_ret,$75–100k,2021,6.95719550888174,0.909539067958349
+event study,county + state^year,age,l_ret_c6,l_ret,$75–100k,2022,7.2784248627134,0.868647087144786
+event study,county + year,none,l_pers_c7,l_pers,$100–200k,2011,-6.68637618511647,1.27896256960555
+event study,county + year,none,l_pers_c7,l_pers,$100–200k,2012,-5.0574279454384,1.0096346936004
+event study,county + year,none,l_pers_c7,l_pers,$100–200k,2013,-3.88285878978852,0.819419737035708
+event study,county + year,none,l_pers_c7,l_pers,$100–200k,2014,-1.83286770342652,0.5722461362168
+event study,county + year,none,l_pers_c7,l_pers,$100–200k,2015,-0.778668767647103,0.358488398875146
+event study,county + year,none,l_pers_c7,l_pers,$100–200k,2016,0,0
+event study,county + year,none,l_pers_c7,l_pers,$100–200k,2017,2.27484371273593,0.410033397349887
+event study,county + year,none,l_pers_c7,l_pers,$100–200k,2018,5.09757180438584,0.853551210413544
+event study,county + year,none,l_pers_c7,l_pers,$100–200k,2019,8.00160922616871,1.03062665073689
+event study,county + year,none,l_pers_c7,l_pers,$100–200k,2020,12.1929030192948,1.37006223192955
+event study,county + year,none,l_pers_c7,l_pers,$100–200k,2021,14.8941518946726,1.94609507012881
+event study,county + year,none,l_pers_c7,l_pers,$100–200k,2022,17.9139856162797,2.61894648974421
+event study,county + year,age,l_pers_c7,l_pers,$100–200k,2011,-4.60883718541831,0.839239236726713
+event study,county + year,age,l_pers_c7,l_pers,$100–200k,2012,-3.58882574214465,0.659035162658486
+event study,county + year,age,l_pers_c7,l_pers,$100–200k,2013,-2.77254491357574,0.524851776205141
+event study,county + year,age,l_pers_c7,l_pers,$100–200k,2014,-0.961542615432918,0.455297715543006
+event study,county + year,age,l_pers_c7,l_pers,$100–200k,2015,-0.120712961523197,0.30754481976425
+event study,county + year,age,l_pers_c7,l_pers,$100–200k,2016,0,0
+event study,county + year,age,l_pers_c7,l_pers,$100–200k,2017,1.6792680974904,0.274769220706155
+event study,county + year,age,l_pers_c7,l_pers,$100–200k,2018,3.67106994061582,0.611797971036527
+event study,county + year,age,l_pers_c7,l_pers,$100–200k,2019,5.65224617160946,0.76703097742046
+event study,county + year,age,l_pers_c7,l_pers,$100–200k,2020,8.49589980476381,1.32142797437868
+event study,county + year,age,l_pers_c7,l_pers,$100–200k,2021,10.0242280872814,1.71912187988534
+event study,county + year,age,l_pers_c7,l_pers,$100–200k,2022,12.7548404743185,2.2950877523041
+event study,county + state^year,none,l_pers_c7,l_pers,$100–200k,2011,-6.68028944377367,1.90501920276093
+event study,county + state^year,none,l_pers_c7,l_pers,$100–200k,2012,-5.15455352312007,1.60479928879905
+event study,county + state^year,none,l_pers_c7,l_pers,$100–200k,2013,-4.21057373485021,1.34459375074528
+event study,county + state^year,none,l_pers_c7,l_pers,$100–200k,2014,-1.79116181039077,0.682585495521459
+event study,county + state^year,none,l_pers_c7,l_pers,$100–200k,2015,-0.649547984462643,0.279988022824784
+event study,county + state^year,none,l_pers_c7,l_pers,$100–200k,2016,0,0
+event study,county + state^year,none,l_pers_c7,l_pers,$100–200k,2017,2.67908406689515,0.789112965622425
+event study,county + state^year,none,l_pers_c7,l_pers,$100–200k,2018,5.76230018645717,1.69005494488413
+event study,county + state^year,none,l_pers_c7,l_pers,$100–200k,2019,9.12406029720535,2.11023519255148
+event study,county + state^year,none,l_pers_c7,l_pers,$100–200k,2020,14.2252338077875,3.18951065157818
+event study,county + state^year,none,l_pers_c7,l_pers,$100–200k,2021,18.8171293382577,4.65627106964775
+event study,county + state^year,none,l_pers_c7,l_pers,$100–200k,2022,21.5965115777023,5.83538583740193
+event study,county + state^year,age,l_pers_c7,l_pers,$100–200k,2011,-7.81167790298334,0.95111723529484
+event study,county + state^year,age,l_pers_c7,l_pers,$100–200k,2012,-6.11743617038879,0.82978853499445
+event study,county + state^year,age,l_pers_c7,l_pers,$100–200k,2013,-4.97055097317013,0.708156341567247
+event study,county + state^year,age,l_pers_c7,l_pers,$100–200k,2014,-2.10598938945996,0.551613520025379
+event study,county + state^year,age,l_pers_c7,l_pers,$100–200k,2015,-0.393731367725278,0.39250617898213
+event study,county + state^year,age,l_pers_c7,l_pers,$100–200k,2016,0,0
+event study,county + state^year,age,l_pers_c7,l_pers,$100–200k,2017,2.47525953341855,0.46997227319013
+event study,county + state^year,age,l_pers_c7,l_pers,$100–200k,2018,5.10950246927538,0.985239201540512
+event study,county + state^year,age,l_pers_c7,l_pers,$100–200k,2019,7.87386569052869,1.24837313159438
+event study,county + state^year,age,l_pers_c7,l_pers,$100–200k,2020,11.5383759795776,2.05831896201099
+event study,county + state^year,age,l_pers_c7,l_pers,$100–200k,2021,15.2738850448904,2.8711590145044
+event study,county + state^year,age,l_pers_c7,l_pers,$100–200k,2022,18.3470031176688,3.59513537217316
+event study,county + year,none,l_ret_c7,l_ret,$100–200k,2011,-4.48520141238522,1.16528220531188
+event study,county + year,none,l_ret_c7,l_ret,$100–200k,2012,-3.02756005002216,0.94524702994895
+event study,county + year,none,l_ret_c7,l_ret,$100–200k,2013,-2.14467184399471,0.785750486061099
+event study,county + year,none,l_ret_c7,l_ret,$100–200k,2014,-0.706390348077728,0.623236188784609
+event study,county + year,none,l_ret_c7,l_ret,$100–200k,2015,-0.362041392260422,0.41588260785797
+event study,county + year,none,l_ret_c7,l_ret,$100–200k,2016,0,0
+event study,county + year,none,l_ret_c7,l_ret,$100–200k,2017,1.74996505104653,0.376294745422937
+event study,county + year,none,l_ret_c7,l_ret,$100–200k,2018,3.92613729747951,0.732606181890309
+event study,county + year,none,l_ret_c7,l_ret,$100–200k,2019,6.19404716247538,0.810896094187278
+event study,county + year,none,l_ret_c7,l_ret,$100–200k,2020,9.71129248146539,0.971519711140131
+event study,county + year,none,l_ret_c7,l_ret,$100–200k,2021,12.0563930571727,1.46176187481619
+event study,county + year,none,l_ret_c7,l_ret,$100–200k,2022,13.9385144292102,2.0250211004065
+event study,county + year,age,l_ret_c7,l_ret,$100–200k,2011,-3.21228409129929,0.778558423229234
+event study,county + year,age,l_ret_c7,l_ret,$100–200k,2012,-2.27026799455186,0.654030811495523
+event study,county + year,age,l_ret_c7,l_ret,$100–200k,2013,-1.66065671868584,0.503813647466023
+event study,county + year,age,l_ret_c7,l_ret,$100–200k,2014,-0.279821653209623,0.486060797516975
+event study,county + year,age,l_ret_c7,l_ret,$100–200k,2015,0.111368235525856,0.351321048841286
+event study,county + year,age,l_ret_c7,l_ret,$100–200k,2016,0,0
+event study,county + year,age,l_ret_c7,l_ret,$100–200k,2017,1.40070730643253,0.220610278535285
+event study,county + year,age,l_ret_c7,l_ret,$100–200k,2018,3.0615954822128,0.45494211434441
+event study,county + year,age,l_ret_c7,l_ret,$100–200k,2019,4.67457190735837,0.502155339109484
+event study,county + year,age,l_ret_c7,l_ret,$100–200k,2020,7.15254063420195,0.942227460529832
+event study,county + year,age,l_ret_c7,l_ret,$100–200k,2021,8.5384759088334,1.28449425990112
+event study,county + year,age,l_ret_c7,l_ret,$100–200k,2022,10.6867646594236,1.77302042248224
+event study,county + state^year,none,l_ret_c7,l_ret,$100–200k,2011,-4.47096690897616,1.07957567608218
+event study,county + state^year,none,l_ret_c7,l_ret,$100–200k,2012,-3.13889538183335,0.827598545874156
+event study,county + state^year,none,l_ret_c7,l_ret,$100–200k,2013,-2.49110578966867,0.773852385105981
+event study,county + state^year,none,l_ret_c7,l_ret,$100–200k,2014,-0.80190930029567,0.344626912234844
+event study,county + state^year,none,l_ret_c7,l_ret,$100–200k,2015,-0.267110165502434,0.187489928631007
+event study,county + state^year,none,l_ret_c7,l_ret,$100–200k,2016,0,0
+event study,county + state^year,none,l_ret_c7,l_ret,$100–200k,2017,2.13050195768592,0.572892708163558
+event study,county + state^year,none,l_ret_c7,l_ret,$100–200k,2018,4.46074687525522,1.25884903662496
+event study,county + state^year,none,l_ret_c7,l_ret,$100–200k,2019,7.2089020251063,1.44316059581276
+event study,county + state^year,none,l_ret_c7,l_ret,$100–200k,2020,11.9954700972901,2.22689238257714
+event study,county + state^year,none,l_ret_c7,l_ret,$100–200k,2021,15.9728218749866,3.48679697898665
+event study,county + state^year,none,l_ret_c7,l_ret,$100–200k,2022,17.3179617115944,4.39022130453203
+event study,county + state^year,age,l_ret_c7,l_ret,$100–200k,2011,-6.28438641882837,0.803123797547875
+event study,county + state^year,age,l_ret_c7,l_ret,$100–200k,2012,-4.73208447760142,0.632597693445898
+event study,county + state^year,age,l_ret_c7,l_ret,$100–200k,2013,-3.87236066631106,0.472266328657357
+event study,county + state^year,age,l_ret_c7,l_ret,$100–200k,2014,-1.60169771753445,0.470896707625441
+event study,county + state^year,age,l_ret_c7,l_ret,$100–200k,2015,-0.238049202863864,0.340793634829813
+event study,county + state^year,age,l_ret_c7,l_ret,$100–200k,2016,0,0
+event study,county + state^year,age,l_ret_c7,l_ret,$100–200k,2017,2.17927449206867,0.323327060643005
+event study,county + state^year,age,l_ret_c7,l_ret,$100–200k,2018,4.41637089328929,0.697308453422141
+event study,county + state^year,age,l_ret_c7,l_ret,$100–200k,2019,6.81197497137158,0.853005740092841
+event study,county + state^year,age,l_ret_c7,l_ret,$100–200k,2020,10.5918736300685,1.42471182406986
+event study,county + state^year,age,l_ret_c7,l_ret,$100–200k,2021,13.9533852882271,2.09399619673767
+event study,county + state^year,age,l_ret_c7,l_ret,$100–200k,2022,16.2017447620184,2.63450302202857
