@@ -1,0 +1,30 @@
+OLS estimation, Dep. Var.: lodds
+Observations: 21,981
+Weights: w_o
+Fixed-effects: dyad: 2,450,  y: 9
+Standard-errors: Clustered (o & d & dyad) 
+            Estimate Std. Error  t value  Pr(>|t|)    
+y::2014:dx  2.296606    2.72409 0.843073 0.4032845    
+y::2015:dx  0.719736    4.80859 0.149677 0.8816336    
+y::2016:dx  1.342884    2.45360 0.547312 0.5866484    
+y::2018:dx  0.176309    1.32376 0.133189 0.8945895    
+y::2019:dx  3.429416    1.55303 2.208210 0.0319396 *  
+y::2020:dx  9.121012    2.75297 3.313157 0.0017394 ** 
+y::2021:dx 12.154762    3.48029 3.492460 0.0010242 ** 
+y::2022:dx  8.788065    3.47381 2.529808 0.0146781 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.106929     Adj. R2: 0.991867
+                 Within R2: 0.04073 
+OLS estimation, Dep. Var.: lodds
+Observations: 21,981
+Weights: w_o
+Fixed-effects: dyad: 2,450,  y: 9
+Standard-errors: Clustered (o & d & dyad) 
+         Estimate Std. Error   t value Pr(>|t|)    
+dx:post  7.283840    3.67195  1.983646 0.052913 .  
+dx:y18  -0.913585    2.40887 -0.379259 0.706134    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.107503     Adj. R2: 0.991782
+                 Within R2: 0.030399
