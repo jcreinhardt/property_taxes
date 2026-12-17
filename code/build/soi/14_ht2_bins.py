@@ -11,7 +11,8 @@
 # distributions, taxable pensions and annuities (2018: one combined item, A01750, kept as pensions), unemployment compensation, taxable Social Security; the state and local
 # income tax deduction (A18425); counts: exemptions (2002-2017; N2 in 2012-17), dependent exemptions (1997-2000, 2009-2018),
 # individuals (N2, 2018+), elderly returns (primary filer 60+, 2015+); 2018+ also the general sales tax, real estate tax and
-# personal property tax deductions and the limited SALT deduction (A18450, A18500, A18800, A18460).
+# personal property tax deductions and the limited SALT deduction (A18450, A18500, A18800, A18460); sit_n = returns with the state
+# and local income tax deduction (N18425; added 2026-12-17 for designs/acs_itemizer/66, every year).
 # Output: data/built/soi/ht2_state_bins.csv: year, area (postal code; US = the file's United States total, in 2003, which has
 # none, the sum of the states, DC and other areas; OA = other areas; PR = Puerto Rico, 2018+), bin (1 = lowest class), lo, hi
 # (AGI bounds in dollars; -inf / inf open), then the items above (columns in FIELDS).
@@ -69,8 +70,8 @@ AMOUNTS = {"wages": r"^salaries and wages", "interest": r"^taxable interest", "d
            "unemp": r"^unemployment compensation", "ss": r"^(taxable social security|social security benefits in agi)",
            "sit": r"^state and local income tax(es)?(?!\s*refunds)"}                                 # value in the next "Amount" row
 FLAT = {"wages": "A00200", "interest": "A00300", "dividends": "A00600", "capgain": "A01000", "ira": "A01400", "pensions": "A01700", "unemp": "A02300",
-        "ss": "A02500", "sit": "A18425", "dependents": "NUMDEP", "elderly": "ELDERLY", "salestax": "A18450", "retax": "A18500", "pptax": "A18800", "salt_lim": "A18460"}
-FIELDS = ["year", "area", "bin", "lo", "hi", "returns", "joint", "agi", *AMOUNTS, "exemptions", "dependents", "individuals", "elderly", "salestax", "retax", "pptax", "salt_lim"]
+        "ss": "A02500", "sit": "A18425", "sit_n": "N18425", "dependents": "NUMDEP", "elderly": "ELDERLY", "salestax": "A18450", "retax": "A18500", "pptax": "A18800", "salt_lim": "A18460"}
+FIELDS = ["year", "area", "bin", "lo", "hi", "returns", "joint", "agi", *AMOUNTS, "exemptions", "dependents", "individuals", "elderly", "salestax", "retax", "pptax", "salt_lim", "sit_n"]
 
 def lab0(g, r): return re.sub(r"\s*\[\d+\]", "", g.lab(r))
 def find(g, start, stop, pat):
@@ -82,6 +83,10 @@ def rows_of(g, start, stop):                  # item -> row holding its values (
         r = find(g, start, stop, p)
         rr[k] = None if r is None else next((q for q in range(r + 1, r + 4) if lab0(g, q).lower() == "amount"), None)
         assert r is None or rr[k] is not None, (k, r)
+        if k == "sit":                       # returns with the deduction: the label row ("...: Number") or the next "Number..." row (1997-2001)
+            rr["sit_n"] = None if r is None else (r if re.search(r"number$", lab0(g, r), re.I) else
+                                                 next((q for q in range(r + 1, r + 4) if re.match(r"^number", lab0(g, q), re.I)), None))
+            assert r is None or rr["sit_n"] is not None, ("sit_n", r)
     return rr
 def vals(g, rr, col):
     return {k: (num(g.rows[r][col]) if r is not None else math.nan) for k, r in rr.items()}

@@ -39,6 +39,7 @@ run_spec <- function(s) {
   if (!s$fltx) U <- U[fltx == FALSE]
   if (s$unit != "state" && s$cov10) U <- U[cov10 == TRUE]
   if (s$unit != "state" && s$nocens) U <- U[nocens == TRUE]
+  if (s$unit != "state" && s$border) U <- U[border == TRUE]
   if (s$age) U <- U[!is.na(a20_24)]
   if (s$inc) U <- U[!is.na(l_mean16)]
   if (s$fe == "ucy") U <- U[!is.na(cfips)]
@@ -81,7 +82,8 @@ ui <- page_sidebar(
     conditionalPanel("input.unit != 'state'",
       checkboxInput("cov10", "Only counties whose ZIP-observed state and local income tax deduction is within 10% of the county total (TY2017–18)", FALSE),
       checkboxInput("nocens", "Only counties whose state and local income tax deduction is censored in no AGI class (TY2017–18)", FALSE),
-      conditionalPanel("input.unit == 'zip'", helpText("ZIPs inherit the flags of their main county (HUD crosswalk)."))),
+      checkboxInput("border", "Only units bordering another state (within 1 km of a state line)", FALSE),
+      conditionalPanel("input.unit == 'zip'", helpText("ZIPs inherit the coverage and censoring flags of their main county (HUD crosswalk); the border flag is the ZIP's own (its ZCTA)."))),
     hr(), h6("Outcome"),
     radioButtons("outcome", NULL, c("Returns (thousands)" = "ret_level", "Log returns" = "l_ret", "Log people" = "l_pers",
                                     "Log returns by AGI class" = "classes", "Log income by source" = "sources"), selected = "l_ret"),
@@ -109,7 +111,7 @@ server <- function(input, output, session) {
     sel <- if (!is.null(isolate(input$fe)) && isolate(input$fe) %in% ch) isolate(input$fe) else "uy"
     radioButtons("fe", "Fixed effects", ch, selected = sel) })
   spec <- eventReactive(input$run, {
-    list(unit = input$unit, fltx = input$fltx, cov10 = isTRUE(input$cov10), nocens = isTRUE(input$nocens), outcome = input$outcome, treat = input$treat,
+    list(unit = input$unit, fltx = input$fltx, cov10 = isTRUE(input$cov10), nocens = isTRUE(input$nocens), border = isTRUE(input$border), outcome = input$outcome, treat = input$treat,
          fe = if (is.null(input$fe)) "uy" else input$fe, wage = input$wage, age = input$age, inc = input$inc) }, ignoreNULL = FALSE)
   res <- reactive({ s <- spec(); if (s$unit == "state" && s$fe != "uy") s$fe <- "uy"
     withProgress(message = sprintf("Running %s regressions…", UL[[s$unit]]), value = 0.3, run_spec(s)) })
@@ -119,7 +121,7 @@ server <- function(input, output, session) {
            if (s$inc) " · + 2016 income × year" else "", if (s$age) " · + age shares × year" else "",
            if (s$wage != "none") paste0(" · + ", c(l_pay = "log pay", dlog_pay = "pay growth")[[s$wage]]) else "",
            if (s$fltx) " · with FL, TX" else " · without FL, TX", if (s$unit != "state" && s$cov10) " · coverage within 10%" else "",
-           if (s$unit != "state" && s$nocens) " · no censoring" else "") })
+           if (s$unit != "state" && s$nocens) " · no censoring" else "", if (s$unit != "state" && s$border) " · border units" else "") })
   output$spec_title <- renderText(title_txt())
   nfac <- reactive(length(res()$oids))
   ncolp <- reactive({ w <- session$clientData$output_plot_width; if (is.null(w) || w <= 0) w <- 900; max(1L, min(4L, nfac(), as.integer(w %/% 300))) })
@@ -144,7 +146,7 @@ server <- function(input, output, session) {
     n <- c(if (s$unit == "zip" && s$outcome == "classes") "ZIP classes: ZIPs where the class and the class above have returns in all 12 years (collapsed cells sit in another class)." else NULL,
            if (s$unit != "zip" && s$outcome == "classes") "Classes $1–10k and $10–25k start in 2012 (2011 has one $1–25k class)." else NULL,
            if (s$unit == "zip" && s$fe == "ucy" && s$wage != "none") "County wages are absorbed by county × year FE." else NULL,
-           if (s$unit == "state") "State level: only state and year FE; ZIP-coverage and censoring filters do not apply." else NULL,
+           if (s$unit == "state") "State level: only state and year FE; ZIP-coverage, censoring and border filters do not apply." else NULL,
            if (length(r$err)) paste("Errors:", paste(unique(r$err), collapse = "; ")) else NULL)
     if (length(n)) tags$ul(lapply(n, tags$li), style = "font-size: 0.85em; color: #555;") })
   output$dl <- downloadHandler(filename = function() "dashboard_coefficients.csv", content = function(f) {

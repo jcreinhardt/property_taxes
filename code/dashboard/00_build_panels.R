@@ -5,7 +5,9 @@
 #                       w16 (2016 returns), l_mean16 (2016 log mean AGI per return), 2017 age shares (a20_24 ... a75p, % of population),
 #                       flags fltx (Florida or Texas), cov10 (county's ZIP-observed itemized state and local income tax deduction within
 #                       10% of the county total in TY2017 and TY2018, validation/soi/04), nocens (that deduction starred in no AGI class
-#                       above $1 in TY2017-18, county files); for ZIPs the flags of the main county; NA at the state level.
+#                       above $1 in TY2017-18, county files); for ZIPs the flags of the main county; NA at the state level;
+#                       border (the county's, or the ZIP's own ZCTA's, polygon within 1 km of a shared state land boundary, build/geo/12;
+#                       ZIPs without a ZCTA FALSE; NA at the state level).
 #   controls_<unit>.rds unit x year: l_pay (log QCEW average annual pay at t; ZIP: main county; state: state total wages / employment),
 #                       dlog_pay (its year-on-year change, %).
 #   outcomes_<unit>.rds unit x year x outcome (long): ret_level (returns, thousands), l_ret, l_pers (log returns, log people N2),
@@ -14,6 +16,7 @@
 #   (classes build/soi/27, income by source zpallnoagi). Classes: state / county $1-10k ... $200k+ (under $1 left out; 2011's $1-25k class
 #   dropped, so the two lowest classes start in 2012); ZIP $1-25k ... $200k+, ZIPs where the class and the class above have returns in all
 #   12 years (top class: itself), as designs/acs_itemizer/55. Starred, zero and non-positive values missing.
+# Border flags: data/built/geo/state_border_units.csv (build/geo/12, border_1km).
 # Treatment: state rates build/soi/17 (soi_taxsim_rates.csv), county build/soi/22, ZIP build/soi/26. Age shares: county build/geo/10 (state:
 #   population-weighted county shares), ZIP build/geo/11 (ZCTA). Wages: build/bls/01.
 # Outputs: data/built/dashboard/{units,controls,outcomes}_{state,county,zip}.rds.
@@ -43,6 +46,8 @@ S <- X[countyfips == 0L][, id := statefips]
 V <- fread(file.path(OUTPUT, "validation/soi/04_zip_vs_county_salt.csv"))[year %in% 2017:2018]
 COV <- V[, .(cov10 = .N == 2L & all(!is.na(share_a18425_pct) & share_a18425_pct >= 90 & share_a18425_pct <= 110)), by = .(id = cfips)]
 CEN <- C[year %in% 2017:2018 & agi_stub >= 2L, .(nocens = !any(is.na(A18425))), by = id]
+BD <- fread(file.path(B, "geo/state_border_units.csv"), colClasses = list(character = "id"))[border_1km == TRUE]
+BC <- BD[type == "county", as.integer(id)]; BZ <- BD[type == "zcta", as.integer(id)]
 
 # ---- wages ------------------------------------------------------------------------------------------------------------------------------
 Q <- fread(file.path(B, "bls/qcew_county_wages.csv"))[year %in% (min(YRS) - 1):max(YRS)]
@@ -55,8 +60,8 @@ UC <- trt(fread(file.path(B, "soi/county_taxsim_rates.csv")), c("statefips", "co
 UC <- merge(UC, C[year == 2016L & agi_stub == 0L & N1 > 0, .(id, w16 = N1, l_mean16 = lg(1e3 * A00100 / N1))], by = "id")
 UC <- merge(UC, G[, c("id", AGE), with = FALSE], by = "id", all.x = TRUE)
 UC <- merge(merge(UC, COV, by = "id", all.x = TRUE), CEN, by = "id", all.x = TRUE)
-UC[, `:=`(cfips = id, fltx = state %in% c("FL", "TX"), cov10 = fcoalesce(cov10, FALSE), nocens = fcoalesce(nocens, FALSE))]
-saveRDS(UC[, c("id", "statefips", "state", "cfips", "dN18", "dtau18", "w16", "l_mean16", AGE, "fltx", "cov10", "nocens"), with = FALSE], file.path(OD, "units_county.rds"))
+UC[, `:=`(cfips = id, fltx = state %in% c("FL", "TX"), cov10 = fcoalesce(cov10, FALSE), nocens = fcoalesce(nocens, FALSE), border = id %in% BC)]
+saveRDS(UC[, c("id", "statefips", "state", "cfips", "dN18", "dtau18", "w16", "l_mean16", AGE, "fltx", "cov10", "nocens", "border"), with = FALSE], file.path(OD, "units_county.rds"))
 saveRDS(QC[year %in% YRS & id %in% UC$id], file.path(OD, "controls_county.rds"))
 saveRDS(outc(C[id %in% UC$id & year %in% YRS], "id"), file.path(OD, "outcomes_county.rds"))
 
@@ -66,8 +71,8 @@ US <- merge(US, st_fips, by = "state")[, id := statefips]
 US <- merge(US, S[year == 2016L & agi_stub == 0L, .(id, w16 = N1, l_mean16 = lg(1e3 * A00100 / N1))], by = "id")
 GS <- G[, lapply(.SD, function(v) sum(v * pop17) / sum(pop17)), by = statefips, .SDcols = AGE][, id := statefips][, statefips := NULL]
 US <- merge(US, GS, by = "id", all.x = TRUE)
-US[, `:=`(cfips = NA_integer_, fltx = state %in% c("FL", "TX"), cov10 = NA, nocens = NA)]
-saveRDS(US[, c("id", "statefips", "state", "cfips", "dN18", "dtau18", "w16", "l_mean16", AGE, "fltx", "cov10", "nocens"), with = FALSE], file.path(OD, "units_state.rds"))
+US[, `:=`(cfips = NA_integer_, fltx = state %in% c("FL", "TX"), cov10 = NA, nocens = NA, border = NA)]
+saveRDS(US[, c("id", "statefips", "state", "cfips", "dN18", "dtau18", "w16", "l_mean16", AGE, "fltx", "cov10", "nocens", "border"), with = FALSE], file.path(OD, "units_state.rds"))
 saveRDS(QS[year %in% YRS & statefips %in% US$id, .(id = statefips, year, l_pay, dlog_pay)], file.path(OD, "controls_state.rds"))
 saveRDS(outc(S[id %in% US$id & year %in% YRS], "id"), file.path(OD, "outcomes_state.rds"))
 
@@ -86,8 +91,8 @@ UZ <- merge(UZ, NA_[year == 2016L & N1 > 0 & agi > 0, .(id, w16 = N1, l_mean16 =
 UZ <- merge(UZ, H, by = "zip", all.x = TRUE)
 UZ <- merge(UZ, fread(file.path(B, "geo/zcta_age_2017.csv"))[, c("zip", AGE), with = FALSE], by = "zip", all.x = TRUE)
 UZ <- merge(UZ, UC[, .(cfips, cov10, nocens)], by = "cfips", all.x = TRUE)
-UZ[, `:=`(fltx = state %in% c("FL", "TX"), cov10 = fcoalesce(cov10, FALSE), nocens = fcoalesce(nocens, FALSE))]
-saveRDS(UZ[, c("id", "statefips", "state", "cfips", "dN18", "dtau18", "w16", "l_mean16", AGE, "fltx", "cov10", "nocens"), with = FALSE], file.path(OD, "units_zip.rds"))
+UZ[, `:=`(fltx = state %in% c("FL", "TX"), cov10 = fcoalesce(cov10, FALSE), nocens = fcoalesce(nocens, FALSE), border = zip %in% BZ)]
+saveRDS(UZ[, c("id", "statefips", "state", "cfips", "dN18", "dtau18", "w16", "l_mean16", AGE, "fltx", "cov10", "nocens", "border"), with = FALSE], file.path(OD, "units_zip.rds"))
 saveRDS(merge(UZ[, .(id, cfips)], QC, by.x = "cfips", by.y = "id", allow.cartesian = TRUE)[year %in% YRS, .(id, year, l_pay, dlog_pay)], file.path(OD, "controls_zip.rds"))
 Z <- fread(file.path(B, "soi/zip_panel.csv.gz"))[, id := statefips * 100000L + zip]
 CW <- dcast(Z, id + year ~ agi_stub, value.var = "N1")
@@ -99,5 +104,5 @@ OZ <- rbind(NA_[, .(id, year, oid = "ret_level", y = N1 / 1e3)], NA_[, .(id, yea
 saveRDS(OZ[!is.na(y) & id %in% UZ$id], file.path(OD, "outcomes_zip.rds"))
 
 for (u in c("state", "county", "zip")) { U <- readRDS(file.path(OD, sprintf("units_%s.rds", u))); O <- readRDS(file.path(OD, sprintf("outcomes_%s.rds", u)))
-  cat(sprintf("%-6s units %6d (FL/TX %d, cov10 %s, nocens %s, with ages %d); outcome rows %s, outcomes %d\n", u, nrow(U), sum(U$fltx), sum(U$cov10), sum(U$nocens),
+  cat(sprintf("%-6s units %6d (FL/TX %d, cov10 %s, nocens %s, border %s, with ages %d); outcome rows %s, outcomes %d\n", u, nrow(U), sum(U$fltx), sum(U$cov10), sum(U$nocens), sum(U$border),
               sum(!is.na(U$a20_24)), format(nrow(O), big.mark = ","), uniqueN(O$oid))) }
